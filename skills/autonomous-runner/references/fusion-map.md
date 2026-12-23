@@ -14,6 +14,7 @@ sama.
 | Peran | Pemilik KANONIK | Sumber knowledge/referensi (bukan jalur kedua) |
 |---|---|---|
 | Autonomi (never-stop, launch cron/goal, approvals) | **autonomous-runner** (skill ini) | — |
+| **Discovery/intake program** (cari VDP/bounty self-host fresh → tanya user) | **program-discovery** (`scripts/discovery.py`, katalog `~/.hermes/bb-discovery/`) | satu-satunya skill yang **berhenti nanya**; onboard ke `bb_state.py` hanya saat user pilih; TIDAK auto-hunt |
 | Orkestrasi (plan, delegate_task, breadth+depth) | **bb-orchestrator** (Bijibyte) | `superelit-v3/MASTER-WORKFLOW.md` (fase VHS) untuk mode deep-audit |
 | State engine (satu sumber kebenaran) | **bb_state.py** (`~/.hermes/bb-tools/`) | engagement VHS SuperElit hanya untuk deep-audit; temuan final tetap ke bb_state |
 | Eksekusi 1 intent | **bb-worker** (Bijibyte) | muat playbook IKONA + bibles `superelit-v3` sesuai kelas target |

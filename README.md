@@ -12,6 +12,7 @@ merges three frameworks into one non-duplicated system:
 | **Attack-brain + deep-audit (depth)** | **SuperElit V3.2** — the VHS P0–P6 evidence-first pipeline + 37 bibles, 10 batteries, toolchain and web3 PoCs. Used when IKONA isn't deep enough, and as a full *deep-audit pipeline* for source code / smart contracts / mature fintech. |
 | **Doctrine + web3 labs** | **SUPERAGENT IRONCLAW** (`skills/superagent/`) — your own agent framework, merged as a **library** (V10's 158 skills, V7's Foundry audit labs + study corpus, a 14-tool toolkit). Its *engine is not run* — one engine only (see below). Navigator: `skills/superagent/INDEX.md`. |
 | **Autonomy** | **`autonomous-runner`** — the never-stop loop + Hermes `cron`/`goal` launch recipes + approvals config that make the whole thing run unattended for days. |
+| **Program discovery** | **`program-discovery`** (`scripts/discovery.py`) — finds *fresh self-hosted* VDP/bounty programs (not platform-hosted), parses policy/scope, then **asks you** per program: hunt now / queue / skip. The one deliberately human-in-the-loop skill; never auto-hunts. |
 | **Tools** | `tools/` — standalone helpers, e.g. `tools/turnstile/` (Cloudflare Turnstile solver). |
 
 > **One engine only.** SUPERAGENT is itself a full autonomous agent; to avoid
@@ -49,6 +50,8 @@ disk and continues exactly where the last one stopped.
 skills/
   autonomous-runner/        # never-stop loop + cron/goal launch + fusion glue
     references/ (autonomy-policy, fusion-map, validation-methodology, reporting-methodology)
+  program-discovery/        # find fresh self-hosted VDP/bounty programs, then ask (hunt/queue/skip)
+    scripts/discovery.py    # catalog + sources (disclose.io, security.txt, crt.sh, shodan/censys/fofa/github)
   bb-orchestrator/ bb-worker/ bb-verifier/ bb-reporter/   # Bijibyte spine
   web2-* web3-* protocol-* mobile-* crypto-* flagship-toolchain   # Bijibyte audit modules
   ikona/                    # IKONA technique library (~200 skills + payloads + wordlists)

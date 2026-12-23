@@ -25,8 +25,8 @@ echo ">> [2/3] Installing state engine bb_state.py into $TOOLS_DST ..."
 cp "$HERE/tools/bb_state.py" "$TOOLS_DST/bb_state.py"
 chmod +x "$TOOLS_DST/bb_state.py"
 
-echo ">> [3/4] Making SuperElit + SUPERAGENT scripts executable ..."
-find "$SKILLS_DST/superelit-v3" "$SKILLS_DST/superagent" -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} + 2>/dev/null || true
+echo ">> [3/4] Making SuperElit + SUPERAGENT + discovery scripts executable ..."
+find "$SKILLS_DST/superelit-v3" "$SKILLS_DST/superagent" "$SKILLS_DST/program-discovery" -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} + 2>/dev/null || true
 
 echo ">> [4/4] Installing tools (turnstile solver) into $TOOLS_DST/turnstile ..."
 if [ -d "$HERE/tools/turnstile" ]; then
