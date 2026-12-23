@@ -29,8 +29,9 @@ echo ">> [3/3] Making SuperElit scripts executable ..."
 find "$SKILLS_DST/superelit-v3" -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} + 2>/dev/null || true
 
 # ---- verify ----
-SKILL_COUNT="$(find "$SKILLS_DST" -maxdepth 2 -name SKILL.md | wc -l | tr -d ' ')"
-echo ">> Installed. $SKILL_COUNT SKILL.md present under $SKILLS_DST."
+TOP_SKILLS="$(find "$SKILLS_DST" -maxdepth 2 -name SKILL.md | wc -l | tr -d ' ')"
+IKONA_SKILLS="$(find "$SKILLS_DST/ikona" -name SKILL.md 2>/dev/null | wc -l | tr -d ' ')"
+echo ">> Installed. $TOP_SKILLS top-level SKILL.md + $IKONA_SKILLS in the IKONA library (loaded on demand)."
 if command -v python3 >/dev/null 2>&1; then
   python3 -m py_compile "$TOOLS_DST/bb_state.py" && echo "   bb_state.py compiles OK"
   python3 "$TOOLS_DST/bb_state.py" --help >/dev/null 2>&1 && echo "   bb_state.py --help OK"
@@ -58,9 +59,14 @@ Next steps
 
    Or, in a session:  /goal ... via autonomous-runner  (RUNBOOK §B)
 
-3) Deep-audit a codebase / smart contract instead of blackbox hunting:
+3) Technique library (breadth): workers load IKONA on demand — playbooks,
+   payloads and wordlists. Start at:
+     skills/ikona/INDEX.md
+
+4) Deep-audit a codebase / smart contract instead of blackbox hunting:
      load the superelit-v3 skill and follow skills/superelit-v3/MASTER-WORKFLOW.md
 
-How the pieces fit (anti-duplicate): skills/autonomous-runner/references/fusion-map.md
+How the pieces fit (anti-duplicate, altitude model):
+   skills/autonomous-runner/references/fusion-map.md
 EOF
 echo ">> Done."

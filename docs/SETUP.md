@@ -95,3 +95,6 @@ Jobs live in `~/.hermes/cron/jobs.json` and survive restarts and `hermes update`
 - [ ] Gateway not running as root; `~/.hermes/.env` is chmod 600.
 - [ ] Scope filled and verified with `bb_state.py overview` BEFORE launch.
 - [ ] You are authorised on every program you load. Out of scope = never touch.
+- [ ] IKONA ships live payloads and exploit scripts (`skills/ikona/IKONA_PAYLOADS`,
+      `IKONA_EXPLOIT_SCRIPTS`) — offensive material. Run only against in-scope
+      targets you are permitted to test, non-destructively.

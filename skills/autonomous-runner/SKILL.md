@@ -1,20 +1,23 @@
 ---
 name: autonomous-runner
-description: Jalankan engagement bug bounty 100% otonom berjam-jam/berhari-hari tanpa berhenti bertanya - membungkus bb-orchestrator (spine) + knowledge SuperElit, dengan loop never-stop, scope-guard, dan cara launch cron/goal di Hermes.
+description: Jalankan engagement bug bounty 100% otonom berjam-jam/berhari-hari tanpa berhenti bertanya - membungkus bb-orchestrator (spine) + pustaka teknik IKONA + knowledge SuperElit, dengan loop never-stop, scope-guard, dan cara launch cron/goal di Hermes.
 ---
 
 # Autonomous Runner — lapisan otonomi & fusion di atas spine
 
 Skill ini **tidak** menggantikan `bb-orchestrator`, `bb-worker`, `bb-verifier`,
-`bb-reporter`, atau `superelit-v3`. Tugasnya: membuat seluruh rangkaian itu
-berjalan **100% otonom tanpa human-in-the-loop**, selama berjam-jam sampai
-berhari-hari, dan **menyatukan** dua framework:
+`bb-reporter`, `ikona`, atau `superelit-v3`. Tugasnya: membuat seluruh rangkaian
+itu berjalan **100% otonom tanpa human-in-the-loop**, selama berjam-jam sampai
+berhari-hari, dan **menyatukan** komponennya:
 
 - **Spine (eksekusi):** Bijibyte `bb-orchestrator` → `bb-worker` → `bb-verifier`
   → `bb-reporter`, dengan state di `python3 ~/.hermes/bb-tools/bb_state.py`.
-- **Attack-brain + mode deep-audit:** `superelit-v3` (VHS P0–P6, 37 bibles,
-  batteries, toolchain, web3 PoC) — dimuat sebagai *pengetahuan* saat berburu
-  dan sebagai *pipeline audit mendalam* untuk target code/web3/fintech.
+- **Pustaka teknik utama (breadth):** `skills/ikona/` — ~200 playbook `hunt-*` +
+  referensi HACKSKILLS + payload bank 72 kategori + wordlists. Dimuat on-demand
+  per kelas target. Navigator: `skills/ikona/INDEX.md`.
+- **Attack-brain + mode deep-audit (depth):** `superelit-v3` (VHS P0–P6, 37
+  bibles, batteries, toolchain, web3 PoC) — dipakai saat IKONA kurang dalam, dan
+  sebagai *pipeline audit mendalam* untuk target code/web3/fintech.
 
 Peta lengkap siapa-mengerjakan-apa: **[references/fusion-map.md]**.
 
@@ -61,14 +64,19 @@ aman (jangan mengarang scope).
 **3. JALANKAN SATU LANGKAH SPINE (delegasikan, jangan kerjakan sendiri).**
 Muat `bb-orchestrator` dan jalankan satu putaran siklus paralelnya: buat 3–5
 intent (`add-intent`) lalu `delegate_task()` worker-worker. **Saat memberi
-instruksi ke worker, sisipkan fusion ini** (inilah penggabungan SuperElit ke
-dalam spine):
-- Muat skill domain Bijibyte yang relevan (`web2-*`, `web3-*`, `protocol-*`,
-  `mobile-*`, `flagship-toolchain`), **dan**
-- Muat knowledge `superelit-v3` yang sesuai kelas target: bibles/batteries di
-  `skills/superelit-v3/references/` (web2 ATO/IDOR/bizlogic, injection, graphql,
-  ai-llm; web3 reentrancy/sig-replay/oracle/4626; mobile APK; auth-wall).
-  Setiap instinct = **hipotesis**, bukan temuan.
+instruksi ke worker, sisipkan fusion ini** (breadth → depth, inilah penggabungan
+IKONA + SuperElit ke dalam spine):
+- **IKONA dulu (pustaka teknik utama):** buka playbook
+  `skills/ikona/IKONA_BUGHUNTER/hunt-<kelas>/`, tarik payload dari
+  `skills/ikona/IKONA_PAYLOADS/<kategori>/` + wordlist `skills/ikona/wordlists/`,
+  dan untuk kedalaman teknik lihat `skills/ikona/IKONA_HACKSKILLS/<teknik>/`.
+  Navigator: `skills/ikona/INDEX.md`.
+- **Modul spine Bijibyte** yang relevan (`web2-*`, `web3-*`, `protocol-*`,
+  `mobile-*`, `flagship-toolchain`) sebagai kerangka audit per-intent.
+- **SuperElit (depth)** kalau IKONA kurang dalam: bibles/batteries di
+  `skills/superelit-v3/references/` (web3 reentrancy/sig-replay/oracle/4626;
+  formal; auth-wall), atau pipeline VHS untuk target code/contract.
+- Setiap instinct = **hipotesis**, bukan temuan, sampai lolos verifier/P4.
 - Patuhi scope `allow`/`deny`, rate limit, dan **non-destruktif** (no DoS, no
   perusakan/eksfiltrasi data di luar PoC minimum).
 

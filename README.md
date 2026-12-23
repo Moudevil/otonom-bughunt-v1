@@ -7,9 +7,15 @@ merges three frameworks into one non-duplicated system:
 
 | Layer | What it is |
 |---|---|
-| **Spine (execution)** | **Bijibyte** — `bb-orchestrator` → `bb-worker` → `bb-verifier` → `bb-reporter`, multi-agent via `delegate_task`, with **`bb_state.py`** (SQLite knowledge-graph) as the single source of truth, plus **31 domain skills** (web2 / web3 / protocol / mobile / crypto / toolchain). |
-| **Attack-brain + deep-audit** | **SuperElit V3.2** — the VHS P0–P6 evidence-first pipeline + 37 bibles, 10 batteries, toolchain and web3 PoCs. Loaded as *knowledge* while hunting, and as a full *deep-audit pipeline* for source code / smart contracts / mature fintech. |
+| **Spine (execution)** | **Bijibyte** — `bb-orchestrator` → `bb-worker` → `bb-verifier` → `bb-reporter`, multi-agent via `delegate_task`, with **`bb_state.py`** (SQLite knowledge-graph) as the single source of truth, plus spine-side audit modules (web2 / web3 / protocol / mobile / crypto / toolchain). |
+| **Technique library (breadth)** | **IKONA** (`skills/ikona/`) — ~200 technique skills: 83 `hunt-*` bounty playbooks + 102 HACKSKILLS technique references + a 72-category payload bank + exploit-script templates + wordlists. The primary library workers load on demand. Navigator: `skills/ikona/INDEX.md`. |
+| **Attack-brain + deep-audit (depth)** | **SuperElit V3.2** — the VHS P0–P6 evidence-first pipeline + 37 bibles, 10 batteries, toolchain and web3 PoCs. Used when IKONA isn't deep enough, and as a full *deep-audit pipeline* for source code / smart contracts / mature fintech. |
 | **Autonomy** | **`autonomous-runner`** — the never-stop loop + Hermes `cron`/`goal` launch recipes + approvals config that make the whole thing run unattended for days. |
+
+The four layers sit at **different altitudes** (orchestration → worker module →
+hunting playbook → technique reference → payload → deep-audit), so a topic like
+SQLi can appear in several without being a duplicate. See
+`skills/autonomous-runner/references/fusion-map.md`.
 
 > **Who-does-what, so nothing is duplicated:**
 > `skills/autonomous-runner/references/fusion-map.md`.
@@ -37,7 +43,9 @@ skills/
   autonomous-runner/        # never-stop loop + cron/goal launch + fusion glue
     references/ (autonomy-policy, fusion-map, validation-methodology, reporting-methodology)
   bb-orchestrator/ bb-worker/ bb-verifier/ bb-reporter/   # Bijibyte spine
-  web2-* web3-* protocol-* mobile-* crypto-* flagship-toolchain   # 31 domain skills
+  web2-* web3-* protocol-* mobile-* crypto-* flagship-toolchain   # Bijibyte audit modules
+  ikona/                    # IKONA technique library (~200 skills + payloads + wordlists)
+    INDEX.md                # navigator for the library
   superelit-v3/             # SuperElit V3.2 (VHS pipeline + bibles + batteries + toolchain)
 tools/
   bb_state.py               # the one state engine → installs to ~/.hermes/bb-tools/

@@ -1,19 +1,27 @@
 # Fusion map — siapa mengerjakan apa (anti-duplikat)
 
-Repo ini menggabungkan tiga sumber jadi satu sistem tanpa duplikasi. Satu peran =
-satu pemilik kanonik. Yang lain jadi *pengetahuan/referensi*, bukan jalur
-eksekusi kedua.
+Repo ini menggabungkan empat sumber jadi satu sistem tanpa duplikasi. Satu peran =
+satu pemilik kanonik. Sisanya = *pengetahuan/referensi berbeda altitude*, bukan
+jalur eksekusi kedua.
+
+**Prinsip altitude (kenapa 1 topik boleh muncul di beberapa tempat tanpa jadi
+duplikat):** satu kelas (mis. SQLi) sah muncul di beberapa lapisan karena tiap
+lapisan beda pekerjaan — orkestrasi vs modul-audit-worker vs playbook-hunting vs
+referensi-teknik vs payload vs deep-audit. Muat **altitude terendah yang menjawab
+pertanyaan**. Yang TIDAK boleh: dua skill di altitude yang sama untuk topik yang
+sama.
 
 | Peran | Pemilik KANONIK | Sumber knowledge/referensi (bukan jalur kedua) |
 |---|---|---|
 | Autonomi (never-stop, launch cron/goal, approvals) | **autonomous-runner** (skill ini) | — |
 | Orkestrasi (plan, delegate_task, breadth+depth) | **bb-orchestrator** (Bijibyte) | `superelit-v3/MASTER-WORKFLOW.md` (fase VHS) untuk mode deep-audit |
 | State engine (satu sumber kebenaran) | **bb_state.py** (`~/.hermes/bb-tools/`) | engagement VHS SuperElit hanya untuk deep-audit; temuan final tetap ke bb_state |
-| Eksekusi 1 intent | **bb-worker** (Bijibyte) | muat skill domain + bibles/batteries `superelit-v3` sesuai kelas target |
-| Teknik per-domain | **skill `web2-*`/`web3-*`/`protocol-*`/`mobile-*`/`crypto-*`/`flagship-toolchain`** (Bijibyte) | `superelit-v3/references/bibles` + `batteries` + `toolchain` (kedalaman) |
-| Validasi/verifikasi | **bb-verifier** (Bijibyte) | `references/validation-methodology.md` (Ray) + `superelit-v3/.../p4-validation.md` + `evidence-standard.md` |
-| Laporan | **bb-reporter** (Bijibyte) | `references/reporting-methodology.md` (Ray) + `superelit-v3/.../p6-report-retest.md` + `reporting-templates.md` |
-| Deep-audit code/web3/fintech | **superelit-v3** (pipeline VHS P0–P6) | — |
+| Eksekusi 1 intent | **bb-worker** (Bijibyte) | muat playbook IKONA + bibles `superelit-v3` sesuai kelas target |
+| Modul audit per-domain (spine) | **skill `web2-*`/`web3-*`/`protocol-*`/`mobile-*`/`crypto-*`/`flagship-toolchain`** (Bijibyte) | tipis, terikat spine; detail teknik diambil dari IKONA/SuperElit |
+| **Pustaka teknik (breadth) + payload** | **`skills/ikona/`** (IKONA — playbook `hunt-*`, referensi HACKSKILLS, payload bank, wordlists) | lihat `skills/ikona/INDEX.md`; dimuat on-demand per kelas target |
+| Deep-audit / web3 / formal (depth) | **superelit-v3** (pipeline VHS P0–P6 + 37 bibles) | dipakai saat IKONA tak cukup dalam (code/contract/formal) |
+| Validasi/verifikasi | **bb-verifier** (Bijibyte) | `references/validation-methodology.md` (Ray) + `superelit-v3/.../p4-validation.md` + `IKONA_BUGHUNTER/triage-validation`+`evidence-hygiene` |
+| Laporan | **bb-reporter** (Bijibyte) | `references/reporting-methodology.md` (Ray) + `superelit-v3/.../p6-report-retest.md` + `IKONA_BUGHUNTER/report-writing`+`bugcrowd-reporting` |
 
 ## Yang dihapus (duplikat) saat merge
 - `autonomous-operator` (orchestrator buatan sesi awal) → digantikan
@@ -24,21 +32,35 @@ eksekusi kedua.
   dipertahankan sebagai referensi di `autonomous-runner/references/`, peran
   operasionalnya dipegang `bb-verifier`/`bb-reporter`.
 
-## Kapan memuat SuperElit
-- **Blackbox web2/web3 hunting:** worker memuat bibles/batteries `superelit-v3`
-  sebagai instinct tambahan — tetap lewat gerbang bukti (verifier/P4).
-- **Target berupa source code / smart contract / fintech matang:** pakai
-  pipeline VHS P0–P6 penuh (`superelit-v3/MASTER-WORKFLOW.md`), lalu daftarkan
-  temuan ke `bb_state.py`.
-- **Severity/taxonomy:** `superelit-v3/references-vhs/taxonomy-rating.md` +
-  `bountyforge-cvss.md` boleh dipakai verifier/reporter sebagai baseline.
+## Urutan muat pengetahuan saat berburu (breadth → depth)
+1. **IKONA dulu (breadth):** buka `IKONA_BUGHUNTER/hunt-<kelas>/` (playbook) +
+   tarik payload dari `IKONA_PAYLOADS/<kategori>/`; untuk kedalaman teknik lihat
+   `IKONA_HACKSKILLS/<teknik>/`. Navigator: `skills/ikona/INDEX.md`.
+2. **SuperElit (depth):** kalau target source code / smart contract / fintech
+   matang, atau butuh formal/bukti mendalam → `superelit-v3` (VHS P0–P6 +
+   bibles), lalu daftarkan temuan ke `bb_state.py`.
+3. **Severity/taxonomy:** `superelit-v3/references-vhs/taxonomy-rating.md` +
+   `bountyforge-cvss.md` sebagai baseline verifier/reporter.
+
+Semua hipotesis apa pun sumbernya tetap lewat gerbang bukti (`bb-verifier`/P4).
 
 ## Menambah skill baru nanti (tanpa bikin duplikat)
-1. Teknik baru per-domain → taruh di `skills/<nama>/` (konvensi flat Bijibyte),
-   lalu sebut namanya ke worker (via orchestrator) saat kelas target cocok.
-2. Kalau skill baru tumpang-tindih peran kanonik di tabel atas (orchestrator/
-   state/verifier/reporter), **jangan tambah sebagai jalur kedua** — jadikan
-   referensi, atau ganti yang lama secara sadar.
-3. Pengetahuan murni (bible/checklist) → masuk `skills/superelit-v3/references/`
-   atau sebagai `references/` di skill domain terkait, bukan skill orchestrator
-   baru.
+1. **Teknik/playbook/referensi baru → masuk `skills/ikona/`** (pustaka breadth),
+   di sub-folder yang sesuai; worker memuatnya on-demand. Jangan bikin skill
+   flat baru untuk topik yang sudah ada playbook-nya di IKONA.
+2. Skill yang tumpang-tindih peran kanonik (orkestrasi/state/verifier/reporter)
+   → **jangan tambah sebagai jalur kedua**; jadikan referensi atau ganti yang
+   lama secara sadar.
+3. Pengetahuan depth web3/audit/formal → `skills/superelit-v3/references/`.
+4. Payload/wordlist → `skills/ikona/IKONA_PAYLOADS/` atau `skills/ikona/wordlists/`.
+
+## Yang di-dedup
+- IKONA diimpor **utuh** di `skills/ikona/` (IKONA jadi pustaka teknik utama).
+  Skill-skillnya **berlapis, bukan duplikat** (mis. `business-logic-vuln` =
+  router ke playbook 32KB `business-logic-vulnerabilities`; `prototype-pollution`
+  = basics, `-advanced` = companion). Tidak ada yang dibuang.
+- IKONA vs Bijibyte vs SuperElit **beda altitude** (tabel atas), jadi bukan
+  duplikat file; yang kanonik untuk *breadth* = IKONA, untuk *depth* = SuperElit,
+  untuk *modul spine* = skill domain Bijibyte.
+- `IKONA_GENERATED` (.py turunan) & `IKONA_STRIX` (format framework lain)
+  disimpan sebagai aset/referensi (bukan skill Hermes yang ter-index).
