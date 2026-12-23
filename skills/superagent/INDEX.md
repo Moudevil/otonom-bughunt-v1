@@ -6,10 +6,14 @@ second orchestrator. The one operational spine stays **Bijibyte**
 (`bb-orchestrator` + `bb_state.py`); running SUPERAGENT's engine *and* Bijibyte at
 once would duplicate the loop, the scope-gate and the reporter — exactly what we
 avoid. SUPERAGENT's skills/labs are kept as **on-demand technique references +
-callable tools**. Its router/SOUL/engine are **NOT run** and are **NOT the
-operating doctrine** — the safety contract (`../autonomous-runner/references/autonomy-policy.md`
-+ `validation-methodology.md`) governs behavior. Every SUPERAGENT entrypoint
-SKILL.md is marked `disable-model-invocation: true` so the router cannot pick it.
+callable tools**, and its **SOUL/IDENTITY persona IS kept as the working style**
+(decisive, default-GO, no hand-wringing). Two things still hold: the **only engine
+is Bijibyte** (SUPERAGENT's autopilot is not run), and the one non-removable guard
+is the **Authorization Gate** — in-scope/authorized, non-destructive, legal (see
+`../autonomous-runner/references/autonomy-policy.md` + `validation-methodology.md`;
+SUPERAGENT's own SOUL calls this "the one seatbelt"). Every SUPERAGENT entrypoint
+SKILL.md is `disable-model-invocation: true` so the router cannot auto-pick a second
+engine.
 
 Full altitude model: `../autonomous-runner/references/fusion-map.md`.
 
@@ -29,10 +33,11 @@ Full altitude model: `../autonomous-runner/references/fusion-map.md`.
   alongside `autonomous-runner` + `bb-orchestrator`. Autonomy = `autonomous-runner`;
   state = `bb_state.py`; verify = `bb-verifier`; report = `bb-reporter`. All
   `superagent*` entrypoints are `disable-model-invocation` (reference-only).
-- **Persona/SOUL is NOT the operating doctrine.** SUPERAGENT SOUL/IDENTITY use
-  "default-GO / grey-area / mass-automation / no are-you-sure" language. The safety
-  contract wins: default-deny scope, authorized-only, non-destructive, respect rate
-  limits (`../autonomous-runner/references/autonomy-policy.md` + `validation-methodology.md`).
+- **Persona/SOUL sets the working style — kept, not cut.** SUPERAGENT's decisive
+  "default-GO, no hand-wringing" posture stays. The one hard limit that always
+  applies is the **Authorization Gate**: in-scope/authorized targets only,
+  non-destructive, legal, respect rate limits
+  (`../autonomous-runner/references/autonomy-policy.md` + `validation-methodology.md`).
 - **`hermes-crypto-agent` is OFF.** Its copies (engine/, v10/, v7/pack, v7/references)
   are a wallet/trading toolkit that handles private keys and moves real funds — OUT
   OF SCOPE for authorized bug-bounty, marked `disable-model-invocation`. Never
