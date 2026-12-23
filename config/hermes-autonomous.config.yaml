@@ -76,12 +76,10 @@ security:
   allow_private_urls: false
 
 # -----------------------------------------------------------------------------
-#  OPTIONAL: non-secret default for the skill (workspace root). Secrets (API
-#  keys for recon services, etc.) go in ~/.hermes/.env, never here.
+#  NOTES
+#  - State lives in SQLite per target at ~/.hermes/bb-workspaces/<target>/state.db
+#    (managed by ~/.hermes/bb-tools/bb_state.py). No skills.config keys needed.
+#  - Secrets (recon/API keys) go in ~/.hermes/.env (chmod 600), NEVER here.
+#  - Browser automation (SPA/login/DOM-XSS) is configured separately — see
+#    config/config.mcp.example.yaml (Playwright MCP). Merge its mcp_servers block.
 # -----------------------------------------------------------------------------
-skills:
-  config:
-    bugbounty.root: "~/.hermes/bugbounty"
-    bugbounty.tick_budget: 40
-    bugbounty.default_rps: 5
-    bugbounty.monitor: true

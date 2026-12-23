@@ -1,109 +1,114 @@
-# otonom-skill — Autonomous Bug-Bounty Operator for Hermes
+# otonom-bughunt — Autonomous Bug-Bounty Stack for Hermes
 
-A **Hermes Agent** skill that runs bug-bounty engagements **100% autonomously** —
-recon → probe → enumerate → scan → triage → verify → report — for hours or days,
-**without ever stopping to ask you questions or offer options**. It is
-model-agnostic (works with whatever model Hermes is pointed at) and it *drives
-your existing* `~/.hermes/skills/bugbounty/*` skills rather than replacing them.
+A fused **Hermes Agent** stack that runs bug-bounty engagements **100% autonomously**
+— recon → hunt → verify → report — for hours or days, **without ever stopping to
+ask you questions**. It is model-agnostic (any model Hermes is pointed at) and it
+merges three frameworks into one non-duplicated system:
+
+| Layer | What it is |
+|---|---|
+| **Spine (execution)** | **Bijibyte** — `bb-orchestrator` → `bb-worker` → `bb-verifier` → `bb-reporter`, multi-agent via `delegate_task`, with **`bb_state.py`** (SQLite knowledge-graph) as the single source of truth, plus **31 domain skills** (web2 / web3 / protocol / mobile / crypto / toolchain). |
+| **Attack-brain + deep-audit** | **SuperElit V3.2** — the VHS P0–P6 evidence-first pipeline + 37 bibles, 10 batteries, toolchain and web3 PoCs. Loaded as *knowledge* while hunting, and as a full *deep-audit pipeline* for source code / smart contracts / mature fintech. |
+| **Autonomy** | **`autonomous-runner`** — the never-stop loop + Hermes `cron`/`goal` launch recipes + approvals config that make the whole thing run unattended for days. |
+
+> **Who-does-what, so nothing is duplicated:**
+> `skills/autonomous-runner/references/fusion-map.md`.
 
 ## Why it doesn't stop
 
 Hermes keeps an agent working via **Persistent Goals** (`/goal`, a judge
 auto-continues each turn), **`/loop … --forever`**, and **Cron** (a fresh session
-every tick). All of them pause the instant the agent turns to the user. So this
-skill is built around one contract:
+per tick). All of them pause the instant the agent turns to the user. So the
+`autonomous-runner` is built around one contract:
 
 > **Never end a turn with a question or a menu.** Pick the safest in-scope
-> default, log it, and keep going. A blocker blocks *one work item*, never the
-> mission.
+> default, log it (`bb_state.py add-fact … --tag DECISION`), and keep going. A
+> blocker blocks *one work item*, never the mission.
 
-Durability comes from keeping **all state on disk** (`scripts/bb.py`): queue,
-findings, phase, logs. A fresh cron session — even after a reboot — re-orients
-from disk and continues exactly where the last one stopped. That is what makes
-multi-day runs survive restarts and context resets.
+Durability comes from keeping **all state on disk** in `bb_state.py`
+(`~/.hermes/bb-workspaces/<target>/state.db`): scope, goals, assets, intents,
+facts, findings. A fresh cron session — even after a reboot — re-orients from
+disk and continues exactly where the last one stopped.
 
-## What's in here
+## Layout
 
 ```
-skills/bugbounty/
-  autonomous-operator/           # the orchestrator / never-stop loop
-    SKILL.md
-    references/ (autonomy-policy, workflow, skill-mapping)
-    templates/  (scope.example.yaml, report, skill-map, bundle, engagement)
-    scripts/    (bb.py state engine, bb_gate.sh completion gate)
-  finding-validation/            # Agents 1+2: adversarial, evidence-first validation
-    SKILL.md
-  finding-audit/                 # Agent 3: deep audit + narrative + final report
-    SKILL.md
+skills/
+  autonomous-runner/        # never-stop loop + cron/goal launch + fusion glue
+    references/ (autonomy-policy, fusion-map, validation-methodology, reporting-methodology)
+  bb-orchestrator/ bb-worker/ bb-verifier/ bb-reporter/   # Bijibyte spine
+  web2-* web3-* protocol-* mobile-* crypto-* flagship-toolchain   # 31 domain skills
+  superelit-v3/             # SuperElit V3.2 (VHS pipeline + bibles + batteries + toolchain)
+tools/
+  bb_state.py               # the one state engine → installs to ~/.hermes/bb-tools/
 config/
-  hermes-autonomous.config.yaml  # approvals/sandbox/network settings for unattended runs
+  hermes-autonomous.config.yaml   # approvals + sandbox + never-stop keys
+  config.mcp.example.yaml         # Playwright/browser MCP
 docs/
-  SETUP.md                       # VPS setup, config merge, safety checklist
-  RUNBOOK.md                     # launch (cron/goal/loop), watch, pause, recover
-install.sh                       # copy the 3 skills into ~/.hermes/skills/bugbounty/
+  SETUP.md   RUNBOOK.md
+install.sh
 ```
 
-## The finding pipeline
-
-Discovery is yours (recon/probe/enumerate/scan skills); **validation and
-reporting ship here** and the operator delegates to them automatically:
+## The engagement pipeline
 
 ```
-recon → probe → enumerate → scan        (your technique skills, or discovery)
-        → finding-validation             (Agents 1+2: confirm/refute, falsify,
-                                           reproducibility R0–R4, counterarguments)
-        → finding-audit                  (Agent 3: audit, strengthen narrative,
-                                           defensible CVSS, submission-ready report)
+bb-orchestrator  plan + delegate            (auth-first, breadth then depth, escalate)
+   → bb-worker    execute one intent         (Bijibyte domain skills + SuperElit bibles)
+   → bb-verifier  independent A/B repro       (confirm / false-positive / duplicate / inconclusive)
+   → bb-reporter  submit-ready report         (only CONFIRMED findings)
 ```
 
-Each finding carries a `verdict` (CONFIRMED / PARTIALLY_CONFIRMED / UNCONFIRMED /
-REFUTED / INCONCLUSIVE) and a `repro` level; only `validated` findings are
-reported, and the completion gate refuses "done" until every finding is terminal.
-`finding-validation` and `finding-audit` are your own red-team specs, preserved
-verbatim and wrapped so the operator can run them unattended, in scope, and
-without fabricating results.
+Validation and reporting depth come from the merged **Ray** methodology
+(`autonomous-runner/references/validation-methodology.md` &
+`reporting-methodology.md`) plus SuperElit's P4 evidence standard and P5/P6
+triage — all feeding the one operational verifier/reporter, never a second
+parallel path.
 
 ## Quick start
 
 ```bash
-./install.sh                              # into ~/.hermes/skills/bugbounty/
-# merge config/hermes-autonomous.config.yaml into ~/.hermes/config.yaml
-BB="python3 ~/.hermes/skills/bugbounty/autonomous-operator/scripts/bb.py"
-$BB init acme
-$EDITOR ~/.hermes/bugbounty/engagements/acme/scope.yaml   # fill from policy page
-$BB scope-show acme                                        # verify the parse
+./install.sh                              # skills → ~/.hermes/skills, bb_state.py → ~/.hermes/bb-tools
+# merge config/hermes-autonomous.config.yaml + config/config.mcp.example.yaml into ~/.hermes/config.yaml
 hermes gateway install
 hermes cron create "every 10m" \
-  "Advance the autonomous bug-bounty engagement for program acme per the autonomous-operator skill. ORIENT from disk; never ask questions; safe in-scope defaults only." \
-  --skill autonomous-operator --name bb-acme
+  "Advance the autonomous bug-bounty engagement for program acme by one step per the autonomous-runner skill. ORIENT from bb_state.py first. Never ask questions; safe in-scope defaults only; log and keep going." \
+  --skill autonomous-runner --name bb-acme
 ```
 Full instructions: **docs/SETUP.md** and **docs/RUNBOOK.md**.
 
-## The state engine (`bb.py`)
+## The state engine (`bb_state.py`)
 
-Stdlib-only (optional PyYAML), so it runs on any VPS. Commands:
-`init`, `scope-show`, `scope-check`, `queue add|next|done|list|stats|requeue`,
-`finding add|set|list`, `state get|set|show`, `tick`, `log`, `next-action`,
-`status`, `gate`. Run `bb.py --help`.
-
-Scope checking is **default-deny** with explicit-out-of-scope precedence and
-correct wildcard/CIDR handling — the operator never eyeballs scope, it asks
-`bb.py`.
+Per-target SQLite knowledge-graph at `~/.hermes/bb-workspaces/<target>/state.db`.
+Commands: `init`, `add-scope`, `add-goal`, `prove-goal`, `add-asset`,
+`mark-tested`, `list-untested`, `add-intent`, `update-intent`, `add-fact`,
+`add-finding`, `verify-finding`, `list-findings`, `overview`, `export-report`.
+Scope is `allow`/`deny` (default-deny); the agents never eyeball scope, they ask
+`bb_state.py`.
 
 ## Safety & authorisation
 
-This is for **authorised** security testing only (bug-bounty programs where you
-have permission). The system enforces, by design:
-- scope allowlist with default-deny; out-of-scope targets are auto-skipped;
-- non-destructive testing only (no DoS/stress, no data destruction/exfiltration);
-- program rate limits and disallowed-class rules;
-- a sandbox (Docker backend) and `allow_private_urls: false` to prevent
-  SSRF-to-self / metadata access.
-
-You are responsible for only loading programs you are authorised to test.
+For **authorised** testing only (programs you are permitted to test). Enforced by
+design: default-deny scope; non-destructive only (no DoS/stress, no data
+destruction/exfiltration beyond minimal PoC); program rate limits; a Docker
+sandbox and `security.allow_private_urls: false` (anti-SSRF / metadata). You are
+responsible for only loading programs you are authorised to test.
 
 ## Requirements
+
 - Hermes Agent (any configured model) on a VPS.
-- `python3`. Docker recommended for the sandbox.
-- Your own `bugbounty` technique skills (recon, scanners, etc.) — this
-  orchestrates them.
+- `python3` (bb_state.py is stdlib-only). Docker recommended for the sandbox.
+- Node/npx for the browser MCP (SPA/login/DOM-XSS audits).
+- Target toolchains as needed by SuperElit (its `setup-vps.sh` installs web3/APK
+  tooling); not required for basic web2 hunting.
+
+## Adding your own skills later
+
+Drop a new technique skill at `skills/<name>/` (flat, Bijibyte convention) and
+tell the worker to load it for the matching target class. Don't add a second
+orchestrator/state/verifier/reporter — extend the canonical ones or add
+knowledge references. See `fusion-map.md` → "Menambah skill baru".
+
+---
+
+Bijibyte and SuperElit are kept **verbatim**; the fusion is done entirely in
+`autonomous-runner` + docs, so each framework stays independently usable.

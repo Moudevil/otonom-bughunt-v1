@@ -1,0 +1,22 @@
+# Contoh konfigurasi MCP untuk ~/.hermes/config.yaml
+# Salin bagian `mcp_servers:` ini ke ~/.hermes/config.yaml sesuai kebutuhan lingkungan Anda.
+# File ini bersifat portabel dan tidak berisi kredensial/secret apa pun.
+
+mcp_servers:
+  # Browser automation (Playwright MCP) untuk audit SPA, alur login, dan DOM XSS
+  browser:
+    command: "npx"
+    args:
+      - "-y"
+      - "@playwright/mcp@latest"
+      - "--headless"
+      - "--isolated"
+      - "--no-sandbox"
+      - "--ignore-https-errors"
+
+  # Opsional: tambahkan mailbox MCP atau custom security MCP milik Anda sendiri di bawah ini
+  # mailbox:
+  #   command: "npx"
+  #   args: ["-y", "your-mailbox-mcp-package"]
+  #   env:
+  #     MAILBOX_API_KEY: "your_key_here"

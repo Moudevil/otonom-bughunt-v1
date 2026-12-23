@@ -1,22 +1,25 @@
-# Setup — autonomous bug-bounty operator on a Hermes VPS
+# Setup — autonomous bug-bounty stack on a Hermes VPS
 
-This gets you from "Hermes installed" to "running 100% autonomously for days".
+From "Hermes installed" to "running 100% autonomously for days".
 
 ## 0. Prerequisites
-- Hermes Agent installed on the VPS, with a model configured (`hermes model`).
-  The operator is model-agnostic — any provider Hermes supports works.
-- `python3` on PATH (the engine is stdlib-only; PyYAML optional).
-- Docker on the VPS if you use the recommended sandbox (strongly advised).
-- Your existing technique skills under `~/.hermes/skills/bugbounty/…`.
+- Hermes Agent installed, with a model configured (`hermes model`). The stack is
+  model-agnostic — any provider Hermes supports works.
+- `python3` on PATH (`bb_state.py` is stdlib-only).
+- Docker on the VPS for the recommended sandbox (strongly advised).
+- Node/npx for the browser MCP (SPA/login/DOM-XSS audits).
+- For SuperElit deep-audits: its web3/APK toolchain (`skills/superelit-v3/scripts/setup-vps.sh`).
 
-## 1. Install the skill
+## 1. Install
 ```bash
-git clone <this-repo> otonom-skill && cd otonom-skill
-./install.sh                 # copies skill into ~/.hermes/skills/bugbounty/
+git clone <this-repo> otonom-bughunt && cd otonom-bughunt
+./install.sh
 ```
-Confirm Hermes sees it:
+This copies every skill into `~/.hermes/skills/` and `bb_state.py` into
+`~/.hermes/bb-tools/`. Confirm Hermes sees them:
 ```bash
-hermes skills list | grep autonomous-operator   # or: hermes skills check
+hermes skills list | grep -E 'autonomous-runner|bb-orchestrator|superelit-v3'
+# or: hermes skills check
 ```
 
 ## 2. Configure for unattended operation (the important part)
@@ -31,51 +34,58 @@ approvals all default to `deny`). Merge the keys from
 - keep `approvals.deny`, the hardline blocklist, and
   `security.allow_private_urls: false` as your always-on safety floor.
 
+Also merge the `mcp_servers:` block from `config/config.mcp.example.yaml`
+(Playwright browser MCP) for SPA/login/DOM audits.
+
 Two postures:
 - **Recommended:** `approvals.mode: smart` + Docker backend + the three gates =
   `approve`. Unattended, but still contained.
 - **Max autonomy:** also set `approvals.mode: off` (full yolo). Only on a
   disposable sandbox you don't care about.
 
-Validate:
+Validate a representative command:
 ```bash
 hermes approvals test --tool terminal --args '{"command":"curl -s https://api.example.com"}'
 ```
 
 ## 3. Secrets (recon API keys, etc.)
 Put API keys in `~/.hermes/.env` (chmod 600), **never** in config.yaml or scope.
-Reference them from your technique skills via
-`required_environment_variables`. The operator itself needs no secrets.
+Reference them from skills via `required_environment_variables`. `bb_state.py`
+itself needs no secrets.
 
-## 4. Create an engagement
+## 4. Create an engagement (via the spine's state engine)
 ```bash
-BB="python3 ~/.hermes/skills/bugbounty/autonomous-operator/scripts/bb.py"
-$BB init acme
-$EDITOR ~/.hermes/bugbounty/engagements/acme/scope.yaml   # fill from policy page
-$BB scope-show acme                                        # verify the parse!
-$EDITOR ~/.hermes/bugbounty/engagements/acme/skill-map.yaml  # map your skills
+BB="python3 ~/.hermes/bb-tools/bb_state.py"
+$BB init --target acme --goal "Account takeover on any acme.com property"
+# Fill scope from the program policy page (default-deny; add every allow + deny):
+$BB add-scope --target acme --kind allow --value "*.acme.com"
+$BB add-scope --target acme --kind deny  --value "admin.acme.com"
+$BB add-goal  --target acme --text "IDOR / privilege escalation in billing"
+$BB overview  --target acme          # verify
 ```
+> Don't guess scope — take it from the program. If policy can't be obtained, do
+> not launch against that target.
 
-## 5. (Optional) one-command bundle
-```bash
-cp ~/.hermes/skills/bugbounty/autonomous-operator/templates/bundle.example.yaml \
-   ~/.hermes/skill-bundles/bb-auto.yaml
-$EDITOR ~/.hermes/skill-bundles/bb-auto.yaml   # add your technique skills
-hermes bundles reload
-```
+The simplest path is to let the agent do steps 4+ for you: launch
+`autonomous-runner` (step 6) and it runs `init` / `add-scope` / `add-goal` from
+the program policy during its first tick, per the `bb-orchestrator` init
+section.
+
+## 5. Browser & toolchain (optional, per target class)
+- SPA / OAuth / DOM-XSS → the Playwright MCP from step 2 is enough.
+- web3 / smart-contract / APK deep-audit → run SuperElit's installer once:
+  `bash ~/.hermes/skills/superelit-v3/scripts/setup-vps.sh` (installs Foundry,
+  Slither, Mythril, jadx/apktool, etc.).
 
 ## 6. Launch — see `RUNBOOK.md`
-Three supported drivers:
 - **Cron** (best for days-long, survives reboots) — §Runbook A.
-- **Goal** (`/goal`, best for an intensive within-session burst) — §Runbook B.
+- **Goal** (`/goal`, intensive within-session burst) — §Runbook B.
 - **Loop** (`/loop … --forever`) — §Runbook C.
 
 ## 7. Keep the daemon alive
-For cron-driven runs, install the gateway as a service so it survives reboots:
 ```bash
-hermes gateway install            # user service
-# on a Linux server you may prefer:
-sudo hermes gateway install --system
+hermes gateway install              # user service
+# or on a server:  sudo hermes gateway install --system
 ```
 Jobs live in `~/.hermes/cron/jobs.json` and survive restarts and `hermes update`.
 
@@ -83,5 +93,5 @@ Jobs live in `~/.hermes/cron/jobs.json` and survive restarts and `hermes update`
 - [ ] `terminal.backend: docker` (or another sandbox).
 - [ ] `security.allow_private_urls: false`.
 - [ ] Gateway not running as root; `~/.hermes/.env` is chmod 600.
-- [ ] `scope.yaml` filled and verified with `scope-show` BEFORE launch.
+- [ ] Scope filled and verified with `bb_state.py overview` BEFORE launch.
 - [ ] You are authorised on every program you load. Out of scope = never touch.
