@@ -1,5 +1,6 @@
 ---
 name: injection-checking
+disable-model-invocation: true
 description: >-
   Entry P1 category router for injection testing. Use when routing between XSS,
   SQLi, SSRF, XXE, SSTI, command injection, and NoSQL injection workflows based

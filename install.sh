@@ -39,7 +39,7 @@ fi
 TOP_SKILLS="$(find "$SKILLS_DST" -maxdepth 2 -name SKILL.md | wc -l | tr -d ' ')"
 IKONA_SKILLS="$(find "$SKILLS_DST/ikona" -name SKILL.md 2>/dev/null | wc -l | tr -d ' ')"
 SA_FILES="$(find "$SKILLS_DST/superagent" -type f 2>/dev/null | wc -l | tr -d ' ')"
-echo ">> Installed. $TOP_SKILLS top-level SKILL.md + $IKONA_SKILLS IKONA library skills + SUPERAGENT library ($SA_FILES files), all loaded on demand."
+echo ">> Installed. $TOP_SKILLS top-level SKILL.md + IKONA ($IKONA_SKILLS files: 1 door 'ikona' + reference-only sub-skills) + SUPERAGENT library ($SA_FILES files), all loaded on demand."
 if command -v python3 >/dev/null 2>&1; then
   python3 -m py_compile "$TOOLS_DST/bb_state.py" && echo "   bb_state.py compiles OK"
   python3 "$TOOLS_DST/bb_state.py" --help >/dev/null 2>&1 && echo "   bb_state.py --help OK"

@@ -1,5 +1,6 @@
 ---
 name: api-sec
+disable-model-invocation: true
 description: >-
   Entry P1 category router for API security. Use when choosing between API
   recon, authorization, token abuse, and hidden-parameter workflows before any

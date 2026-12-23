@@ -1,5 +1,6 @@
 ---
 name: turnstile-auth-fix
+disable-model-invocation: true
 category: security
 description: Fix captcha failures in auth forms.
 ---

@@ -1,5 +1,6 @@
 ---
 name: business-logic-hunter
+disable-model-invocation: true
 description: Use when auditing for logic flaws and economic abuse.
 ---
 

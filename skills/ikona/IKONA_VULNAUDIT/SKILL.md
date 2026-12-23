@@ -1,5 +1,6 @@
 ---
 name: web-vulnerability-audit
+disable-model-invocation: true
 category: security
 version: 1.0
 last_updated: 2026-08-29

@@ -1,5 +1,6 @@
 ---
 name: security-payload-banks
+disable-model-invocation: true
 description: "Use when fetching security payload banks from GitHub."
 version: 1.0.0
 author: IKONA

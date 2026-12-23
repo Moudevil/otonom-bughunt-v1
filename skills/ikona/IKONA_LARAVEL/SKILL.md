@@ -1,5 +1,6 @@
 ---
 name: laravel-pentest
+disable-model-invocation: true
 description: Pentest Laravel apps — debug leaks, WAF, webhooks.
 ---
 

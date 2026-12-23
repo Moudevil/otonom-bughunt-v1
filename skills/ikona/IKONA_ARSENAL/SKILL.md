@@ -1,5 +1,6 @@
 ---
 name: bug-bounty-arsenal
+disable-model-invocation: true
 description: "Toolset lengkap buat hunting bug bounty ($20k-$30k+). Recon, scanner 35 modul, PoC generator, tracking."
 version: 2.5.0
 author: IKONA + Qoder

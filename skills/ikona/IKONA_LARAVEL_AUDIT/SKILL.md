@@ -1,5 +1,6 @@
 ---
 name: laravel-security-audit
+disable-model-invocation: true
 description: Systematic vulnerability assessment of Laravel applications
 ---
 

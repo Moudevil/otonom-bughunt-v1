@@ -1,5 +1,6 @@
 ---
 name: business-logic-vuln
+disable-model-invocation: true
 description: >-
   Entry P1 category router for business logic testing. Use when workflow abuse,
   race conditions, pricing flaws, or multi-step state attacks matter more than

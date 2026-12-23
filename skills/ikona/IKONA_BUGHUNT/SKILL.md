@@ -1,5 +1,6 @@
 ---
 name: bug-hunting
+disable-model-invocation: true
 description: "Automated bug bounty hunting pipeline: scrape programs, scan vulnerabilities, generate PoC, send reports via email"
 version: 1.0.0
 author: Ikona Oni

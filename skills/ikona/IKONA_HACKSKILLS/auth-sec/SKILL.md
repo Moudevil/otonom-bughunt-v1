@@ -1,5 +1,6 @@
 ---
 name: auth-sec
+disable-model-invocation: true
 description: >-
   Entry P1 category router for authentication and authorization. Use when
   testing login flows, sessions, object authorization, JWT, OAuth, CORS, CSRF,

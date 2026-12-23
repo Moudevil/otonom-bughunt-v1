@@ -1,5 +1,6 @@
 ---
 name: forum-anti-hack
+disable-model-invocation: true
 description: "Use when building/auditing forums vs hacks. Exploit catalog."
 version: 1.0.0
 author: IKONA

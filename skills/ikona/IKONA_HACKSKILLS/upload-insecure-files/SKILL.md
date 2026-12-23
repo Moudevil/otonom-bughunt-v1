@@ -1,5 +1,6 @@
 ---
 name: upload-insecure-files
+disable-model-invocation: true
 description: >-
   Insecure file upload playbook. Use when testing upload validation, storage paths, processing pipelines, preview behavior, overwrite risks, and upload-to-RCE chains.
 ---

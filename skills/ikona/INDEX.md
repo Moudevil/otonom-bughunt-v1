@@ -7,6 +7,12 @@ orchestrator or a state engine — the Bijibyte spine (`bb-orchestrator` +
 path on demand** (exactly like SuperElit's bibles), rather than auto-loading all
 200 at once.
 
+> **One door.** The single invokable IKONA skill is **`ikona`**
+> (`skills/ikona/SKILL.md`). All ~200 sub-skills below are marked
+> `disable-model-invocation: true` (reference-only), so the router sees **one**
+> IKONA entry, not 201. Enter via `ikona` or this INDEX, then open the specific
+> playbook / reference / payload **by path**.
+
 Authorized testing only. Payloads/exploit scripts are offensive material — run
 them only against in-scope targets you are permitted to test, non-destructively.
 
@@ -78,7 +84,9 @@ race_test.py/jwt_test.py), `IKONA_ARSENAL` (bug-bounty-arsenal),
   api-endpoints.txt, bypass-headers.txt.
 
 ## How the runner uses IKONA
-`autonomous-runner` tells each `bb-worker` (per target class): open the matching
-`IKONA_BUGHUNTER/hunt-*` playbook, pull payloads from `IKONA_PAYLOADS`, consult
-`IKONA_HACKSKILLS/*` for depth, and only then escalate to `superelit-v3`. Every
-hypothesis still goes through `bb-verifier` / the P4 evidence gate.
+Enter through the single `ikona` skill (or this INDEX). Then `autonomous-runner`
+tells each `bb-worker` (per target class): open the matching `IKONA_BUGHUNTER/hunt-*`
+playbook **by path**, pull payloads from `IKONA_PAYLOADS`, consult `IKONA_HACKSKILLS/*`
+for depth, and only then escalate to `superelit-v3`. Load **one** playbook + at most
+one technique reference per intent. Every hypothesis still goes through `bb-verifier`
+/ the P4 evidence gate.

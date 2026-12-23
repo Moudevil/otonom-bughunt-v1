@@ -8,7 +8,7 @@ merges three frameworks into one non-duplicated system:
 | Layer | What it is |
 |---|---|
 | **Spine (execution)** | **Bijibyte** — `bb-orchestrator` → `bb-worker` → `bb-verifier` → `bb-reporter`, multi-agent via `delegate_task`, with **`bb_state.py`** (SQLite knowledge-graph) as the single source of truth, plus spine-side audit modules (web2 / web3 / protocol / mobile / crypto / toolchain). |
-| **Technique library (breadth)** | **IKONA** (`skills/ikona/`) — ~200 technique skills: 83 `hunt-*` bounty playbooks + 102 HACKSKILLS technique references + a 72-category payload bank + exploit-script templates + wordlists. The primary library workers load on demand. Navigator: `skills/ikona/INDEX.md`. |
+| **Technique library (breadth)** | **IKONA** (`skills/ikona/`) — ~200 technique skills: 83 `hunt-*` bounty playbooks + 102 HACKSKILLS technique references + a 72-category payload bank + exploit-script templates + wordlists. **One invokable door** (the `ikona` skill); the ~200 sub-skills are `disable-model-invocation` reference-only, opened by path so the router sees one IKONA entry, not 201. Navigator: `skills/ikona/INDEX.md`. |
 | **Attack-brain + deep-audit (depth)** | **SuperElit V3.2** — the VHS P0–P6 evidence-first pipeline + 37 bibles, 10 batteries, toolchain and web3 PoCs. Used when IKONA isn't deep enough, and as a full *deep-audit pipeline* for source code / smart contracts / mature fintech. |
 | **Doctrine + web3 labs** | **SUPERAGENT IRONCLAW** (`skills/superagent/`) — your own agent framework, merged as a **library** (V10's 158 skills, V7's Foundry audit labs + study corpus, a 14-tool toolkit). Its *engine is not run* — one engine only (see below). Navigator: `skills/superagent/INDEX.md`. |
 | **Autonomy** | **`autonomous-runner`** — the never-stop loop + Hermes `cron`/`goal` launch recipes + approvals config that make the whole thing run unattended for days. |
@@ -54,7 +54,7 @@ skills/
     scripts/discovery.py    # catalog + sources (disclose.io, security.txt, crt.sh, shodan/censys/fofa/github)
   bb-orchestrator/ bb-worker/ bb-verifier/ bb-reporter/   # Bijibyte spine
   web2-* web3-* protocol-* mobile-* crypto-* flagship-toolchain   # Bijibyte audit modules
-  ikona/                    # IKONA technique library (~200 skills + payloads + wordlists)
+  ikona/                    # IKONA library — one door (ikona/SKILL.md) + ~200 reference skills + payloads + wordlists
     INDEX.md                # navigator for the library
   superelit-v3/             # SuperElit V3.2 (VHS pipeline + bibles + batteries + toolchain)
   superagent/               # SUPERAGENT IRONCLAW (v10 + engine + v7 labs + toolkit), as a library

@@ -1,5 +1,6 @@
 ---
 name: nextjs-app-audit
+disable-model-invocation: true
 description: 'Audit Next.js apps: extract + invoke server actions.'
 version: 1.0.0
 author: IKONA

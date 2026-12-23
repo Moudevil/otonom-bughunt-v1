@@ -1,5 +1,6 @@
 ---
 name: unauthorized-access-common-services
+disable-model-invocation: true
 description: >-
   Unauthorized access playbook for common exposed services. Use when Redis, Rsync, PHP-FPM, AJP/Ghostcat, Hadoop YARN, H2 Console, or similar management interfaces are exposed without authentication.
 ---

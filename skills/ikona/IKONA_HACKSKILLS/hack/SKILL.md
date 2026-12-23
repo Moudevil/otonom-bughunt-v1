@@ -1,5 +1,6 @@
 ---
 name: hack
+disable-model-invocation: true
 description: >-
   Entry P0 primary router for HackSkills. Use when the task involves web
   application testing, API security assessment, recon, vulnerability triage,

@@ -19,7 +19,7 @@ sama.
 | State engine (satu sumber kebenaran) | **bb_state.py** (`~/.hermes/bb-tools/`) | engagement VHS SuperElit hanya untuk deep-audit; temuan final tetap ke bb_state |
 | Eksekusi 1 intent | **bb-worker** (Bijibyte) | muat playbook IKONA + bibles `superelit-v3` sesuai kelas target |
 | Modul audit per-domain (spine) | **skill `web2-*`/`web3-*`/`protocol-*`/`mobile-*`/`crypto-*`/`flagship-toolchain`** (Bijibyte) | tipis, terikat spine; detail teknik diambil dari IKONA/SuperElit |
-| **Pustaka teknik (breadth) + payload** | **`skills/ikona/`** (IKONA — playbook `hunt-*`, referensi HACKSKILLS, payload bank, wordlists) | lihat `skills/ikona/INDEX.md`; dimuat on-demand per kelas target |
+| **Pustaka teknik (breadth) + payload** | **`skills/ikona/`** — **satu pintu: skill `ikona`** (`SKILL.md`), sisanya reference-only | ~200 sub-skill (`hunt-*`, HACKSKILLS, pack) ditandai `disable-model-invocation`; dibuka by path via `skills/ikona/INDEX.md` |
 | Deep-audit / web3 / formal (depth) | **superelit-v3** (pipeline VHS P0–P6 + 37 bibles) | dipakai saat IKONA tak cukup dalam (code/contract/formal) |
 | Teknik + web3 Foundry labs + corpus (SUPERAGENT) | **`skills/superagent/`** (V10 + engine + v7 corpus) | library on-demand; lihat `skills/superagent/INDEX.md`. **Mesin TIDAK dijalankan**; semua entrypoint `disable-model-invocation`; **SOUL/persona BUKAN doktrin** (safety-contract `autonomy-policy`+`validation-methodology` menang); `hermes-crypto-agent` OFF (dompet/trading on-chain, di luar scope hunting) |
 | Tooling tambahan (recon/auth) | **`tools/`** (mis. `tools/turnstile/` — solver Cloudflare Turnstile) | dipanggil saat butuh; in-scope & non-destruktif |

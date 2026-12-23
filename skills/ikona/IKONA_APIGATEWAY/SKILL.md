@@ -1,5 +1,6 @@
 ---
 name: api-gateway-recon
+disable-model-invocation: true
 category: security
 trigger: 'API gateway reconnaissance — probe endpoints, auth, vectors'
 description: 'Probe APIs: fingerprint stack, map endpoints, detect auth.'

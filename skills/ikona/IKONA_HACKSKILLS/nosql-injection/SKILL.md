@@ -1,5 +1,6 @@
 ---
 name: nosql-injection
+disable-model-invocation: true
 description: >-
   NoSQL injection playbook. Use when MongoDB-style operators, JSON query objects, flexible search filters, or backend query DSLs may allow data or logic abuse.
 ---

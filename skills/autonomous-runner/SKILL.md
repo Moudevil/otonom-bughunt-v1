@@ -13,8 +13,9 @@ berhari-hari, dan **menyatukan** komponennya:
 - **Spine (eksekusi):** Bijibyte `bb-orchestrator` → `bb-worker` → `bb-verifier`
   → `bb-reporter`, dengan state di `python3 ~/.hermes/bb-tools/bb_state.py`.
 - **Pustaka teknik utama (breadth):** `skills/ikona/` — ~200 playbook `hunt-*` +
-  referensi HACKSKILLS + payload bank 72 kategori + wordlists. Dimuat on-demand
-  per kelas target. Navigator: `skills/ikona/INDEX.md`.
+  referensi HACKSKILLS + payload bank 72 kategori + wordlists. **Masuk lewat SATU
+  pintu: skill `ikona`** (`skills/ikona/SKILL.md`); sub-skill lain `disable-model-
+  invocation` (reference-only, dibuka by path). Navigator: `skills/ikona/INDEX.md`.
 - **Attack-brain + mode deep-audit (depth):** `superelit-v3` (VHS P0–P6, 37
   bibles, batteries, toolchain, web3 PoC) — dipakai saat IKONA kurang dalam, dan
   sebagai *pipeline audit mendalam* untuk target code/web3/fintech.
@@ -66,11 +67,12 @@ Muat `bb-orchestrator` dan jalankan satu putaran siklus paralelnya: buat 3–5
 intent (`add-intent`) lalu `delegate_task()` worker-worker. **Saat memberi
 instruksi ke worker, sisipkan fusion ini** (breadth → depth, inilah penggabungan
 IKONA + SuperElit ke dalam spine):
-- **IKONA dulu (pustaka teknik utama):** buka playbook
+- **IKONA dulu (pustaka teknik utama) — masuk lewat SATU pintu `ikona`:** muat
+  skill `ikona` / baca `skills/ikona/INDEX.md`, lalu buka **by path** playbook
   `skills/ikona/IKONA_BUGHUNTER/hunt-<kelas>/`, tarik payload dari
   `skills/ikona/IKONA_PAYLOADS/<kategori>/` + wordlist `skills/ikona/wordlists/`,
   dan untuk kedalaman teknik lihat `skills/ikona/IKONA_HACKSKILLS/<teknik>/`.
-  Navigator: `skills/ikona/INDEX.md`.
+  Sub-skill IKONA `disable-model-invocation` — jangan andalkan router memilihnya.
 - **Modul spine Bijibyte** yang relevan (`web2-*`, `web3-*`, `protocol-*`,
   `mobile-*`, `flagship-toolchain`) sebagai kerangka audit per-intent.
 - **SuperElit (depth)** kalau IKONA kurang dalam: bibles/batteries di

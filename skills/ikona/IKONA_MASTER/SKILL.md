@@ -1,5 +1,6 @@
 ---
 name: security-master
+disable-model-invocation: true
 description: "Use when pentesting, hardening, or auditing web apps."
 version: 1.0.0
 author: BREACH

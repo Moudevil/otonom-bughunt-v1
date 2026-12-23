@@ -1,5 +1,6 @@
 ---
 name: supabase-app-security-audit
+disable-model-invocation: true
 description: "Audit Supabase BaaS apps: RLS write paths, RPC nulls."
 version: 1.0.0
 author: Ikona Oni
