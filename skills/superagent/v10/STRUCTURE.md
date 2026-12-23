@@ -56,4 +56,4 @@ SUPERAGENT-V10/
 ## Entry flow
 `SKILL.md` → `AGENTS.md` (router) → `skills/00-core/skill-registry.md` (match intent) → load one skill from `skills/<NN-category>/`.
 
-★ = flagship 24/7 autonomous bug-bounty engine.
+★ = SUPERAGENT's own flagship bug-bounty engine — REFERENCE ONLY in this repo, NOT run. The operational engine is autonomous-runner + bb-orchestrator (one engine).

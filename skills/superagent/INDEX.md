@@ -5,8 +5,11 @@ SUPERAGENT is your own full autonomous-agent framework. In this repo it is
 second orchestrator. The one operational spine stays **Bijibyte**
 (`bb-orchestrator` + `bb_state.py`); running SUPERAGENT's engine *and* Bijibyte at
 once would duplicate the loop, the scope-gate and the reporter — exactly what we
-avoid. SUPERAGENT's router/soul/engine are kept as **reference doctrine + callable
-tools** the spine can draw on.
+avoid. SUPERAGENT's skills/labs are kept as **on-demand technique references +
+callable tools**. Its router/SOUL/engine are **NOT run** and are **NOT the
+operating doctrine** — the safety contract (`../autonomous-runner/references/autonomy-policy.md`
++ `validation-methodology.md`) governs behavior. Every SUPERAGENT entrypoint
+SKILL.md is marked `disable-model-invocation: true` so the router cannot pick it.
 
 Full altitude model: `../autonomous-runner/references/fusion-map.md`.
 
@@ -14,7 +17,7 @@ Full altitude model: `../autonomous-runner/references/fusion-map.md`.
 
 | Path | What | How it's used |
 |---|---|---|
-| `v10/` | **V10 IRONCLAW** pack (canonical): `SKILL.md` entrypoint, `AGENTS.md` router, `SOUL.md`/`IDENTITY.md` doctrine, **158 on-demand skills** under `v10/skills/<NN-category>/<name>.md`, `v10/tools/` (autopilot, bounty_discovery, bounty_gate, payload/report builders), `v10/workflows/`, `v10/hermes-bridge/` | Skills loaded **on demand** by intent (like IKONA). Doctrine read as reference. |
+| `v10/` | **V10 IRONCLAW** pack (canonical): `SKILL.md` (reference index, `disable-model-invocation` — NOT an entrypoint), `AGENTS.md` router, `SOUL.md`/`IDENTITY.md` doctrine, **158 on-demand skills** under `v10/skills/<NN-category>/<name>.md`, `v10/tools/` (autopilot, bounty_discovery, bounty_gate, payload/report builders), `v10/workflows/`, `v10/hermes-bridge/` | Skills loaded **on demand** by intent (like IKONA). Doctrine read as reference. |
 | `engine/` | SHARE's Hermes-adapted `superagent` engine: router, triage, secret_tripwire, swarm, team routing (`references/`, `scripts/`) | Reference for routing/triage ideas; not a second live router. |
 | `v7/` | **V7 IRONCLAW** corpus: `references/` (m*/sk* playbooks), `pack/` (AGENTS/SOUL, tools, drills, **audit + flash-arb Foundry labs**, **bug-report study corpus** of past contest reports) | Deep web3/audit knowledge + study corpus. Vendored `forge-std` was removed — `forge install foundry-rs/forge-std` in a lab to build. |
 | `toolkit/` | 14 portable V10 tools (`scripts/`), payload sets (`payloads/`), workflow keyword maps (`workflows/`) | Optional helpers. Where they overlap the spine (scope gate, report builder), **the spine is canonical** — use these only as alternatives. |
@@ -24,7 +27,16 @@ Full altitude model: `../autonomous-runner/references/fusion-map.md`.
 
 - **One engine only.** Do NOT start SUPERAGENT's autonomous loop / autopilot
   alongside `autonomous-runner` + `bb-orchestrator`. Autonomy = `autonomous-runner`;
-  state = `bb_state.py`; verify = `bb-verifier`; report = `bb-reporter`.
+  state = `bb_state.py`; verify = `bb-verifier`; report = `bb-reporter`. All
+  `superagent*` entrypoints are `disable-model-invocation` (reference-only).
+- **Persona/SOUL is NOT the operating doctrine.** SUPERAGENT SOUL/IDENTITY use
+  "default-GO / grey-area / mass-automation / no are-you-sure" language. The safety
+  contract wins: default-deny scope, authorized-only, non-destructive, respect rate
+  limits (`../autonomous-runner/references/autonomy-policy.md` + `validation-methodology.md`).
+- **`hermes-crypto-agent` is OFF.** Its copies (engine/, v10/, v7/pack, v7/references)
+  are a wallet/trading toolkit that handles private keys and moves real funds — OUT
+  OF SCOPE for authorized bug-bounty, marked `disable-model-invocation`. Never
+  auto-trigger it; use only if the operator explicitly asks for an on-chain op.
 - **Skills = on-demand knowledge.** V10's 158 skills and V7's playbooks join the
   breadth/depth knowledge pool with IKONA (breadth) and SuperElit (web3/depth).
   Load the one whose intent matches; don't preload.

@@ -1,6 +1,7 @@
 ---
 name: superagent-v7
-description: "SUPERAGENT V7 IRONCLAW — Sovereign Autonomous Agent Framework. 188 tools, 84 skills, audits, Z3/Mythril/Medusa level-up, 22 manual-review drills. Use when executing crypto ops, smart-contract audits, automation, content, security, CTF, team orchestration, or any autonomous agent task."
+disable-model-invocation: true
+description: "REFERENCE CORPUS - not an engine, do not auto-invoke. V7 smart-contract audit knowledge + Foundry labs + past-contest study corpus, read on demand for web3 depth. Operational engine = autonomous-runner + bb-orchestrator (one engine)."
 version: 7.0.0
 author: SUPERAGENT
 license: Commercial

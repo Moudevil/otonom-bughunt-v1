@@ -1,9 +1,9 @@
 ---
 name: superagent-v10
+disable-model-invocation: true
 title: "SUPERAGENT V10 IRONCLAW"
 version: "10.0.0"
-description: "Sovereign autonomous agent — 158 on-demand skills across security, web3, content, infra, engineering, AI, plus a 24/7 autonomous bug-bounty engine. Harness-agnostic."
-entrypoint: true
+description: "REFERENCE LIBRARY - not an engine, do not auto-invoke. On-demand technique skills + audit tools, read individually by intent. The autonomous bug-bounty engine is autonomous-runner + bb-orchestrator (one engine); SUPERAGENT autopilot is NOT run."
 pack: SUPERAGENT V10
 ---
 
