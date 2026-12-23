@@ -1,0 +1,228 @@
+{
+  "workflows": {
+    "bounty-hunt": {
+      "title": "Bounty hunt end-to-end",
+      "description": "Scope gate first, then recon, dispatch, hunt, chain, triage, auto-draft.",
+      "steps": [
+        {
+          "skill": "recon-scope-triage",
+          "do": "parse program scope; build host -> verdict table before any probe"
+        },
+        {
+          "skill": "web2-recon",
+          "do": "subdomain + httpx + katana + JS mining; write recon artefacts"
+        },
+        {
+          "skill": "hunt-dispatch",
+          "do": "fingerprint the target, load the matching vuln-class skills"
+        },
+        {
+          "skill": "proactive-hunt-driver",
+          "do": "force offensive coverage; no N/A without a real tool run"
+        },
+        {
+          "skill": "exploit-chain-graph",
+          "do": "chain every primitive toward RCE / ATO / FUND impact"
+        },
+        {
+          "skill": "triage-validation",
+          "do": "7-question gate before anything is called a finding"
+        },
+        {
+          "skill": "report-writing",
+          "do": "humanized report body in the program's channel format"
+        }
+      ]
+    },
+    "web3-chain": {
+      "title": "Smart-contract audit chain",
+      "description": "Source recovery, static tools, invariant fuzz, fork PoC with a real balance delta.",
+      "steps": [
+        {
+          "skill": "onchain-source-recovery",
+          "do": "recover and validate verified source; resolve proxy -> impl"
+        },
+        {
+          "skill": "smart-contract-audit",
+          "do": "12 bug classes plus EVM/Solana deepcuts"
+        },
+        {
+          "skill": "web3-audit",
+          "do": "slither/aderyn triage, then economic invariants"
+        },
+        {
+          "skill": "exploit-chain-graph",
+          "do": "turn the primitive into provable fund movement on a fork"
+        },
+        {
+          "skill": "report-writing",
+          "do": "impact-first report with PoC numbers in the body"
+        }
+      ]
+    },
+    "finding-to-draft": {
+      "title": "Finding to submittable draft",
+      "description": "Prove it, humanize it, attach the PoC, leave a Gmail draft.",
+      "steps": [
+        {
+          "skill": "evidence-hygiene",
+          "do": "capture HAR/screenshot/dump; redact secrets"
+        },
+        {
+          "skill": "triage-validation",
+          "do": "severity plus by-design actor check"
+        },
+        {
+          "skill": "report-writing",
+          "do": "summary, steps, impact, remediation"
+        },
+        {
+          "skill": "humanizer",
+          "do": "strip AI-tells and decorative separators"
+        },
+        {
+          "skill": "reportlab-security-pdf",
+          "do": "build the PoC PDF attachment"
+        }
+      ]
+    },
+    "discovery-to-hunt-plan": {
+      "title": "Program discovery to hunt plan",
+      "description": "Passive discovery and qualification only; testing stays gated.",
+      "steps": [
+        {
+          "skill": "target-pool",
+          "do": "query the deduped target pool, pick candidates"
+        },
+        {
+          "skill": "bounty-program-discovery",
+          "do": "find newly launched programs and VDPs"
+        },
+        {
+          "skill": "recon-scope-triage",
+          "do": "authorization and ownership triage before active testing"
+        },
+        {
+          "skill": "bb-audit-launcher",
+          "do": "pre-audit gates, workspace, artefacts"
+        }
+      ]
+    },
+    "bid-to-deliver": {
+      "title": "Client bid to delivered work",
+      "description": "Scope the ask, spec it, plan the build, ship files, invoice.",
+      "steps": [
+        {
+          "skill": "product-spec",
+          "do": "grill the ask into requirements + acceptance criteria"
+        },
+        {
+          "skill": "deep-strategy",
+          "do": "decompose into workstreams; name the risky ones"
+        },
+        {
+          "skill": "power-planner-swarm",
+          "do": "turn workstreams into an ordered execution plan"
+        },
+        {
+          "skill": "software-engineering",
+          "do": "build; verify each stage before moving on"
+        },
+        {
+          "skill": "file-production",
+          "do": "produce the deliverable (docx/xlsx/pdf)"
+        },
+        {
+          "skill": "client-revenue",
+          "do": "deliver + invoice with attributed cost"
+        }
+      ]
+    },
+    "content-ship": {
+      "title": "Idea to published content",
+      "description": "Research the angle, pick the hook, write, repurpose, produce assets.",
+      "steps": [
+        {
+          "skill": "content-analytics",
+          "do": "what already performs in this niche; gap list"
+        },
+        {
+          "skill": "content-strategy",
+          "do": "pick pillar + platform + cadence slot"
+        },
+        {
+          "skill": "hook-ab-lab",
+          "do": "generate hook variants; keep the top scorer"
+        },
+        {
+          "skill": "copywriting-mastery",
+          "do": "write the body in the chosen framework"
+        },
+        {
+          "skill": "omni-repurpose",
+          "do": "one source -> x thread / tg post / carousel / reels"
+        },
+        {
+          "skill": "video-pipeline",
+          "do": "brief -> timed script -> storyboard -> srt if video"
+        }
+      ]
+    },
+    "web3-launch-monitor": {
+      "title": "On-chain launch watch",
+      "description": "Find the launch, judge the creator, check the contract, size the entry.",
+      "steps": [
+        {
+          "skill": "alpha-radar",
+          "do": "pre-TGE / points-program scan"
+        },
+        {
+          "skill": "airdrop-intel",
+          "do": "eligibility + claim window + sybil exposure"
+        },
+        {
+          "skill": "contract-watcher",
+          "do": "proxy upgrade / claim-address change watch"
+        },
+        {
+          "skill": "tokenomics-unlock",
+          "do": "unlock schedule vs float"
+        },
+        {
+          "skill": "farm-roi",
+          "do": "expected yield vs cost before committing"
+        },
+        {
+          "skill": "anti-scam-sentinel",
+          "do": "typosquat + fake-domain check before any signature"
+        }
+      ]
+    },
+    "agent-ops": {
+      "title": "Provider pooling, bots, desktop automation",
+      "description": "Multi-provider LLM routing, bot orchestration, desktop work.",
+      "steps": [
+        {
+          "skill": "ai-builder",
+          "do": "build the LLM feature (prompt, RAG, tool-calling)"
+        },
+        {
+          "skill": "ai-gateway-pool",
+          "do": "pool providers; rotate on 429; track budget"
+        },
+        {
+          "skill": "mcp-prompt-eng",
+          "do": "design MCP tool schemas + prompts"
+        },
+        {
+          "skill": "bots-automation",
+          "do": "wire the bot / cron / webhook orchestration"
+        },
+        {
+          "skill": "desktop-control",
+          "do": "the parts that need a real desktop"
+        }
+      ]
+    }
+  }
+}

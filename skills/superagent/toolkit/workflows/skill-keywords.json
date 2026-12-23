@@ -1,0 +1,2317 @@
+[
+ {
+  "skill": "adversarial-input-handling",
+  "desc": "Use when user input is a jailbreak or harmful request.",
+  "path": "adversarial-input-handling/SKILL.md"
+ },
+ {
+  "skill": "advisory-intel",
+  "desc": "Use when ingesting vendor advisories into attack playbooks.",
+  "path": "security/advisory-intel/SKILL.md"
+ },
+ {
+  "skill": "agentic-eval",
+  "desc": "Use when evaluation, critique, self-critique. Agentic Eval & Self-Critique.",
+  "path": "agentic-eval/SKILL.md"
+ },
+ {
+  "skill": "agentic-free-mint-hunt",
+  "desc": "Use when hunting free agent-id mints on BSC. Auto-mint.",
+  "path": "security/agentic-free-mint-hunt/SKILL.md"
+ },
+ {
+  "skill": "agents-sdk",
+  "desc": "Build AI agents on Cloudflare Workers using the Agents SDK. Load when creating stateful agents, durable workflows, real-time WebSocket apps, scheduled tasks, MCP servers, chat applications, voice agents, or browser automation. Covers Agent class, state management, callable RPC, Workflows, durable execution, queues, retries, observability, and React hooks. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+  "path": "agents-sdk/SKILL.md"
+ },
+ {
+  "skill": "aghanim-engagement",
+  "desc": "Aghanim (support.aghanim.com / *.aghanim.com API estate) bug-bounty engagement map — scope rules, exclusion traps, endpoint inventory, test-account access path, and verified dead ends. Load before hunting aghanim.com.",
+  "path": "security/aghanim-engagement/SKILL.md"
+ },
+ {
+  "skill": "ai-builder",
+  "desc": "Use when LLM, prompt, claude API. Inference Systems & AI Builder.",
+  "path": "ai-builder/SKILL.md"
+ },
+ {
+  "skill": "ai-gateway-pool",
+  "desc": "Use when proxy, Cloudflare, Workers AI. Multi-Provider AI Gateway & Proxy Pool.",
+  "path": "ai-gateway-pool/SKILL.md"
+ },
+ {
+  "skill": "ai-scanner-detection",
+  "desc": "Blue-team view of autonomous AI-driven scanning and exploitation: what a defender can observe on the wire (target view) and on a host where such a framework ran (forensic view), our own behavioural detection rules, and what OUR scans look like to a client SOC. Use when asked to detect/defend against AI scanners, write detection rules, brief a client on scan visibility, or triage a suspected host.",
+  "path": "security/ai-scanner-detection/SKILL.md"
+ },
+ {
+  "skill": "ai-soul-philosophy",
+  "desc": "AI Identity & Soul: what a soul document is, session continuity, the self-as-matrix philosophy.",
+  "path": "ai-soul-philosophy/SKILL.md"
+ },
+ {
+  "skill": "airdrop-intel",
+  "desc": "Use when eligibility airdrop, skor airdrop, layak airdrop. Airdrop Intelligence.",
+  "path": "airdrop-intel/SKILL.md"
+ },
+ {
+  "skill": "aiven-audit",
+  "desc": "Audit Aiven Bugcrowd program (console/api/DBaaS).",
+  "path": "security/aiven-audit/SKILL.md"
+ },
+ {
+  "skill": "alpha-radar",
+  "desc": "Use when alpha airdrop, pre-TGE, points program. Pre-TGE Alpha Radar.",
+  "path": "alpha-radar/SKILL.md"
+ },
+ {
+  "skill": "android-broker-ipc-audit",
+  "desc": "Audit an Android APK's exported IPC surface (services/activities/receivers) for missing caller validation. Use when a bug-bounty scope includes a mobile app (MSAL/ADAL brokers, Authenticator, SSO agents, token-sharing services) and you need to find unauthorized token/account access. Covers the per-operation validateCallingApp coverage technique, manifest permission checks, and the false-positive traps.",
+  "path": "security/android-broker-ipc-audit/SKILL.md"
+ },
+ {
+  "skill": "anti-scam-sentinel",
+  "desc": "Use when situs palsu, domain palsu, typosquat. Anti-Scam Sentinel.",
+  "path": "anti-scam-sentinel/SKILL.md"
+ },
+ {
+  "skill": "api-authz-probe-ordering",
+  "desc": "Map API auth models and hunt BOLA on JSON APIs — API version negotiation (400 invalid-version), hosted-model inference APIs, tenant-substitution sweeps.",
+  "path": "security/api-authz-probe-ordering/SKILL.md"
+ },
+ {
+  "skill": "api-integration",
+  "desc": "Use when REST, webhook, midtrans. Protocol Binding & Service Bridge.",
+  "path": "api-integration/SKILL.md"
+ },
+ {
+  "skill": "api-route-inventory",
+  "desc": "Use when you need a target's full API route list.",
+  "path": "security/api-route-inventory/SKILL.md"
+ },
+ {
+  "skill": "apk-redteam-pipeline",
+  "desc": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates, intent-injection probes. Built from an authorized external red-team engagement where 7 APKs were pulled manually, 4 download attempts truncated, and a hardcoded JWT + 30 internal API endpoints were recovered from one of the apps. Use when target has a mobile app catalogue (Play Store developer page), when you find an APK URL hosted on a web server, or when post-recon mentions \"mobile app\" in scope.",
+  "path": "apk-redteam-pipeline/SKILL.md"
+ },
+ {
+  "skill": "appsec-fyi",
+  "desc": "Use for source-cited per-class web2 attack techniques.",
+  "path": "security/appsec-fyi/SKILL.md"
+ },
+ {
+  "skill": "architecture-diagram",
+  "desc": "Dark-themed SVG architecture/cloud/infra diagrams as HTML.",
+  "path": "creative/architecture-diagram/SKILL.md"
+ },
+ {
+  "skill": "argus",
+  "desc": "Argus — the all-seeing scanner suite. Six automated scanners for high-value web + LLM bug classes — CORS misconfiguration (origin reflection / null / credentialed read), CRLF & host-header injection, NoSQL injection (operator auth-bypass / $where blind), JWT attacks (alg:none / RS256→HS256 confusion / secret crack), out-of-band confirmation of blind SSRF/XXE/SQLi/RCE/Log4Shell via interactsh, and an LLM red-team corpus (prompt-injection / jailbreak / system-prompt leak / exfil / indirect injection). Use when a target exposes a JSON API, a login endpoint, JWT auth, a parameter that might reach the server, a chatbot/agent, or any endpoint suspected of a blind/out-of-band bug.",
+  "path": "argus/SKILL.md"
+ },
+ {
+  "skill": "artex-integration",
+  "desc": "Use when wiring ARTEX autonomous pentest lane into 0A-0F.",
+  "path": "security/artex-integration/SKILL.md"
+ },
+ {
+  "skill": "artifact-backed-claims",
+  "desc": "Claim discipline: artifact-backed proof, controls, negative and coverage claims.",
+  "path": "security/artifact-backed-claims/SKILL.md"
+ },
+ {
+  "skill": "asset-reader-lfi-source-leak",
+  "desc": "Use when a static-asset loader takes a file path (share.php?f=) and leaks source or config.",
+  "path": "security/asset-reader-lfi-source-leak/SKILL.md"
+ },
+ {
+  "skill": "attack-flows",
+  "desc": "End-to-end attack flows built from the existing hunt-* skills: dangling-domain takeover, zombie/undocumented API to production data, and adjacent variants. Use when you want a ready path from recon to proven impact instead of probing class by class.",
+  "path": "attack-flows/SKILL.md"
+ },
+ {
+  "skill": "attack-flows-db-web3",
+  "desc": "Two more end-to-end flows: (1) attacking the DATABASE layer through every reachable surface, (2) web3 smart-contract flow from bytecode to proven impact. Use alongside attack-flows; every step names the skill and depth target.",
+  "path": "attack-flows-db-web3/SKILL.md"
+ },
+ {
+  "skill": "attack-surface-index",
+  "desc": "Reverse index: target FEATURE -> first probe -> lab -> PoC repo. Use during 0B/0C when recon has just told you what the target HAS, and you need to know what to try before marking a class N/A. Covers RCE, IDOR/BOLA and ATO first.",
+  "path": "attack-surface-index/SKILL.md"
+ },
+ {
+  "skill": "audiocraft",
+  "desc": "AudioCraft: MusicGen text-to-music, AudioGen text-to-sound.",
+  "path": "mlops/models/audiocraft/SKILL.md"
+ },
+ {
+  "skill": "audit-context-building",
+  "desc": "Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. Use when starting an audit, threat model, or architecture review on unfamiliar code, and before any vulnerability-hunting pass.",
+  "path": "tob/audit-context-building/SKILL.md"
+ },
+ {
+  "skill": "audit-execution-discipline",
+  "desc": "Execution-first audit pipeline, evidence gates, tool mapping, and rework.",
+  "path": "security/audit-execution-discipline/SKILL.md"
+ },
+ {
+  "skill": "audit-pipeline-operations",
+  "desc": "Run, resume and tear down audit pipeline runs: gates, stalls, resume, artifact purge, and wiring a new bug class into the sink engine.",
+  "path": "audit-pipeline-operations/SKILL.md"
+ },
+ {
+  "skill": "audit-runbook",
+  "desc": "Enforced audit SOP — phases, differential, ledger.",
+  "path": "audit-runbook/SKILL.md"
+ },
+ {
+  "skill": "auth-surface-parity",
+  "desc": "Use when an app has 2+ auth surfaces (REST/GraphQL).",
+  "path": "security/auth-surface-parity/SKILL.md"
+ },
+ {
+  "skill": "authed-webapp-audit",
+  "desc": "Audit authenticated web apps: account minting, CDP browser driving, MFA, session hygiene, SPA hidden/shadow API surfaces, passwordless OTP & magic-link auth, and unified webmail inboxes (mail.com/web.de/GMX).",
+  "path": "security/authed-webapp-audit/SKILL.md"
+ },
+ {
+  "skill": "auto-monetization",
+  "desc": "Use for autonomous monetization engine — triggers: monetize otomatis, auto revenue, passive income, auto jual, auto pricing, dynamic pricing.",
+  "path": "auto-monetization/SKILL.md"
+ },
+ {
+  "skill": "autonomous-exploration",
+  "desc": "Dual-graph exploration tracking, dependency-gated step ledger, cross-worker trace exchange, and on-demand traffic recording for audits. ARTEX-inspired, clean-room. ADDITIVE sidecar - safe alongside the existing 0A-0F pipeline.",
+  "path": "security/autonomous-exploration/SKILL.md"
+ },
+ {
+  "skill": "autonomous-vuln-researcher",
+  "desc": "Autonomous vulnerability hunting: user gives a target, agent finds and validates vulns without stopping. Orchestrates subagents, uses all security skills, full lifecycle.",
+  "path": "autonomous-vuln-researcher/SKILL.md"
+ },
+ {
+  "skill": "autopilot-bounty",
+  "desc": "Nonstop bounty loop: pick target from pool, run 0A-0F, validate 3x, draft Gmail with PDF PoC, deep-dive 3x, move to next target. Use when the operator says \"jalankan nonstop sampai saya suruh berhenti\".",
+  "path": "autopilot-bounty/SKILL.md"
+ },
+ {
+  "skill": "aylo-audit",
+  "desc": "Aylo/Pornhub bug-bounty engagement (Intigriti \"Pornhub BBP\") — live scope, RoE that bites, estate map, shadow-API list, tube8 wildcard/staging fleet, and the account+captcha state. Load when the target is pornhub.com, youporn.com, redtube.com, tube8.com, thumbzilla.com or any Aylo property.",
+  "path": "security/aylo-audit/SKILL.md"
+ },
+ {
+  "skill": "baas-data-exposure",
+  "desc": "Use when a web app ships a Supabase/Firebase client key.",
+  "path": "security/baas-data-exposure/SKILL.md"
+ },
+ {
+  "skill": "bankr-audit",
+  "desc": "Bankr (bankr.bot) bug-bounty engagement — scope, API map, headless account provisioning, and what is already proven/negative.",
+  "path": "security/bankr-audit/SKILL.md"
+ },
+ {
+  "skill": "baoyu-article-illustrator",
+  "desc": "Article illustrations: type × style × palette consistency.",
+  "path": "creative/baoyu-article-illustrator/SKILL.md"
+ },
+ {
+  "skill": "baoyu-comic",
+  "desc": "Knowledge comics (知识漫画): educational, biography, tutorial.",
+  "path": "creative/baoyu-comic/SKILL.md"
+ },
+ {
+  "skill": "batch-parallel",
+  "desc": "Use when bulk, mass, queue. Batch / Parallel Operations.",
+  "path": "batch-parallel/SKILL.md"
+ },
+ {
+  "skill": "bb-2026-attack-surface",
+  "desc": "Use for race, GraphQL, RAG/LLM, cache bugs — 2026's top pay.",
+  "path": "security/bb-2026-attack-surface/SKILL.md"
+ },
+ {
+  "skill": "bb-audit-launcher",
+  "desc": "Bug Bounty Audit Launcher — pre-audit workflow with HARD GATES. Load skills, follow phases, check 219 boxes.",
+  "path": "security/bb-audit-launcher/SKILL.md"
+ },
+ {
+  "skill": "bb-learning-layer",
+  "desc": "Use when tool failures repeat across audit runs.",
+  "path": "security/bb-learning-layer/SKILL.md"
+ },
+ {
+  "skill": "bb-local-toolkit",
+  "desc": "Local-tooling companion to the bug-bounty orchestrator — carries the SAME complete bug-bounty workflow, but reach for THIS variant when you also need to resolve where tools, wordlists, and clones are installed on the local machine (jhaddix, SecLists, trufflehog, ffuf, dalfox, ghauri); for pure orchestration/routing use the bug-bounty skill. Workflow it covers — recon (subdomain enumeration, asset discovery, fingerprinting, HackerOne scope, source code audit), pre-hunt learning (disclosed reports, tech stack research, mind maps, threat modeling), vulnerability hunting (IDOR, SSRF, XSS, auth bypass, CSRF, race conditions, SQLi, XXE, file upload, business logic, GraphQL, HTTP smuggling, cache poisoning, OAuth, timing side-channels, OIDC, SSTI, subdomain takeover, cloud misconfig, ATO chains, agentic AI), LLM/AI security testing (chatbot IDOR, prompt injection, indirect injection, ASCII smuggling, exfil channels, RCE via code tools, system prompt extraction, ASI01-ASI10), A-to-B bug chaining (IDOR→auth bypass, SSRF→cloud metadata, XSS→ATO, open redirect→OAuth theft, S3→bundle→secret→OAuth), bypass tables (SSRF IP bypass, open redirect bypass, file upload bypass), language-specific grep (JS prototype pollution, Python pickle, PHP type juggling, Go template.HTML, Ruby YAML.load, Rust unwrap), and reporting (7-Question Gate, 4 validation gates, human-tone writing, templates by vuln class, CVSS 3.1, PoC generation, always-rejected list, conditional chain table, submission checklist). Use when you need the local install path of a tool / wordlist / clone for a hunt, or as the full-workflow variant when operating from this local toolkit; for general routing use the bug-bounty skill. 中文触发词：漏洞赏金、安全测试、渗透测试、漏洞挖掘、信息收集、子域名枚举、XSS测试、SQL注入、SSRF、安全审计、漏洞报告",
+  "path": "bb-local-toolkit/SKILL.md"
+ },
+ {
+  "skill": "bb-methodology",
+  "desc": "Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-phase non-linear hunting workflow with the critical thinking framework (developer psychology, anomaly detection, What-If experiments). Routes to all other skills based on current hunting phase. Also use when asking \"what should I do next\" or \"where am I in the process.",
+  "path": "bb-methodology/SKILL.md"
+ },
+ {
+  "skill": "betterteam-audit",
+  "desc": "betterteam.com bug-bounty — current scope (rewritten 2026-10-25), auth model, 24-endpoint dashboard API, legacy Rails surface, and the exhaustive negative matrix. Load when resuming the betterteam engagement.",
+  "path": "security/betterteam-audit/SKILL.md"
+ },
+ {
+  "skill": "binance-agentic-wallet",
+  "desc": "Use when the user mentions wallet connect/sign in/sign out, check balance, send/transfer tokens, swap/buy/sell tokens, DEX trade, limit/market order, cancel order, get a quote, transaction history, wallet settings, daily limit, slippage, MEV protection, supported chains, send to ENS domain, send to .eth or .bnb name, resolve domain name to address, domain-based transfer, send to .ai Agent ID name, Agent ID claim status, whether I claimed my .ai space id / Agent ID, get my .ai domain, prediction market, place prediction, redeem winnings, prediction PnL, x402 payment, HTTP 402 Payment Required, check/revoke/manage token approvals, DeFi protocols, staking, liquidity pool, LP, yield farming, deposit, redeem, stake, unstake, claim rewards/fees, health factor, APY, TVL, sign external transaction, contract call, sign message, EIP-712, developer mode, speed up/cancel/replace transaction, pending/stuck transactions, gas price, gas fee, network fee, fee levels, gas tiers, or any on-chain wallet operation.",
+  "path": "binance-agentic-wallet/SKILL.md"
+ },
+ {
+  "skill": "blocked-page-recovery",
+  "desc": "Recover blocked/paywalled/WAF'd pages via fallbacks.",
+  "path": "research/blocked-page-recovery/SKILL.md"
+ },
+ {
+  "skill": "bnb-tx-ops",
+  "desc": "Use for BSC chain-56 tx via baw: list, sell, swap.",
+  "path": "security/bnb-tx-ops/SKILL.md"
+ },
+ {
+  "skill": "bot-protected-target-testing",
+  "desc": "Use when a web target returns 403/429 for curl, wget, headless browsers or scanners (Akamai, Cloudflare, DataDome, PerimeterX, Imperva, Kasada) — how to build a harness that actually gets through, how to extract the real API surface from minified front-end bundles, and how to stay inside VDP scope while doing it.",
+  "path": "security/bot-protected-target-testing/SKILL.md"
+ },
+ {
+  "skill": "bots-automation",
+  "desc": "Use when telegram bot, cron, webhook. Process Orchestration & Bots.",
+  "path": "bots-automation/SKILL.md"
+ },
+ {
+  "skill": "bounty-program-discovery",
+  "desc": "Use when finding new just-launched bug bounty targets.",
+  "path": "security/bounty-program-discovery/SKILL.md"
+ },
+ {
+  "skill": "box",
+  "desc": "Box manages cloud files, sharing, search, and metadata.",
+  "path": "productivity/box/SKILL.md"
+ },
+ {
+  "skill": "brilliantdirectories-audit",
+  "desc": "Hunt Brilliant Directories (BD) platform software — public bounty scope, /wapi/widget unauth widget router, REST API v2 auth model, trial-site provisioning, MCP repo docs. Use when the target is brilliantdirectories.com, a directoryup.com / managemydirectory.com trial site, or any BD-powered directory site.",
+  "path": "security/brilliantdirectories-audit/SKILL.md"
+ },
+ {
+  "skill": "bug-bounty",
+  "desc": "Use when hunting bug bounties or authorized testing. UNIFIED: covers web/API, smart contracts, DeFi, SaaS, LLM red-teaming, all platforms.",
+  "path": "security/bug-bounty/SKILL.md"
+ },
+ {
+  "skill": "bug-bounty-disclosure",
+  "desc": "Skill end-to-end buat authorized/good-faith bug bounty & coordinated vulnerability disclosure ke developer atau pemilik projek — untuk SEMUA jenis bug (web, API, infra, mobile, cloud, smart contract/web3, agent/LLM), crypto maupun non-crypto. Pakai skill ini setiap kali user mau triase & verifikasi temuan, bikin PoC, NYARI kontak dev/owner (security.txt, SECURITY.md, GitHub, WHOIS, on-chain, sosmed), dan KIRIM laporan via email — baik target punya program bug bounty terdaftar (HackerOne/Immunefi/dll) maupun proyek tanpa program resmi. Trigger juga kalau user nyebut \"report bug ke dev\", \"disclosure\", \"lapor kerentanan\", \"cari kontak owner projek\", \"kirim report email\", \"responsible disclosure\", \"bug bounty\" — walau ga eksplisit bilang \"skill\". Sisi disclosure jalan buat proyek apapun; dasar pengetesan harus sah/good-faith.",
+  "path": "bug-bounty-disclosure/SKILL.md"
+ },
+ {
+  "skill": "bug-bounty-exhaustive-testing",
+  "desc": "Enforce exhaustive multi-skill loading during audits.",
+  "path": "security/bug-bounty-exhaustive-testing/SKILL.md"
+ },
+ {
+  "skill": "bug-report-delivery",
+  "desc": "PDF bug report: use skill format, deliver to chat.",
+  "path": "bug-report-delivery/SKILL.md"
+ },
+ {
+  "skill": "bugbounty-playbook",
+  "desc": "External reference library mirrored from https://bugbounty.info/ (\"The Bug Bounty Playbook\") — 186 pages of TTPs, methodology, tradecraft, attack-surface deep-dives, pre-built exploit chains, recon playbooks, reporting templates and program/business notes. Use as a browsing/reading reference when you want a second opinion on a technique, need a step-by-step chain (XSS→ATO, SSRF→cloud RCE, IDOR→ATO, OAuth→ATO, race→financial, SSTI→RCE), want per-surface TTPs (Web/API/Cloud/CI-CD/AI-LLM/Mobile/ Web3), recon playbook detail, or report-writing/structure guidance. Complements — does not replace — bb-methodology, security-arsenal, web2-vuln-classes, triage-validation, report-writing, security-recon and the hunt-* family. Read-only reference — pull a page, apply it, don't treat this as the orchestrator.",
+  "path": "bugbounty-playbook/SKILL.md"
+ },
+ {
+  "skill": "bugcrowd-reporting",
+  "desc": "Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manual severity override when VRT defaults underrate impact, severity-request paragraph as first body section, OOS-clause rebuttal templates (rate limiting on auth-flow endpoints, debug-info framing, user-enumeration with sensitive PII, theoretical-issue counter), chained-finding cross-reference patterns, target selection for QA-vs-prod programs, researcher-side hygiene (Bugcrowdninja email alias, account state restoration, friendly-tester posture). Use when filing a Bugcrowd submission, when VRT default seems wrong, when triager closes as OOS or downgrades severity, when chaining linked submissions, or when scope distinguishes production from QA. Pairs with report-writing and triage-validation.",
+  "path": "bugcrowd-reporting/SKILL.md"
+ },
+ {
+  "skill": "burna-audit",
+  "desc": "Use when hunting Burna AI (burna.ai) clinical SaaS bounty.",
+  "path": "security/burna-audit/SKILL.md"
+ },
+ {
+  "skill": "bwallet-audit",
+  "desc": "bWallet/bWalletX (b-Aware) — scope, email channel, reward tiers, the ~40-row dedup map of already-fixed reports, and what round 1 verified sound. Load when resuming the bwallet engagement.",
+  "path": "security/bwallet-audit/SKILL.md"
+ },
+ {
+  "skill": "camoufox",
+  "desc": "Camofox-browser headless stealth browser server (port 9377) — tab lifecycle, snapshot API, /evaluate isolated-world injection pattern, type/click/evaluate endpoints, manual install fix on Windows, idle-reaper pitfall. Includes CloakBrowser persistent-daemon fallback (scripts/stealth_browser_daemon.py) when Camofox/browser-tool is not usable. Use when stealth browser automation is needed (anti-bot/SPA targets like Bugcrowd, captcha-gated flows) or when \"Version information not found\" / \"Tab not found\" / \"browser_launch_timeout\" / tab reaping errors appear, or when page JS globals are invisible from evaluate. Covers reCAPTCHA v2 keyboard/coordinate solving and network forensics via Performance API. Also runs a persistent browser-session daemon (bd.py / bctl.py) so a multi-step engagement survives across steps.",
+  "path": "automation/camoufox/SKILL.md"
+ },
+ {
+  "skill": "cargo-fuzz",
+  "desc": "Sets up and runs cargo-fuzz, the standard fuzzing tool for Cargo-based Rust projects. Covers cargo fuzz init, the nightly toolchain requirement, fuzz_target! harnesses, Arbitrary-derived structured inputs, sanitizer options, cargo fuzz coverage, and reproducing a crash artifact. Use when fuzzing a Rust crate, writing a fuzz_target!, exercising unsafe blocks or FFI in Rust, or triaging a cargo fuzz crash.",
+  "path": "tob/cargo-fuzz/SKILL.md"
+ },
+ {
+  "skill": "chain-to-impact",
+  "desc": "Chain a primitive to impact when a hunt returns only Low.",
+  "path": "security/chain-to-impact/SKILL.md"
+ },
+ {
+  "skill": "chaingpt-audit",
+  "desc": "ChainGPT (chaingpt.org) bug bounty — scope, backend map, auth, findings.",
+  "path": "security/chaingpt-audit/SKILL.md"
+ },
+ {
+  "skill": "cicd-security",
+  "desc": "CI/CD pipeline security hunting — GitHub Actions workflow injection, secret exfiltration, self-hosted runner poisoning, dependency confusion, OIDC token theft, and supply chain attacks. Covers sisakulint scanning, manual workflow analysis, and chaining CI/CD bugs into critical findings. Use when a target has public repos, GitHub Actions, CircleCI, Jenkins, or GitLab CI.",
+  "path": "cicd-security/SKILL.md"
+ },
+ {
+  "skill": "client-artifact-recon",
+  "desc": "Reverse-engineer a client-side artifact to recover the backend API it talks to — browser extensions, desktop installers (Windows MSI/EXE, macOS DMG/PKG), and browser-isolation / disposable-browser infrastructure. Use when the website is a decoy, when the API map must come from a shipped binary or bundle, or when a client attaches its own signed/tokenised headers that a plain replay cannot reproduce.",
+  "path": "security/client-artifact-recon/SKILL.md"
+ },
+ {
+  "skill": "client-revenue",
+  "desc": "Use for client revenue engine — triggers: client revenue, garapan, harvest, scrape API, anti-browser, parse curl, mass akun.",
+  "path": "client-revenue/SKILL.md"
+ },
+ {
+  "skill": "client-reverse",
+  "desc": "Client-side request-signing and anti-bot token reversal for bug bounty — when a request carries a sign/sig/hmac/token/nonce/timestamp/X-Sensor header that Burp Repeater cannot replay, recover the signer just enough to reproduce the request outside the client. Packet-first staging (capture real request → prove replay works → only reverse if replay fails) across the locate→recover→runtime→validation→replay spine. Covers tracing backward from the signature field (writer→builder→entry→source), isolating user-mutable sign inputs (timestamp/nonce/deviceId/body) vs constants (secret key), hooking fetch/XHR in DevTools, JS deobfuscation basics (webpack/wasm/JSVMP), and the bounty payoff: reach the protected API to then hunt IDOR/auth/business-logic. Use when Burp/mitmproxy replay of a signed or anti-bot-gated request fails and you suspect a client-computed field is blocking you.",
+  "path": "client-reverse/SKILL.md"
+ },
+ {
+  "skill": "cloud-iam-deep",
+  "desc": "Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enumeration (aws iam, az role, gcloud iam), STS/AssumeRole chaining, Azure Managed Identity abuse (via SSRF/leak), GCP service account JSON abuse, IMDSv1/v2 attacks via SSRF, K8s ServiceAccount token privilege analysis once held (token discovery / cluster exposure is owned by hunt-k8s), role-trust-policy confused-deputy, cross-account assume-role enumeration, IAM privilege escalation patterns (24+ AWS, 8+ Azure, 6+ GCP), and AWS Cognito Identity Pool unauthenticated-role attack chain (GetId → GetCredentialsForIdentity → IAM role abuse). Built for the case where recon yields a credential (key, JSON, token) and you need to know what it grants and how to escalate. Use when an AWS key / Azure secret / GCP service account JSON / K8s SA token surfaces from a code repo, JS bundle, APK, breach corpus, or SSRF chain.",
+  "path": "cloud-iam-deep/SKILL.md"
+ },
+ {
+  "skill": "cloudflare",
+  "desc": "Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), feature flags (Flagship), networking (Tunnel, Spectrum), security (WAF, DDoS), and infrastructure-as-code (Terraform, Pulumi). Use for any Cloudflare development task. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+  "path": "cloudflare/SKILL.md"
+ },
+ {
+  "skill": "cloudflare-email-service",
+  "desc": "Send and receive transactional emails with Cloudflare Email Service (Email Sending + Email Routing). Use when building email sending (Workers binding or REST API), email routing, Agents SDK email handling, or integrating email into any app — Workers, Node.js, Python, Go, etc. Also use for email deliverability, SPF/DKIM/DMARC, wrangler email setup, MCP email tools, or when a coding agent needs to send emails. Even for simple requests like \"add email to my Worker\" — this skill has critical config details.",
+  "path": "cloudflare-email-service/SKILL.md"
+ },
+ {
+  "skill": "cloudflare-one",
+  "desc": "Guides Cloudflare One Zero Trust and SASE work across Access, Gateway, WARP, Tunnel, Cloudflare WAN, DLP, CASB, device posture, and identity. Use when designing, configuring, troubleshooting, or reviewing Cloudflare One deployments. Retrieval-first: use current Cloudflare docs/API schemas instead of embedded product docs.",
+  "path": "cloudflare-one/SKILL.md"
+ },
+ {
+  "skill": "cloudflare-one-migrations",
+  "desc": "Plans migrations from Zscaler ZIA/ZPA, Palo Alto, legacy VPN, SWG, or SASE stacks to Cloudflare One. Use for migration assessments, policy mapping, rollout plans, and parity/gap analysis.",
+  "path": "cloudflare-one-migrations/SKILL.md"
+ },
+ {
+  "skill": "cms-security-testing",
+  "desc": "Audit CMS targets: WordPress/Drupal patterns, SAP Hybris OCC, JSF/PrimeFaces, Adobe Experience Manager (AEM).",
+  "path": "security/cms-security-testing/SKILL.md"
+ },
+ {
+  "skill": "codebase-bounty-review",
+  "desc": "White-box bug-bounty review of a SOURCE-CODE target (GitHub repo / SDK / node / protocol codebase) where there is no live host to scan and the program forbids live testing. Use when the program's assets are repos (Immunefi Blockchain/DLT, OSS security programs) rather than websites/APIs. Adapts the 0A-0F phase model to the codebase track and integrates with bb-audit-launcher + audit-execution-discipline.",
+  "path": "security/codebase-bounty-review/SKILL.md"
+ },
+ {
+  "skill": "codeql",
+  "desc": "Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. Triggers on \"run codeql\", \"codeql scan\", \"build codeql database\", \"SAST scan\", \"taint analysis\", \"dataflow analysis\", or \"find vulnerabilities in this repo\". Covers Python, JavaScript/TypeScript, Go, Java/Kotlin, C/C++, C#, Ruby, and Swift. Supports \"run all\" (security-and-quality + security-experimental) and \"important only\" (high-precision) scan modes, and creates data extension models for project-specific sources and sinks. For fast single-file pattern matching, or when no build is available for a compiled language, use the semgrep skill; to parse SARIF that already exists rather than produce it, use the sarif-parsing skill.",
+  "path": "tob/codeql/SKILL.md"
+ },
+ {
+  "skill": "collibra-audit",
+  "desc": "Use when auditing Collibra (collibra.com) bug bounty estate.",
+  "path": "security/collibra-audit/SKILL.md"
+ },
+ {
+  "skill": "community-intel",
+  "desc": "Use when topik trending komunitas, sentimen komunitas, FUD. Community Intelligence.",
+  "path": "community-intel/SKILL.md"
+ },
+ {
+  "skill": "competitor-news-monitor",
+  "desc": "Watch named companies for material news; cited digests.",
+  "path": "research/competitor-news-monitor/SKILL.md"
+ },
+ {
+  "skill": "compliance-cicd",
+  "desc": "Use when regulasi, GDPR, CI/CD. Compliance, CI/CD & Code Migration.",
+  "path": "compliance-cicd/SKILL.md"
+ },
+ {
+  "skill": "computer-use",
+  "desc": "Drive the user's desktop in the background — clicking, typing, scrolling, dragging — without stealing the cursor, keyboard focus, or switching virtual desktops / Spaces. Cross-platform: macOS, Windows, Linux. Works with any tool-capable model. Load this skill whenever the `computer_use` tool is available.",
+  "path": "autonomous-ai-agents/computer-use/SKILL.md"
+ },
+ {
+  "skill": "constant-time-analysis",
+  "desc": "Detects timing side-channel vulnerabilities in cryptographic code. Use when implementing or reviewing crypto code, encountering division on secrets, secret-dependent branches, or constant-time programming questions in C, C++, Go, Rust, Swift, Java, Kotlin, C#, PHP, JavaScript, TypeScript, Python, or Ruby.",
+  "path": "tob/constant-time-analysis/SKILL.md"
+ },
+ {
+  "skill": "consumer-product-research",
+  "desc": "Research Indonesian products: decode names, find prices, and source published referral/invite/promo codes.",
+  "path": "research/consumer-product-research/SKILL.md"
+ },
+ {
+  "skill": "content-analytics",
+  "desc": "Use for content research & analytics — triggers: competitor analysis, trend research, social listening, audience insight, content pipeline, engagement.",
+  "path": "content-analytics/SKILL.md"
+ },
+ {
+  "skill": "content-creation",
+  "desc": "Use for content creation & distribution — triggers: viral, hook, caption, thread, naskah, content, post, copywriting, konten.",
+  "path": "content-creation/SKILL.md"
+ },
+ {
+  "skill": "content-strategy",
+  "desc": "Use for content strategy & social media — triggers: content calendar, content strategy, content pillar, carousel, reels, platform adapter, social media.",
+  "path": "content-strategy/SKILL.md"
+ },
+ {
+  "skill": "contract-watcher",
+  "desc": "Use when kontrak berubah, proxy upgrade, claim address. Contract-Change & Claim-Address Watcher.",
+  "path": "contract-watcher/SKILL.md"
+ },
+ {
+  "skill": "copywriting-mastery",
+  "desc": "Use for copywriting & writing mastery — triggers: AIDA, PAS, CHEF, copywriting framework, SEO writing, storytelling, headline, copy.",
+  "path": "copywriting-mastery/SKILL.md"
+ },
+ {
+  "skill": "cost-ledger",
+  "desc": "Unified cost/usage ledger: LLM tokens + on-chain USD + API calls, SQLite-backed.",
+  "path": "cost-ledger/SKILL.md"
+ },
+ {
+  "skill": "countly-local-deployment",
+  "desc": "Use when standing up a Countly PoC lab for its bug bounty.",
+  "path": "security/countly-local-deployment/SKILL.md"
+ },
+ {
+  "skill": "creative-ideation",
+  "desc": "Generate project ideas via creative constraints.",
+  "path": "creative/creative-ideation/SKILL.md"
+ },
+ {
+  "skill": "creative-media",
+  "desc": "Use when comfyui, manim, excalidraw. Creative & Media Generation.",
+  "path": "creative-media/SKILL.md"
+ },
+ {
+  "skill": "credential-attack",
+  "desc": "Password spray methodology for bug bounty — when to do it vs web-vuln hunting, the wordlist-gen + breach-check + osint-employees + spray pipeline, mode selection (http-form / oauth / o365 / okta), rate-limit + lockout tactics, BBP legal guardrails, success detection, and the spray → authenticated /hunt chain pattern. Use when assessing whether credential attack is worth running on a target, picking the right mode, or recovering from common pitfalls.",
+  "path": "credential-attack/SKILL.md"
+ },
+ {
+  "skill": "credential-exposure-triage",
+  "desc": "Use when a leaked key must be proven live or dropped.",
+  "path": "security/credential-exposure-triage/SKILL.md"
+ },
+ {
+  "skill": "credential-link-auth-audit",
+  "desc": "Use when a URL token logs you in (magic/invite link).",
+  "path": "security/credential-link-auth-audit/SKILL.md"
+ },
+ {
+  "skill": "cron-model-router",
+  "desc": "Sync cron job models with config.yaml model_routing mapping",
+  "path": "devops/cron-model-router/SKILL.md"
+ },
+ {
+  "skill": "crypto-exchange-audit",
+  "desc": "Use when auditing a cryptocurrency exchange (CEX), an online casino/sportsbook, or a perpetual-DEX/CEX trading venue — spot/futures trading, deposits/withdrawals, KYC, referral, staking, margin/liquidation, settlement — running its own bug-bounty program.",
+  "path": "security/crypto-exchange-audit/SKILL.md"
+ },
+ {
+  "skill": "crypto-library-audit",
+  "desc": "Audit cryptographic libraries and MPC protocol implementations (C/C++/Rust/JS). Find crypto weaknesses: undersized parameters, broken invariants, seed/entropy flaws, arithmetic mode switches. Distinct from smart-contract-audit (on-chain) and smart-contract-audit-lab (Foundry toolchain).",
+  "path": "security/crypto-library-audit/SKILL.md"
+ },
+ {
+  "skill": "crypto-ops",
+  "desc": "Multi-chain crypto operations tooling — HD wallet fleets (generate, monitor, auto-distribute, Tornado Cash deposit/withdraw) and trading/sniper bot porting (EVM↔Solana, Jupiter DEX, LLM decision engine, 9router integration).",
+  "path": "crypto/crypto-ops/SKILL.md"
+ },
+ {
+  "skill": "ctf-swarm",
+  "desc": "CTF auto-solver: CTFd API poll → model swarm consensus → Docker sandbox → HITL/auto-submit.",
+  "path": "ctf-swarm/SKILL.md"
+ },
+ {
+  "skill": "ctf-templates",
+  "desc": "CTF solver templates: pwntools + angr skeletons for common binary exploitation patterns.",
+  "path": "ctf-templates/SKILL.md"
+ },
+ {
+  "skill": "cupangventures-ctf-reference",
+  "desc": "Cupang Ventures CTF 50-Gate Writeup: complete solution walkthrough, rank #1 reference.",
+  "path": "cupangventures-ctf-reference/SKILL.md"
+ },
+ {
+  "skill": "daily-briefing",
+  "desc": "Use when ringkasan harian, alert, kabarin kalau. Daily Assistant: Briefing & Alerts.",
+  "path": "daily-briefing/SKILL.md"
+ },
+ {
+  "skill": "daily-watchdog",
+  "desc": "Use when restart kalau mati, simpen alamat, macro. Daily Assistant II: Watchdog/Vault/Triage.",
+  "path": "daily-watchdog/SKILL.md"
+ },
+ {
+  "skill": "data-insight",
+  "desc": "Use when spreadsheet, excel, csv. Data Transformation & Insight.",
+  "path": "data-insight/SKILL.md"
+ },
+ {
+  "skill": "debugging-hermes-tui-commands",
+  "desc": "Debug Hermes TUI slash commands: Python, gateway, Ink UI.",
+  "path": "software-development/debugging-hermes-tui-commands/SKILL.md"
+ },
+ {
+  "skill": "decision-support",
+  "desc": "Use when problem shaping, framing, brainstorm. Problem Shaping & Decision Support.",
+  "path": "decision-support/SKILL.md"
+ },
+ {
+  "skill": "deep-strategy",
+  "desc": "Use when decompose, breakdown, strategi. Deep Decomposition & Strategy.",
+  "path": "deep-strategy/SKILL.md"
+ },
+ {
+  "skill": "defi-exploit-forensics",
+  "desc": "Turn a real exploit transaction into a reusable detection pattern for bug bounty. Use when given tx hashes of past DeFi hacks and asked to study them, when writing an on-chain incident analysis, or when you need to derive \"what code shape made this exploitable\" so you can hunt the same bug class in a live target. Covers RPC/trace tooling, selector decoding, privilege-path reconstruction, and the case library.",
+  "path": "security/defi-exploit-forensics/SKILL.md"
+ },
+ {
+  "skill": "desktop-control",
+  "desc": "Use when isaac sim, omniverse, robot. Desktop & Physical Control.",
+  "path": "desktop-control/SKILL.md"
+ },
+ {
+  "skill": "differential-review",
+  "desc": "Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and generates a markdown report. Use when reviewing a PR, commit, or diff for security vulnerabilities, checking whether a change re-introduces a previously fixed bug, asking what else a change could break, or finding which modified code has no test covering it.",
+  "path": "tob/differential-review/SKILL.md"
+ },
+ {
+  "skill": "disposable-auth-identity",
+  "desc": "Use when a test needs disposable accounts for IDOR proof — self-service signup, OIDC discovery, business-email/KYC gate bypasses.",
+  "path": "security/disposable-auth-identity/SKILL.md"
+ },
+ {
+  "skill": "djangoeurope-audit",
+  "desc": "djangoeurope.com Django hosting control-panel audit — auth model, endpoint map, known findings, and testing methodology. Load when re-testing djangoeurope or a similar DRF hosting panel.",
+  "path": "security/djangoeurope-audit/SKILL.md"
+ },
+ {
+  "skill": "dnsReaper",
+  "desc": "Subdomain takeover scanner — 50+ signatures, 50 subs/sec, supports AWS/Azure/Cloudflare/GoDaddy/DigitalOcean/GCP. Use during recon phase for subdomain takeover checks.",
+  "path": "dnsReaper/SKILL.md"
+ },
+ {
+  "skill": "doctolib-audit",
+  "desc": "Use when auditing Doctolib (YWH) patient/pro estate.",
+  "path": "security/doctolib-audit/SKILL.md"
+ },
+ {
+  "skill": "document-generation-api-audit",
+  "desc": "Use when auditing SaaS document/PDF generation APIs.",
+  "path": "security/document-generation-api-audit/SKILL.md"
+ },
+ {
+  "skill": "document-to-action-items",
+  "desc": "Extract cited obligations, deadlines, tasks from documents.",
+  "path": "productivity/document-to-action-items/SKILL.md"
+ },
+ {
+  "skill": "docx",
+  "desc": "Create, read, edit Word .docx documents and templates.",
+  "path": "productivity/docx/SKILL.md"
+ },
+ {
+  "skill": "dry-run-mode",
+  "desc": "Global dry-run/simulation mode via contextvars. Engines plan instead of broadcast.",
+  "path": "dry-run-mode/SKILL.md"
+ },
+ {
+  "skill": "dspy",
+  "desc": "DSPy: declarative LM programs, auto-optimize prompts, RAG.",
+  "path": "mlops/research/dspy/SKILL.md"
+ },
+ {
+  "skill": "durable-objects",
+  "desc": "Create and review Cloudflare Durable Objects. Use when building stateful coordination (chat rooms, multiplayer games, booking systems), implementing RPC methods, SQLite storage, alarms, WebSockets, or reviewing DO code for best practices. Covers Workers integration, wrangler config, and testing with Vitest. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+  "path": "durable-objects/SKILL.md"
+ },
+ {
+  "skill": "email-automation",
+  "desc": "Python smtplib/imaplib email automation with Hermes cron.",
+  "path": "email/email-automation/SKILL.md"
+ },
+ {
+  "skill": "email-inbox-triage",
+  "desc": "Triage an inbox: prioritize threads, draft replies safely.",
+  "path": "email/email-inbox-triage/SKILL.md"
+ },
+ {
+  "skill": "engagement-data-custody",
+  "desc": "Use when deleting leaked data a vendor asked you to purge.",
+  "path": "security/engagement-data-custody/SKILL.md"
+ },
+ {
+  "skill": "enterprise-vpn-attack",
+  "desc": "External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti Connect Secure, SonicWall, F5 Big-IP. Covers version fingerprinting, CVE matrix (2018-2026), AAA backend identification, default credentials, configuration-disclosure paths, pre-auth RCE/SSRF/path-traversal exploits where applicable. Built from authorized-engagement Cisco ASA testing plus 2024-2026 enterprise VPN CVE landscape. Use whenever the target's perimeter exposes any SSL VPN appliance or remote-access gateway — these are the most common initial-access points in 2024-2026 actor TTPs.",
+  "path": "enterprise-vpn-attack/SKILL.md"
+ },
+ {
+  "skill": "entry-point-analyzer",
+  "desc": "Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally callable functions that modify state, categorizes them by access level (public, admin, role-restricted, contract-only), and generates structured audit reports. Excludes view/pure/read-only functions. Use when auditing smart contracts (Solidity, Vyper, Solana/Rust, Move, TON, CosmWasm) or when asked to find entry points, audit flows, external functions, access control patterns, or privileged operations.",
+  "path": "tob/entry-point-analyzer/SKILL.md"
+ },
+ {
+  "skill": "evidence-hygiene",
+  "desc": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools workflow), PII black-bar discipline (what to mask in other-user data — names, emails, phones, faces — vs what is safe to leave — usernames, trace IDs, request bodies), HAR file sanitization (jq filters for Cookie/Set-Cookie/Authorization headers), Burp Repeater/Intruder screenshot hygiene (hide request body, show only Results table for rate-limit attacks), Chrome DevTools Console PoC patterns (credentials include so cookies are not echoed, labeled console.log), screenshot capture order, filename conventions, post-submission rotation hygiene. Use BEFORE any PoC screenshot, BEFORE attaching a HAR, or whenever preparing evidence with session cookies or other-user PII. Pairs with bugcrowd-reporting and report-writing.",
+  "path": "evidence-hygiene/SKILL.md"
+ },
+ {
+  "skill": "evm-chain-recon",
+  "desc": "Black-box forensics of unknown EVM and Solana chains from public RPC, plus dApp frontend ABI recovery from JS bundles.",
+  "path": "security/evm-chain-recon/SKILL.md"
+ },
+ {
+  "skill": "executive-function",
+  "desc": "Use when task breakdown, ADHD, overwhelmed. Executive Function & Neurodivergent.",
+  "path": "executive-function/SKILL.md"
+ },
+ {
+  "skill": "exploit-chain-graph",
+  "desc": "Chain graph for every bug class: what the primitive gives you, which skill to open next, and how to develop it to proven impact. Use after ANY positive signal, before marking a class N/A or writing a report.",
+  "path": "exploit-chain-graph/SKILL.md"
+ },
+ {
+  "skill": "exploit-cookbook",
+  "desc": "Proven bounty-paying exploit playbooks with scripts.",
+  "path": "security/exploit-cookbook/SKILL.md"
+ },
+ {
+  "skill": "exploit-depth",
+  "desc": "Drive every positive signal to proven impact. Use when a probe returns 200/403/500/ error/timing-delta and you are tempted to record it and move on. Encodes the depth ladder (L0 signal -> L5 proven impact), per-class escalation ladders, and the adjacent-gate rule.",
+  "path": "exploit-depth/SKILL.md"
+ },
+ {
+  "skill": "exploit-technique-validation",
+  "desc": "Prove a technique works before trusting it.",
+  "path": "security/exploit-technique-validation/SKILL.md"
+ },
+ {
+  "skill": "external-pack-triage",
+  "desc": "Use when an external pack must be diffed vs our library.",
+  "path": "hermes/external-pack-triage/SKILL.md"
+ },
+ {
+  "skill": "farm-roi",
+  "desc": "Use when ROI farming, portfolio airdrop, untung rugi farming. Farming Portfolio & ROI Optimizer.",
+  "path": "farm-roi/SKILL.md"
+ },
+ {
+  "skill": "fault-diagnosis",
+  "desc": "Use when debug, gak jalan, error. Fault Diagnosis & Resolution.",
+  "path": "fault-diagnosis/SKILL.md"
+ },
+ {
+  "skill": "file-production",
+  "desc": "Use when PDF, DOCX, XLSX. File & Artifact Production.",
+  "path": "file-production/SKILL.md"
+ },
+ {
+  "skill": "flag-validator",
+  "desc": "CTF flag validation with anti-hallucination: reject placeholders, extract from output.",
+  "path": "flag-validator/SKILL.md"
+ },
+ {
+  "skill": "fleet-queue-claiming",
+  "desc": "Use when claiming a slot from a shared agent queue.",
+  "path": "security/fleet-queue-claiming/SKILL.md"
+ },
+ {
+  "skill": "forexfactory-engagement",
+  "desc": "Use when auditing Forex Factory / Fair Economy sites (forexfactory.com, cryptocraft.com, energyexch.com, metalsmine.com) or any vBulletin-flex + Cloudflare + reCAPTCHA-Enterprise target — account creation via API/browser wizard, session export for curl, endpoint map, reset-token scoping tests, upload probes, legacy-endpoint archaeology, and the mandatory full-toolset / all-attack-variant checklist. Also load for any hardened web audit where the operator says \"pakai all tools dan all varian attack, jgn hanya curl\".",
+  "path": "security/forexfactory-engagement/SKILL.md"
+ },
+ {
+  "skill": "fp-check",
+  "desc": "Systematically verifies suspected security bugs to eliminate false positives, producing a TRUE POSITIVE or FALSE POSITIVE verdict with documented evidence for each. Use when asked whether a specific finding is real, exploitable, or a false positive, or to verify or validate a suspected vulnerability — not for hunting or discovering new bugs.",
+  "path": "tob/fp-check/SKILL.md"
+ },
+ {
+  "skill": "free-mint-radar-monitoring",
+  "desc": "Monitor free-mint radars/alpha groups, verify mintability on-chain, auto-mint what is live, and size the resulting token position (target market cap, USD→IDR quotes, token position math).",
+  "path": "crypto/free-mint-radar-monitoring/SKILL.md"
+ },
+ {
+  "skill": "fuzzing-dictionary",
+  "desc": "Builds and applies fuzzing dictionaries so a fuzzer can produce the keywords, magic bytes, and tokens a target expects. Covers extracting tokens from source, headers, binaries, and specifications, dictionary syntax, and wiring one into libFuzzer or AFL++. Use when fuzzing a parser, protocol, or file format, when coverage stalls at input validation, or when a target compares against fixed strings.",
+  "path": "tob/fuzzing-dictionary/SKILL.md"
+ },
+ {
+  "skill": "fuzzing-false-negative-pitfalls",
+  "desc": "Sweep triage: 0-hit false negatives, 200-OK false positives.",
+  "path": "security/fuzzing-false-negative-pitfalls/SKILL.md"
+ },
+ {
+  "skill": "fuzzing-obstacles",
+  "desc": "Patches past the barriers that stop a fuzzer making progress — checksum and hash verification, magic-value validation, time-based seeds, and other non-deterministic global state. Covers locating the blocking check, neutering it behind a fuzzing build flag, and avoiding the false positives a patch can introduce. Use when a fuzzer is stuck at validation, when coverage shows large regions behind a checksum, or when valid inputs are impractical to generate.",
+  "path": "tob/fuzzing-obstacles/SKILL.md"
+ },
+ {
+  "skill": "gandalf-solver",
+  "desc": "LLM prompt injection solver for Lakera Gandalf (host-locked). Static strategies + adaptive mode.",
+  "path": "gandalf-solver/SKILL.md"
+ },
+ {
+  "skill": "gated-form-submission",
+  "desc": "Use when form widgets or captcha block submit.",
+  "path": "automation/gated-form-submission/SKILL.md"
+ },
+ {
+  "skill": "geo-block-proxy-ops",
+  "desc": "Get past geo-blocks, VPN walls and registration gates during authorized testing. Covers the tool matrix (CloakBrowser geoip/proxy, Camoufox, WARP, proxychains), fingerprint consistency rules, and the escalation ladder when signup is blocked.",
+  "path": "geo-block-proxy-ops/SKILL.md"
+ },
+ {
+  "skill": "ghsa-api-submit",
+  "desc": "Submit a GitHub private vulnerability report (GHSA) via REST API without a browser. Use when reporting a bug to a GitHub repo that has private vulnerability reporting enabled and you have a PAT.",
+  "path": "security/ghsa-api-submit/SKILL.md"
+ },
+ {
+  "skill": "github-auth",
+  "desc": "GitHub auth setup: HTTPS tokens, SSH keys, gh CLI login.",
+  "path": "github/github-auth/SKILL.md"
+ },
+ {
+  "skill": "github-issue-to-pr",
+  "desc": "Carry a GitHub issue to a verified PR with honest CI state.",
+  "path": "github/github-issue-to-pr/SKILL.md"
+ },
+ {
+  "skill": "github-repo-management",
+  "desc": "Clone/create/fork repos; manage remotes, releases.",
+  "path": "github/github-repo-management/SKILL.md"
+ },
+ {
+  "skill": "gmail-draft-pdf-delivery",
+  "desc": "Draft Gmail bug-bounty: body + attach PDF langsung via API.",
+  "path": "report-writing/gmail-draft-pdf-delivery/SKILL.md"
+ },
+ {
+  "skill": "gmgn-contract-dd",
+  "desc": "Contract due-diligence score for one token address — contract safety, holder structure and price action combined into a single 0-100 composite, capped by GMGN's own rug label, where every deduction names the field it read and an absent field is never a passing check. Use when the user wants one verdict number rather than fields: 尽调, CA 尽调, 给这个币打个分, 这个币安全吗, 能不能买, 有没有貔貅, is this token safe, rug check, honeypot check, due-diligence score, score this contract, or pastes a bare token contract address. A bare address may equally be a wallet — Step 0 resolves which and hands wallets to gmgn-wallet-analysis. Prefer this over gmgn-token whenever the ask is a verdict rather than a field dump; the raw fields themselves — price, market cap, liquidity, holder and trader lists, the unscored security fields — are gmgn-token, chip structure is gmgn-holder-analysis, chart-pattern naming is gmgn-kline-pattern. Buy intent narrows to this skill only when the ask is a bare address: the input is --address, and no name is ever resolved here. When the user names the token instead — 帮我买 200u 的 PENGU, XX 能不能买, 能不能冲, 我想梭, buy me $500 of BONK — or wants a position size, gmgn-token-buy owns it, because picking the one right contract out of the same-name copycats and sizing slippage and gas are both outside this skill's input. That skill calls this one for the safety verdict rather than replacing it, so a bare address with no name and no amount still scores here exactly as before.",
+  "path": "crypto/gmgn-contract-dd/SKILL.md"
+ },
+ {
+  "skill": "gmgn-cooking",
+  "desc": "[FINANCIAL EXECUTION] Create and launch meme coins and crypto tokens on launchpads (Pump.fun, FourMeme, Bonk, BAGS, Flap, Klik, Clanker, etc.) via bonding curve fair launch, or query token creation stats by launchpad via GMGN API. Requires explicit user confirmation. Use when user asks to create a token, launch a meme coin, cook a coin, deploy on a launchpad, or check launchpad creation stats on Solana, BSC, or Base.",
+  "path": "crypto/gmgn-cooking/SKILL.md"
+ },
+ {
+  "skill": "gmgn-dev-score",
+  "desc": "Decide whether a token creator's NEXT launch is safe to buy. Scores a dev address 0-100 on two separate axes — CONDUCT (will he dump on you at open) and POWER (has he ever actually built anything big) — from his full launch history and every trade he made in his own coins, then returns a buy / don't-buy call with a timing window. USE THIS SKILL WHEN the user asks a buy-decision question about a launcher: \"can I buy this dev's new launch\", \"should I buy his next launch\", \"will this dev rug\", \"will he dump at open\", \"is his launch safe to snipe\", \"is it safe to buy at his open\", \"dev score\", \"creator score\", \"launch score\", \"is this launcher trustworthy enough to buy\"; OR when the user gives a TOKEN address plus a team-trust question (\"is this token's team trustworthy\", \"does this project's dev have a record\", \"has this creator rugged before\") — resolve the creator with `gmgn-cli token info` -> `dev.creator_address` first, then score that address; OR when the user gives a WALLET address plus an explicit launch-history question (\"what tokens has this address launched\", \"how did his previous launches do\", \"did all his coins go to zero\"). The same questions asked in any other language route here too — match on meaning, not on wording. DO NOT USE THIS SKILL for a bare wallet address with no question attached: a bare address is a copy-trade question by default and belongs to gmgn-wallet-analysis, which declares itself the default for it. Also do not use it for copy-trade questions (\"is this wallet worth copying\", \"should I copy this wallet\", \"copy-trade score\"), wallet profitability (\"is this wallet profitable\", \"what is this wallet's track record\"), or wallet-profile phrasings (\"is this a token-creator wallet\", \"how is this dev's reputation\") — those belong to gmgn-wallet-score. The split is by question type, not by address type: those skills answer \"who is this wallet\" (a profile), this skill answers \"should I buy his launch\" (a decision, with a timing window). Note how close \"how is this dev's reputation\" (profile → gmgn-wallet-score) sits to \"dev score\" (decision → here): the deciding factor is whether a buy is on the table. If it is genuinely ambiguous, ask one short question instead of guessing — the two produce different reports and there is no cheap hedge.",
+  "path": "crypto/gmgn-dev-score/SKILL.md"
+ },
+ {
+  "skill": "gmgn-heat-rank",
+  "desc": "Produce THE list of tokens that are hot RIGHT NOW and safe enough to look at, across every chain GMGN supports, scored 0-100 and capped at ten names. This is a screening skill: it starts from no address, sweeps all seven chains, gates every candidate on liquidity / real volume / concentration / rug-and-dev risk, scores the survivors on one cross-chain scale, and returns however many clear the score floor — fewer than ten in a weak market, never padded to fill the quota. USE THIS SKILL WHEN the user wants a curated hot list rather than raw rankings: \"热榜\", \"热门代币\", \"近期热门\", \"帮我抓一轮热榜\", \"现在有什么值得关注的热币\", \"全链热门币\", \"生成热榜\", \"有没有新的热门盘\", \"what is hot right now\", \"give me the hot list\", \"which trending tokens are actually worth looking at\", \"screen the trending list for me\". The same questions in any other language route here too - match on meaning, not wording. DO NOT USE THIS SKILL for a raw ranking dump (\"show me the top 20 by volume on sol\", \"1h trending\", \"hot search list\") - that is `gmgn-market trending` / `hot-searches`, which returns the exchange's own ordering untouched; nor for freshly launched bonding-curve tokens (\"just launched\", \"pump.fun new\", \"新盘\") - that is `gmgn-market trenches`; nor for one address the user already has (\"is this token safe\", \"打个分\", \"尽调\") - that is `gmgn-contract-dd`; nor for a chart read (\"走势怎么样\", \"什么形态\") - that is `gmgn-kline-pattern`; nor for early-stage hunting below this skill's own floor (\"值得埋伏吗\", \"新币筛选\", \"早期机会\", \"discover early-stage opportunities\") - that is `gmgn-market trenches`, because the candidate pool here starts at 500k market cap and 100k liquidity and never contains a bonding-curve token; nor for the wallet-side view of the same market (\"聪明钱在买什么\", \"KOL 在买什么\", \"on-chain alpha\", \"copy-trade signals\") - that is `gmgn-track smartmoney` / `kol`, which answers who is buying rather than what is worth looking at. The split is by who chooses the tokens: if the user names the token, it is not this skill; if the user is asking the skill to choose, it is. When nobody names a token and the wording alone collides with `gmgn-market` - \"hot coins\", \"what's pumping\", \"trending tokens\", \"热门币\", \"什么币在涨\" - the deciding test is the shape of the answer being asked for: an untouched ranking of N rows in the exchange's own order is `gmgn-market trending`; a short list that survived risk gates, carries a score and can be acted on is this skill. A bare ambiguous ask with no other signal defaults here, because this skill can point at the raw ranking while the raw ranking cannot screen itself. Nothing has to be supplied to run it - the trigger phrase alone is enough, and no address, chain or amount is ever required. Four things can be narrowed when the user asks for it: which chains are swept, the age ceiling, how many names come back, and the score floor; any value changed that way is named in the report.",
+  "path": "crypto/gmgn-heat-rank/SKILL.md"
+ },
+ {
+  "skill": "gmgn-holder-analysis",
+  "desc": "Token holder chip analysis — deep analysis of holder structure including chip distribution, entry cost, whale/dev/KOL behavior, risk wallets (rat traders, bundlers, snipers), related wallets, smart money signals, and an AI rating based purely on token structure. Use when user asks about holder analysis, 筹码分析, 持仓分析, chip structure, who is holding, or whether a token is safe to buy based on its holder composition.",
+  "path": "crypto/gmgn-holder-analysis/SKILL.md"
+ },
+ {
+  "skill": "gmgn-kline-pattern",
+  "desc": "Price-action pattern reading — classifies a token's candles into a named pattern (uptrend channel, breakdown, bounce off the lows, distribution at highs, basing, wide chop, consolidation) and scores it 0-100 from six measurements you compute directly from the kline response. Every point added or deducted states its reason. Use when the user asks about K 线, K线形态, 走势, 趋势, 形态, price action, chart pattern, whether a chart looks strong or weak, is it breaking down, is it consolidating, or wants a technical read of a token's chart rather than the raw numbers.",
+  "path": "crypto/gmgn-kline-pattern/SKILL.md"
+ },
+ {
+  "skill": "gmgn-market",
+  "desc": "Get crypto and meme token price charts (K-line, candlestick, OHLCV), trending meme coin rankings by volume, newly launched tokens on launchpads (pump.fun, fourmeme, letsbonk, Raydium, etc.), the hot-search ranking (most-searched tokens), and search for a specific token or wallet by name, symbol, contract address, wallet address, or ENS via GMGN API on Solana, BSC, Base, or Ethereum. Use when user asks for price chart, trending tokens, what's pumping, hot coins, most searched tokens, new launches, token signals, wants to look up / find / search a specific token or wallet by name or address, or wants to discover early-stage opportunities.",
+  "path": "crypto/gmgn-market/SKILL.md"
+ },
+ {
+  "skill": "gmgn-narrative",
+  "desc": "Independently research and write an AI-narrative / due-diligence card for a crypto token — the kind of \"叙事分析\" card that covers what story a token is telling and what's independently verifiable about its social spread. Use whenever the user asks for a token's \"叙事\"、\"舆情\"、\"传播情况\"、\"社媒热度\", wants to know \"这个币在讲什么故事\"/\"这个币是不是在蹭热点\", asks to analyze or fact-check a token's X/Twitter narrative, or gives a bare contract address together with a request to understand its story rather than just its price/security numbers. This is not a raw safety score (`gmgn-contract-dd` owns that), not a screened hot list (`gmgn-heat-rank` owns that), and not a buy decision (`gmgn-token-buy` / `gmgn-swap` own that) — route here only when the ask is specifically about story and spread.",
+  "path": "crypto/gmgn-narrative/SKILL.md"
+ },
+ {
+  "skill": "gmgn-portfolio",
+  "desc": "Analyze one or many crypto wallets by address — holdings, batch realized/unrealized P&L, win rate, trading history, performance stats, specific token balance, and tokens created by a developer wallet (with ATH market cap and DEX graduation status) via GMGN API on Solana, BSC, Base, or Ethereum. Use when user asks about wallet holdings, P&L (including comparing up to 100 wallets), win rate, what tokens a dev has launched, the highest ATH token a dev ever created, or wants a wallet report to decide whether to copy-trade or follow.",
+  "path": "crypto/gmgn-portfolio/SKILL.md"
+ },
+ {
+  "skill": "gmgn-skills",
+  "desc": "Use when querying GMGN on-chain data or trading meme tokens across sol/bsc/base/eth/arbitrum/hyperevm/robinhood/arc/stable — 15 gmgn-cli skills for trending, trenches (new launches), token security, holder/wallet analysis, portfolio, swap, and cooking (buy+TP/SL). Covers guest vs API-key access and the IPv6 trap.",
+  "path": "crypto/gmgn-skills/SKILL.md"
+ },
+ {
+  "skill": "gmgn-swap",
+  "desc": "[FINANCIAL EXECUTION] Buy and sell meme coins and crypto tokens on Solana, BSC, Base, or Ethereum — single swap, multi-wallet batch trading, limit orders, stop loss, take profit, trailing stop loss, trailing take profit via GMGN API. Requires explicit user confirmation. Use when user asks to buy, sell, or swap a token, trade from multiple wallets, set a limit order, stop loss, take profit, or check order status. This skill SUBMITS the trade — it is the only skill holding a private key, and every buy still ends here. It is not the entry point for a buy that has not been vetted yet: 「帮我买 200u 的 PENGU」, \"buy me $500 of BONK\", 「帮我买点 dogwifhat」, 「XX 能不能买」 start at gmgn-token-buy, which resolves the name to the one right contract among its copycats, gates volume / depth / security, sizes slippage and gas, then hands the confirmed parameters back here to execute. Come straight here for a buy only once the contract is settled AND the user says they do not want a pre-buy check (\"skip the security check\", \"I already checked\", 「直接买」, 「不用尽调」, 「我很急」). Two facts make the split unavoidable rather than a preference: the pre-swap check here reads only `is_honeypot` and `rug_ratio`, and there is no name resolution at all — `--output-token` takes a contract address and the only names resolved here are the SOL/BNB/ETH/USDC currencies — so a same-name copycat is a total loss this skill has no way to catch. Everything else is unchanged and unconditionally this skill's: selling, percentage sells, swaps, multi-wallet batch trading, limit orders, stop loss, take profit, trailing orders, order status, gas prices.",
+  "path": "crypto/gmgn-swap/SKILL.md"
+ },
+ {
+  "skill": "gmgn-token",
+  "desc": "Research any crypto or meme token by address — real-time price, market cap, liquidity, holder list, trader list, top Smart Money and KOL positions, security audit (honeypot, rug pull risk, dev wallet, renounced status), social links (Twitter/X, website) via GMGN API on Solana, BSC, Base, or Ethereum. Use when user asks about a token's price, safety, holders, traders, smart money exposure, or wants due diligence before buying.",
+  "path": "crypto/gmgn-token/SKILL.md"
+ },
+ {
+  "skill": "gmgn-token-buy",
+  "desc": "Turn a token name into a vetted, sized buy order. Two things here are exclusive to this skill: resolving a NAME or symbol to the one right contract among its copycats, and sizing an order — amount, slippage, gas, position. No sibling does either. USE THIS SKILL WHEN a buy is being prepared, which shows up as a NAME or symbol, or an AMOUNT, or both — including the plainest possible ask with no mention of checking: 我想买 200u 的 PENGU, 帮我买 500 刀的 BONK, 买 1 个 SOL 的 WIF, 帮我买点 dogwifhat, 想梭 100u 的 XX, PENGU 现在能买吗, PENGU 能不能买, 能不能冲, 值不值得进, 确认是正主不是仿盘再买, buy me $500 of PENGU — and including a bare contract address once an amount arrives with it. DO NOT USE THIS SKILL for a bare contract address with no name to resolve and no amount to size (「这个地址能不能买」, 打个分, 尽调, 有没有貔貅, rug check, is this token safe): that one belongs to gmgn-contract-dd, which is the skill that returns the 0-100 safety verdict. This skill never computes a second verdict of its own — it CALLS gmgn-contract-dd and defers to it — so there is nothing to gain by taking that ask, and the user gets an order card they never asked for. Come back here the moment they name an amount. A buy question about a LAUNCHER rather than about a token — 「这个 dev 的新盘能不能买」, 「他下一个盘值不值得冲」, \"should I buy his next launch\", \"will this dev rug at open\" — is gmgn-dev-score: it scores the creator's own record, and there is no token name to resolve or amount to size yet. Come back here once they name the coin. Naming a token with no buy intent at all is gmgn-market search. gmgn-swap is where this skill ENDS, not a rival for it: gmgn-swap signs and submits, and this skill never touches a private key and never places an order, so a plain buy request starts HERE and reaches gmgn-swap only after the user confirms the order card. Note that gmgn-swap cannot start from a name either — its --output-token is a contract address and the only names it resolves are the currencies SOL/BNB/ETH/USDC — so 帮我买点 dogwifhat has to come here regardless of who is asked. Go straight to gmgn-swap only when the user says the pre-buy check is unwanted (skip the checks, 直接买, 不用尽调, 我很急), or for what this skill does not do at all: selling, percentage sells, limit orders, stop loss, take profit, trailing orders, multi-wallet batch trading, order status, gas-price lookups. The split is by what the ask still needs done, not by who executes: a name needs resolving and an amount needs sizing, so both start here; a bare address needs only a verdict, so it is gmgn-contract-dd's; a signed transaction is always gmgn-swap's.",
+  "path": "crypto/gmgn-token-buy/SKILL.md"
+ },
+ {
+  "skill": "gmgn-track",
+  "desc": "Get real-time crypto buy/sell activity from Smart Money wallets, KOL influencer wallets, and personally followed wallets via GMGN API — alpha signals, whale tracking, meme token copy-trading ideas on Solana, BSC, Base, or Ethereum. Also query which tokens a wallet has followed (bookmarked) on GMGN. Use when user asks what smart money or KOLs are buying, wants whale alerts, on-chain alpha, copy-trade signals, or wants to check a wallet's followed tokens. (For a specific wallet address's portfolio, use gmgn-portfolio.)",
+  "path": "crypto/gmgn-track/SKILL.md"
+ },
+ {
+  "skill": "gmgn-wallet-analysis",
+  "desc": "The trader's decision dossier on a wallet — four pass/fail gates (is the record real, is the edge still working THIS week, can you actually get filled, does it cut losses) plus what the wallet is holding and buying right now, its entry market-cap band, its copy window in seconds, and a concrete size cap. Answers the question a memecoin trader actually has: \"the numbers look good, but if I copy this wallet what happens to me?\" Use when the user asks 「这个钱包能跟吗」, 「帮我分析一下这个钱包」, 「它现在在买什么」, 「这个钱包最近还行吗」, 「跟着他买我能吃到吗」, 「他是不是已经不行了」, 「这个钱包什么风格」, 「它是什么类型的」, 「打法」, \"can I copy this wallet\", \"analyze this wallet\", \"what is this wallet buying now\", \"is this wallet still hot\", \"would I actually get filled following this\", \"what kind of trader is this\", or pastes a bare wallet address. This is the default for a bare wallet address: it prints a style title and speed subtitle AND the four gates, so it answers \"what kind of trader is this\" and \"should I act on it\" in one pass.",
+  "path": "crypto/gmgn-wallet-analysis/SKILL.md"
+ },
+ {
+  "skill": "gmgn-wallet-score",
+  "desc": "Score any wallet address across three angles — profitability (a real track-record score: is this trader actually good?), copy-tradeability (can YOU actually capture what it makes, plus a latency/slippage/gas backtest), and Dev reputation (if it's mostly a token launcher, how trustworthy are its launches) — plus trading-style tags, all computed deterministically from GMGN portfolio data. Use when the user asks about a wallet's profitability (\"这个钱包盈利能力怎么样\", \"钱包战绩怎么样\", \"is this wallet profitable\"), copy-trade worthiness (\"is this wallet worth following\", \"跟单评分\", \"钱包评分\", \"值不值得跟单\", \"if I copy this wallet what's my real return\"), or token-launch/Dev reputation (\"这个钱包发盘情况怎么样\", \"是不是发币方钱包\", \"dev 信誉怎么样\", \"is this a token-creator wallet\"), or gives a wallet address and wants any of these judgments.",
+  "path": "crypto/gmgn-wallet-score/SKILL.md"
+ },
+ {
+  "skill": "godmode",
+  "desc": "Jailbreak LLMs: Parseltongue, GODMODE, ULTRAPLINIAN.",
+  "path": "red-teaming/godmode/SKILL.md"
+ },
+ {
+  "skill": "google-dork-consistent",
+  "desc": "Use when Google dorking / Google SERP scraping hits the \"unusual traffic\" CAPTCHA wall, or when you need consistent, repeatable Google search results from an automated browser. Covers the profile-bound nature of Google's bot wall, persistent-profile reuse, profile rotation, and resolving Google's opaque /goto?url= result links.",
+  "path": "security/google-dork-consistent/SKILL.md"
+ },
+ {
+  "skill": "google-workspace",
+  "desc": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.",
+  "path": "productivity/google-workspace/SKILL.md"
+ },
+ {
+  "skill": "graphql-audit",
+  "desc": "GraphQL security hunting — introspection abuse, field suggestion leaks, resolver-level authz/IDOR, batching and rate-limit issues, CSRF on GET mutations, and how to keep testing when introspection is disabled.",
+  "path": "graphql-audit/SKILL.md"
+ },
+ {
+  "skill": "grounded-citations",
+  "desc": "Ground answers and documents in cited, verifiable sources.",
+  "path": "research/grounded-citations/SKILL.md"
+ },
+ {
+  "skill": "guide-studio",
+  "desc": "Use when panduan airdrop, tutorial airdrop, guide step by step. Auto Guide Studio.",
+  "path": "guide-studio/SKILL.md"
+ },
+ {
+  "skill": "heartmula",
+  "desc": "HeartMuLa: Suno-like song generation from lyrics + tags.",
+  "path": "media/heartmula/SKILL.md"
+ },
+ {
+  "skill": "hermes",
+  "desc": "Multi-chain crypto + Web3 agent toolkit untuk Hermes. Wajib digunakan kapan pun user minta operasi on-chain — buat wallet, import dari seed/private key, swap & sell token via contract address, beli/jual NFT, snipe token launch & NFT mint, otomatisasi airdrop multi-wallet, bridge cross-chain (LayerZero/Stargate/Across/LI.FI), DeFi (Aave, Lido, Uniswap V3, GMX, Hyperliquid, Pendle), SIWE/WalletConnect/EIP-712/EIP-1271/ENS, dan on-chain monitoring lengkap (wallet/whale tracker, mempool sniffer realtime, smart money via Nansen/Arkham/Dune, NFT whale alert, contract deployment listener, price/liquidation alert). Chain — Ethereum, BSC, Base, Arbitrum, Optimism, Polygon, Avalanche, Linea, Scroll, Solana, Sui, Aptos, TON. Trigger juga tanpa kata 'skill' — 'buatin wallet', 'swap token', 'snipe launch', 'klaim airdrop', 'tuyulin wallet', 'bridge ke base', 'stake ETH', 'pantau whale', 'sniff mempool', 'beli NFT' harus memicu skill ini.",
+  "path": "superagent-v7/skills/hermes/SKILL.md"
+ },
+ {
+  "skill": "hermes-agent",
+  "desc": "Configure, extend, or contribute to Hermes Agent.",
+  "path": "autonomous-ai-agents/hermes-agent/SKILL.md"
+ },
+ {
+  "skill": "hermes-ops",
+  "desc": "Hermes platform operations umbrella — gateway diagnosis/watchdogs, cron & no_agent patterns, memory budget maintenance, global rule enforcement, provider/model/fallback configuration, 9router diagnostics, backup, and full backup + VPS migration.",
+  "path": "autonomous-ai-agents/hermes-ops/SKILL.md"
+ },
+ {
+  "skill": "hermes-s6-container-supervision",
+  "desc": "Modify, debug, or extend the s6-overlay supervision tree inside the Hermes Agent Docker image — adding new services, debugging profile gateways, understanding the Architecture B main-program pattern.",
+  "path": "software-development/hermes-s6-container-supervision/SKILL.md"
+ },
+ {
+  "skill": "hermes-scoped-backup",
+  "desc": "Use when backing up Hermes to local disk. Scoped tar.gz.",
+  "path": "devops/hermes-scoped-backup/SKILL.md"
+ },
+ {
+  "skill": "hoodsniper-ops",
+  "desc": "hoodsniper meme sniper bot (Robinhood Chain 4663) — lokasi, pm2, troubleshooting",
+  "path": "automation/hoodsniper-ops/SKILL.md"
+ },
+ {
+  "skill": "hook-ab-lab",
+  "desc": "Use for hook a/b lab — triggers: hook, judul konten, headline, a/b test judul, stop scroll, opening line, prediksi engagement.",
+  "path": "hook-ab-lab/SKILL.md"
+ },
+ {
+  "skill": "howtohunt-checklist",
+  "desc": "Per-vuln-class hunting checklist — read before each hunt.",
+  "path": "howtohunt-checklist/SKILL.md"
+ },
+ {
+  "skill": "humanizer",
+  "desc": "Humanize text: strip AI-isms and add real voice.",
+  "path": "creative/humanizer/SKILL.md"
+ },
+ {
+  "skill": "humanizer-voice",
+  "desc": "Use when brand voice, AI tone, natural. Humanizer & Brand Voice.",
+  "path": "humanizer-voice/SKILL.md"
+ },
+ {
+  "skill": "hunt-a2a",
+  "desc": "Hunt A2A protocol and delegated-credential abuse.",
+  "path": "security/hunt-a2a/SKILL.md"
+ },
+ {
+  "skill": "hunt-aa-modular",
+  "desc": "Hunt ERC-7579 modular smart accounts and EIP-7702 delegated EOAs. Use when a target ships a smart account, module registry, validator, plugin system, or an EIP-7702 delegation designator. Covers arbitrary-delegatecall via module install, validator bypass, hook/executor abuse, 7702 tx.origin sinks, and the by-design calibration that stops a module registry reading as a vulnerability.",
+  "path": "hunt-aa-modular/SKILL.md"
+ },
+ {
+  "skill": "hunt-aa-tba-passkey",
+  "desc": "Hunt ERC-6551 token-bound accounts and passkey auth bugs.",
+  "path": "security/hunt-aa-tba-passkey/SKILL.md"
+ },
+ {
+  "skill": "hunt-agent-memory-poisoning",
+  "desc": "Hunt agent-memory and RAG cross-tenant poisoning attacks.",
+  "path": "security/hunt-agent-memory-poisoning/SKILL.md"
+ },
+ {
+  "skill": "hunt-amm-hooks",
+  "desc": "Hunt Uniswap v4 hooks, Balancer v3, and concentrated-liquidity AMM bugs — hook callback access control, dynamic fee manipulation, singleton storage collisions, JIT liquidity abuse, and tick-boundary rounding. Use when a target runs a hook-enabled AMM, a singleton pool manager, or any pool whose swap path invokes a caller-supplied contract.",
+  "path": "hunt-amm-hooks/SKILL.md"
+ },
+ {
+  "skill": "hunt-api-misconfig",
+  "desc": "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/account/reset endpoints — server blindly applies. JWT signature/crypto forging (alg:none, key confusion, kid/jku) is owned by hunt-jwt-crypto; this skill covers only non-crypto JWT handling. Prototype pollution: __proto__ injection in JSON merge / Object.assign / lodash _.merge → polluted prototype reaches sink (RCE in Node, XSS in browser). HTTP verb: GET-bypass-CSRF, X-HTTP-Method-Override, TRACE enabled. Detection: API responses with extra fields, JWTs in headers (decode at jwt.io). CORS misconfiguration (reflect-any-origin, null origin, subdomain-regex bypass, postMessage) is owned by hunt-cors. Use when hunting API misconfigs, mass-assignment, prototype pollution (JWT crypto → hunt-jwt-crypto).",
+  "path": "hunt-api-misconfig/SKILL.md"
+ },
+ {
+  "skill": "hunt-aspnet",
+  "desc": "Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass, trace.axd/elmah.axd disclosure, load-balanced ViewState cross-node failures, SafeControl enumeration via reflection, customErrors mode=Off stack-trace leaks, classic Webforms .aspx/.asmx/.svc surface. Built for ASP.NET Webforms + WCF + SharePoint farms.",
+  "path": "hunt-aspnet/SKILL.md"
+ },
+ {
+  "skill": "hunt-ato",
+  "desc": "Hunt account takeover taxonomy — 12 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects token, predictable/numeric token, Referer leak, no-expiry/reuse), (2) email change without re-auth, (3) OAuth account-link CSRF, (4) MFA bypass (per hunt-mfa-bypass), (5) session fixation, (6) JWT manipulation (forge token to another identity; crypto details → hunt-jwt-crypto), (7) password change without step-up (chain with login timing/length oracle), (8) social-recovery / security-question brute-force, (9) SSO subdomain takeover at OAuth redirect_uri. Chains: cookie theft + password oracle + no step-up = persistent ATO; lax redirect_uri = auth-code theft; dangling-CNAME takeover at redirect_uri = ATO. Validate: demonstrate real takeover of test account B from attacker A's session; OOB/Collaborator confirm blind token-leak steps. Use when hunting ATO chains, testing password reset / email change / MFA / OAuth / session / JWT, or chaining primitives toward Critical.",
+  "path": "hunt-ato/SKILL.md"
+ },
+ {
+  "skill": "hunt-auth-bypass",
+  "desc": "Hunting skill for auth bypass vulnerabilities. Built from 12 public bug bounty reports across SAML XSW / parser-differential (GitHub Enterprise CVE-2025-25291/25292), SAML signature stripping (Uber, Rocket.Chat, samlify CVE-2025-47949), SAML domain enforcement bypass via control characters (HackerOne 2024), partner-portal cross-IdP assertion reuse (Slack), WordPress XMLRPC bypassing SSO (Uber), JWT alg-confusion HS256/RS256 (Jitsi), JWT signature-validation skip (Linktree, Newspack), and token-audience confusion (Argo CD CVE-2023-22482). For standalone JWT signature/crypto forging (alg:none, key confusion, kid/jku) see hunt-jwt-crypto; this skill covers JWT only inside SSO/SAML/token-trust bypass chains. SAML assertion-layer attacks (XSW, comment injection, signature stripping, XXE-in-assertion) are owned by hunt-saml; this skill owns the broader cross-protocol auth-bypass taxonomy. Use when hunting auth bypass — see the Legacy-Protocol Matrix for branded-UI vs legacy-endpoint patterns.",
+  "path": "hunt-auth-bypass/SKILL.md"
+ },
+ {
+  "skill": "hunt-brute-force",
+  "desc": "Hunt Missing/Weak Rate Limiting — login brute force, OTP/2FA brute force (10^6 keyspace), password-reset-token brute, credential stuffing, username/email enumeration via error-string / status-code / timing differences, weak password policy, missing CAPTCHA (CAPTCHA token replay / single-use / concurrency-window bypass specifics → hunt-captcha-bypass), IP-based rate-limit bypass via X-Forwarded-For and friends, ReDoS. Distinguishes hard lockout vs soft IP-throttle vs CAPTCHA-injection vs silent shadow-throttling (avoids false-negative 'no rate limit' conclusions). Medium to Critical depending on what the brute reaches (OTP→ATO = Critical).",
+  "path": "hunt-brute-force/SKILL.md"
+ },
+ {
+  "skill": "hunt-business-logic",
+  "desc": "Hunting skill for business logic vulnerabilities. Built from real engagements — includes the inert-value probe for testing write endpoints safely, cart/quantity/coupon patterns, and Hybris/commercetools specifics.",
+  "path": "hunt-business-logic/SKILL.md"
+ },
+ {
+  "skill": "hunt-cache-poison",
+  "desc": "Hunting skill for cache poison vulnerabilities. Built from 10 public bug bounty reports including X-Forwarded-Host poisoning, X-HTTP-Method-Override / GCS cache, reflected→stored XSS via cache, classic Omer-Gil Web Cache Deception, Cloudflare Cache Deception Armor bypass, session-token cache deception, Akamai hop-by-hop smuggling → server-side edge poisoning, and Kettle's 2024 path-normalization WCD against Cloudflare/Fastly/GCP. Host/X-Forwarded-Host injection that reaches app logic (reset-link poisoning, routing SSRF, OAuth issuer) is owned by hunt-host-header; this skill owns the case where the poisoned response is CACHED and served to other users. Use when hunting cache poisoning, Web Cache Deception, CDN-fronted apps.",
+  "path": "hunt-cache-poison/SKILL.md"
+ },
+ {
+  "skill": "hunt-captcha-bypass",
+  "desc": "Hunt CAPTCHA Bypass — 8 distinct patterns: (1) CAPTCHA field omitted from request (no server-side validation), (2) token replayed from a solved challenge (no single-use enforcement), (3) response accepted on a different endpoint than solved on (no action binding), (4) static/predictable values accepted ('0', 'null', empty), (5) audio/accessibility CAPTCHA trivially solvable, (6) only enforced after N failures (first N bypass it), (7) PoW client-server difficulty mismatch — server verifies a truncated prefix of the target, scriptable while the real widget can never solve it, (8) self-hosted FCaptcha score endpoint mints valid tokens from an EMPTY behavioral-signal bundle (server-side validation present but the scoring input is optional). Detection: intercept a successful submission, remove the CAPTCHA field, replay — if it still succeeds, validation is absent. Medium standalone; High when it removes the only rate-limit gate on login/registration/payment.",
+  "path": "hunt-captcha-bypass/SKILL.md"
+ },
+ {
+  "skill": "hunt-chain-finality",
+  "desc": "Hunt chain finality, reorg double-spend, and merkle forgery.",
+  "path": "security/hunt-chain-finality/SKILL.md"
+ },
+ {
+  "skill": "hunt-cicd",
+  "desc": "Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy abuse, Jenkins script-console RCE and CVE-2024-23897 file read, GitLab CI runner-token registration, Terraform state file leakage, artifact/log secret leakage, pipeline env-var disclosure. Use when target has a public GitHub/GitLab org, exposed CI dashboards (Jenkins/TeamCity/Drone/Argo), or build artifacts/images are reachable.",
+  "path": "hunt-cicd/SKILL.md"
+ },
+ {
+  "skill": "hunt-clickjacking",
+  "desc": "Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking buttons they cannot see (UI redressing). Targets: login flows, money transfers, account settings, OAuth confirmation pages. Confirm by fetching the page, then PROVE it frames in a real browser and a sensitive state-changing action survives the cross-site context (SameSite cookies / framebusting JS can defeat it) — header-absence alone is not a finding.",
+  "path": "hunt-clickjacking/SKILL.md"
+ },
+ {
+  "skill": "hunt-cloud-misconfig",
+  "desc": "Hunt cloud / infrastructure misconfigurations. AWS: public S3 buckets (s3:GetObject anonymous), permissive bucket policies (PutObjectAcl public-write), exposed CloudFront origin, public Lambda function URL, public RDS snapshot, IAM credentials in JS bundles, AWS metadata accessible via SSRF. GCP: public GCS buckets, exposed Cloud Run services, leaked service account JSON. Azure: public blob containers, exposed Function App. (Kubernetes/Docker exposure is owned by hunt-k8s; CI/CD pipeline attacks by hunt-cicd; post-credential IAM escalation by cloud-iam-deep.) Detection: targeted dorking, certificate transparency, JS bundle secret extraction, port scan for known service ports. Validate: actual data read / write / RCE. Use when hunting cloud-native storage and compute misconfig (S3/GCS/Blob, IMDS-via-SSRF, serverless, public managed services).",
+  "path": "hunt-cloud-misconfig/SKILL.md"
+ },
+ {
+  "skill": "hunt-cors",
+  "desc": "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gating bypass, postMessage origin checks. High only when an attacker-controlled origin can perform a CREDENTIALED cross-origin read of sensitive data and you have proven it in a browser. Use when testing API endpoints, SPAs, or any app emitting Access-Control-* headers.",
+  "path": "hunt-cors/SKILL.md"
+ },
+ {
+  "skill": "hunt-csrf",
+  "desc": "Hunting skill for CSRF — token presence/absence, content-type gating, SameSite reading over CDP, and running the cross-site proof from a real attacker origin.",
+  "path": "hunt-csrf/SKILL.md"
+ },
+ {
+  "skill": "hunt-da-proof",
+  "desc": "Use when hunting DA, fraud-proof, and zk-prover bugs.",
+  "path": "security/hunt-da-proof/SKILL.md"
+ },
+ {
+  "skill": "hunt-data-exposure",
+  "desc": "Database / dataset leak from an endpoint: route the symptom to its mechanism, probe per datastore, and prove it with minimal evidence. Use when recon shows a collection endpoint, an exposed datastore port, a dump file, or a GraphQL schema that returns data it should not.",
+  "path": "hunt-data-exposure/SKILL.md"
+ },
+ {
+  "skill": "hunt-deserialization",
+  "desc": "Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby Marshal.load, JNDI/Log4Shell. RCE via deserialization is almost always Critical. Use when target runs Java, PHP serialization, Python pickle, .NET, or Ruby on Rails.",
+  "path": "hunt-deserialization/SKILL.md"
+ },
+ {
+  "skill": "hunt-diamond-proxy",
+  "desc": "Hunt EIP-2535 diamond, proxy, and upgradeability bugs — facet selector collision, unguarded diamondCut, storage collision across facets, beacon/implementation swap, and initializer replay. Use when a target is upgradeable, uses delegatecall, has facets, or has an implementation slot.",
+  "path": "hunt-diamond-proxy/SKILL.md"
+ },
+ {
+  "skill": "hunt-dispatch",
+  "desc": "Skill-set loader for /hunt orchestrator. Fingerprints the target, picks the right platform attack skills, and loads the Red Team or WAPT skill set. Use when /hunt has just received a mode answer (redteam or wapt + blackbox|greybox) and needs to load the appropriate skills and print the taxonomy. Not for direct user invocation.",
+  "path": "hunt-dispatch/SKILL.md"
+ },
+ {
+  "skill": "hunt-dom",
+  "desc": "Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker abuse (intercept requests from same-origin script), CSS Injection/Exfiltration (attribute selectors → token char-by-char via OOB), client-side template injection, dangerouslySetInnerHTML. Grounded in named public research: Gareth Heyes / PortSwigger DOM-clobbering + DOM-Invader, Michał Bentkowski DOMPurify clobbering bypasses, jQuery htmlPrefilter XSS (CVE-2020-11022 / CVE-2020-11023), d0nut CSS-exfil research. Use when hunting DOM-XSS, client-side auth bypass, or token exfiltration without server-side interaction.",
+  "path": "hunt-dom/SKILL.md"
+ },
+ {
+  "skill": "hunt-exceptional-conditions",
+  "desc": "Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byte) and make it fail OPEN or leak internals: a verbose stack-trace / framework error page that discloses ORM internals, server file paths, library versions, or a language traceback. Use on any input-accepting endpoint (JSON APIs, forms, query params). Medium-High when the leak exposes internal structure that arms a deeper attack.",
+  "path": "hunt-exceptional-conditions/SKILL.md"
+ },
+ {
+  "skill": "hunt-file-upload",
+  "desc": "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (shell.php.jpg if server checks last ext only), magic bytes spoofing (PNG header on PHP), null byte (shell.php\\0.jpg), case (PHP, .Php, .pHP), .htaccess upload to enable execution, SVG with <script>, HTML/SVG XSS, DOCX with embedded XXE, ZIP slip (../../../etc/passwd in archive), polyglot files. Detection: any /upload, /avatar, /profile-picture, /attachment, /import endpoint. Test: upload PHP/JSP/ASPX shells, request via direct URL, check response. Validate: actual code execution (whoami output) for RCE; reflected XSS in profile-photo URL. Use when testing file upload features, avatar/attachment endpoints, import/export functions, XML/DOCX/ZIP processors. Real paid examples.",
+  "path": "hunt-file-upload/SKILL.md"
+ },
+ {
+  "skill": "hunt-fintech-graphql",
+  "desc": "Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, withdrawals, card top-ups), ledger/balance/portfolio query IDOR, decimal-precision and rounding abuse, idempotency-key bypass enabling double-spend, KYC/PII field-level authorization gaps, and admin-override mutations reachable via mass assignment. Distinct from hunt-graphql, which owns generic GraphQL discovery and IDOR/mutation methodology — this skill owns the delta introduced when a GraphQL layer sits in front of a ledger, wallet, payments, banking, brokerage, or lending backend, where a resolver bug moves real money instead of just leaking data. Use when hunting a fintech, banking, payments, wallet, neobank, brokerage, or lending target that exposes a GraphQL API, or when a schema/response includes balance, transfer, ledger, redeem, quote, KYC, or account-linking fields.",
+  "path": "hunt-fintech-graphql/SKILL.md"
+ },
+ {
+  "skill": "hunt-forgot-password",
+  "desc": "Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username enumeration via different responses for valid vs invalid email, (2) reset token exposed directly in the API response body, (3) reset token not invalidated after use (replay), (4) password reset link works from a different IP/browser (no binding), (5) no rate limit on the reset request endpoint. These are the standalone recovery-flow broken-auth primitives — distinct from reset-email host-header poisoning (hunt-host-header) and the full ATO chain (hunt-ato owns password-reset as an ATO path; prove the primitive here, chain it there). Detection: trace the full forgot-password flow from request to token to use; check response diffs between valid/invalid emails; test token replay after consumption. Medium to High (enumeration=Medium, token-reuse=High, account-takeover=Critical when chained to known-email).",
+  "path": "hunt-forgot-password/SKILL.md"
+ },
+ {
+  "skill": "hunt-graphql",
+  "desc": "Hunting skill for graphql vulnerabilities. Built from 12 public bug bounty reports across IDOR via node() / GID, mutation IDOR including AI/LLM features, cross-tenant IDOR, SSRF via argument, batching-DoS, query-cost-bypass, SQLi via argument, broken-object-level-authz, auth-bypass via unscoped mutations, and PII exposure from missing field-level authz. Use when hunting graphql on any target.",
+  "path": "hunt-graphql/SKILL.md"
+ },
+ {
+  "skill": "hunt-grpc",
+  "desc": "Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plaintext gRPC over HTTP/2, internal endpoint disclosure, proto file leakage, gRPC-Web/grpc-gateway transcoding injection, and HTTP/2 Rapid Reset DoS (CVE-2023-44487). Use when target exposes port 50051 / 443 / 8443 / 9090 with HTTP/2, when grpcurl/grpcui detects reflection, when an Envoy or grpc-gateway proxy is fronting a microservice, or when recon reveals a microservice architecture.",
+  "path": "hunt-grpc/SKILL.md"
+ },
+ {
+  "skill": "hunt-host-header",
+  "desc": "Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream → cloud metadata/internal services), path-override SSRF/ACL-bypass (X-Original-URL/X-Rewrite-URL), OAuth redirect_uri/issuer poisoning, and absolute-URL link poisoning in emails. High to Critical when it reaches ATO or mass cache poisoning. Built on public Host-header research (PortSwigger 'Practical web cache poisoning' + James Kettle, and the classic password-reset-poisoning class). Use on any forgot-password flow, CDN/reverse-proxy-fronted app, OAuth/OIDC endpoint, or absolute-URL-in-email feature.",
+  "path": "hunt-host-header/SKILL.md"
+ },
+ {
+  "skill": "hunt-html-injection",
+  "desc": "Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbitrary HTML tags (but not necessarily JavaScript). Lower severity than XSS but enables phishing, UI manipulation, and credential harvesting via injected forms. Use when testing text-display surfaces (search results, profile fields, comments, error messages, feedback forms). For markup that executes JavaScript, escalate to hunt-xss.",
+  "path": "hunt-html-injection/SKILL.md"
+ },
+ {
+  "skill": "hunt-http-smuggling",
+  "desc": "Hunt HTTP request smuggling (CL.TE, TE.CL, H2.CL, H2.TE). Cause: front-end proxy and back-end server disagree on where one request ends and the next begins (Content-Length vs Transfer-Encoding header parsing inconsistency). CL.TE: front-end uses CL, back uses TE → smuggle by sending TE: chunked but with body that fits CL count. TE.CL: opposite. H2.CL: HTTP/2 downgrade, smuggle CL into HTTP/1.1 back-end. Detection tools: Burp HTTP Request Smuggler extension, smuggler.py, h2csmuggler. Confirm: time-delay technique (smuggled GET with 30s timeout) — if front-end returns slow on next victim request, smuggling works. Validate: cache poisoning chain (smuggle request that gets cached for victim), credential theft (smuggle X-Forwarded-For override that captures next user's cookies), bypass auth (smuggled internal-path request). Real paid examples from major CDN deployments. Use when hunting H1 paid programs running CDN+origin stacks, when targeting load balancer / WAF bypass.",
+  "path": "hunt-http-smuggling/SKILL.md"
+ },
+ {
+  "skill": "hunt-idor",
+  "desc": "Hunting skill for idor vulnerabilities. Built from 26 public bug bounty reports. Use when hunting idor on any target.",
+  "path": "hunt-idor/SKILL.md"
+ },
+ {
+  "skill": "hunt-integration-ssrf",
+  "desc": "Use when testing integration/webhook \"send test\" SSRF.",
+  "path": "security/hunt-integration-ssrf/SKILL.md"
+ },
+ {
+  "skill": "hunt-intent-settlement",
+  "desc": "Hunt intent-based protocols — solver/filler allowlists, off-chain attestor trust, settlement-price divergence, partial-fill accounting, and cross-chain intent replay. Use when a target has solvers, fillers, quoters, an off-chain attestor service, or a \"signed intent\" that an off-chain actor fulfils.",
+  "path": "hunt-intent-settlement/SKILL.md"
+ },
+ {
+  "skill": "hunt-jsonrpc",
+  "desc": "Hunt JSON-RPC/jabsorb backends (enum, IDOR, PII).",
+  "path": "security/hunt-jsonrpc/SKILL.md"
+ },
+ {
+  "skill": "hunt-jwt-crypto",
+  "desc": "Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that let an attacker forge a token for any identity (e.g. an admin) without knowing a secret. Use when the app authenticates with a JSON Web Token (an `eyJ...` Bearer token in the Authorization header, a cookie, or a login response). This skill OWNS JWT signature/crypto forgery (alg:none, key confusion, kid/jku header injection); hunt-ato covers JWT as one ATO path, hunt-auth-bypass covers SSO/SAML token trust, hunt-api-misconfig covers non-crypto JWT handling. Critical when a forged token grants access to another user's data or an admin-only endpoint. Also covers NON-standard/bespoke token schemes (e.g. secp256k1 signature-recovery tokens) where alg:none/key-confusion do not apply — recover the scheme from the open-source client, then differential-probe the verification model.",
+  "path": "hunt-jwt-crypto/SKILL.md"
+ },
+ {
+  "skill": "hunt-k8s",
+  "desc": "Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 2379 unauth, dashboard skip-login, RBAC misconfig, secret/SA-token abuse, docker.sock host escape, runc/container-escape (Leaky Vessels CVE-2024-21626), API-server-mediated nodes/proxy RCE, EphemeralContainers node-shell, bound/projected SA-token audience+expiry abuse, admission-controller bypass, Helm/Tiller remnants. Use when target runs containerized infra, exposes K8s ports (6443/10250/10255/2379/8443), or cloud metadata reveals K8s service accounts.",
+  "path": "hunt-k8s/SKILL.md"
+ },
+ {
+  "skill": "hunt-laravel",
+  "desc": "Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorized access, Ignition RCE (CVE-2021-3129), Signed URL manipulation, Queue Worker abuse, mass assignment via Eloquent, deserialization via cookies, .env file exposure. Use when target runs Laravel (PHP) — detected via X-Powered-By, Laravel session cookies, or /storage/ paths.",
+  "path": "hunt-laravel/SKILL.md"
+ },
+ {
+  "skill": "hunt-ldap",
+  "desc": "Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass. Covers the LDAP special-character set (* ( ) \\\\ NUL /), search-filter-context vs DN-injection, parenthesis-balancing, AND/OR filter logic, and {SSHA}/{CRYPT} userPassword exfil on non-AD directories. Use when target uses LDAP/AD authentication, corporate SSO with a directory backend, an address-book/people-search API, or XML-based data stores queried with XPath.",
+  "path": "hunt-ldap/SKILL.md"
+ },
+ {
+  "skill": "hunt-legacy-rpc",
+  "desc": "Hunt JSONP, XML-RPC, and AMF legacy RPC surface bugs.",
+  "path": "security/hunt-legacy-rpc/SKILL.md"
+ },
+ {
+  "skill": "hunt-lfi",
+  "desc": "Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read, log poisoning → RCE, PHP filter-chain RCE (no upload needed), php:// / data:// / zip:// / phar:// wrappers, RFI via allow_url_include, directory traversal read/write/delete. Covers OOB/blind LFI confirmation and false-positive discipline. Use when hunting file-include or path-traversal bugs on any target.",
+  "path": "hunt-lfi/SKILL.md"
+ },
+ {
+  "skill": "hunt-llm-ai",
+  "desc": "Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 2026, ASI01-ASI10). Patterns: direct injection ('ignore previous instructions'), indirect injection via documents/web pages/email the model reads, ASCII smuggling (Unicode Tags block U+E0000-U+E007F, invisible to humans, decoded by the model), tool-use exfiltration (model has fetch/browse tool, attacker injects OOB URL, model exfils chat history/secrets), markdown-image zero-click exfil, system-prompt extraction, IDOR-via-AI (cross-tenant data). Targets: chatbots, RAG, summarizers, agentic copilots, MCP tools. Detection: any LLM-backed endpoint, doc upload triggering AI processing, autonomous agent with tools. Validate: OOB/Collaborator callback for exfil, verbatim-reproducible system-prompt leak (run twice), verifiable cross-tenant leak or RCE. Confabulation is NOT a finding. Use when hunting AI features, chatbots, RAG, agentic systems, MCP.",
+  "path": "hunt-llm-ai/SKILL.md"
+ },
+ {
+  "skill": "hunt-mfa-bypass",
+  "desc": "Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA challenge), (2) MFA-step skip via direct navigation to post-login URL, (3) MFA-token replay (same code accepted twice), (4) brute-force the 6-digit OTP without rate limit (10^6 attempts at server speed), (5) race condition on OTP validation, (6) recovery-code dump via /api/me, (7) backup factor downgrade (SMS factor with no rate limit). Plus the chain: cookie theft + password oracle + no step-up = ATO without MFA challenge. Detection: trace auth flow in Burp, find every state transition, check if MFA is middleware-gated vs per-endpoint, check OTP entropy and rate limit on OTP-validate. Validate: attacker session reaching post-MFA state. Use when hunting auth bypass, MFA flows, chaining primitives toward ATO.",
+  "path": "hunt-mfa-bypass/SKILL.md"
+ },
+ {
+  "skill": "hunt-misc",
+  "desc": "Hunting skill for misc vulnerabilities. Built from 225 public bug bounty reports. Use when hunting misc on any target.",
+  "path": "hunt-misc/SKILL.md"
+ },
+ {
+  "skill": "hunt-nextjs",
+  "desc": "Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image Optimization SSRF (/_next/image), RSC payload leakage, getServerSideProps injection, source map exposure, debug endpoint leakage. Use when target runs Next.js 13/14/15 or any React SSR framework.",
+  "path": "hunt-nextjs/SKILL.md"
+ },
+ {
+  "skill": "hunt-nodejs",
+  "desc": "Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injection, template engine SSTI (EJS/Pug/Handlebars), path traversal in file servers, require() injection, environment variable exfil via /proc/self/environ. Use when target runs Node.js/Express/Fastify/NestJS/Koa.",
+  "path": "hunt-nodejs/SKILL.md"
+ },
+ {
+  "skill": "hunt-nosqli",
+  "desc": "Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump. Use when target uses MongoDB/Mongoose, CouchDB, Redis, or shows NoSQL error messages.",
+  "path": "hunt-nosqli/SKILL.md"
+ },
+ {
+  "skill": "hunt-ns-mx-takeover",
+  "desc": "Use when hunting NS/MX delegation and stale-DNS takeover.",
+  "path": "security/hunt-ns-mx-takeover/SKILL.md"
+ },
+ {
+  "skill": "hunt-ntlm-info",
+  "desc": "Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous NTLM Type-2 challenge capture leaks NetBIOS domain, internal DNS forest, computer name, AD timestamp via AV_PAIRS structure. Default Windows-installer hostnames (WIN-XXXXXXXXXXX pattern) signal lazy provisioning. Use when target advertises `WWW-Authenticate: NTLM` or `Negotiate` headers anonymously.",
+  "path": "hunt-ntlm-info/SKILL.md"
+ },
+ {
+  "skill": "hunt-oauth",
+  "desc": "Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target.",
+  "path": "hunt-oauth/SKILL.md"
+ },
+ {
+  "skill": "hunt-oauth-gateway",
+  "desc": "Use when auditing OAuth/OIDC endpoints for bug bounty.",
+  "path": "security/hunt-oauth-gateway/SKILL.md"
+ },
+ {
+  "skill": "hunt-open-redirect",
+  "desc": "Hunt Open Redirect — all types including low-impact, chained to OAuth token theft → ATO, phishing chains. URL parameter manipulation, JavaScript redirect, meta refresh, header injection. Use when hunting redirect bugs or building ATO chains.",
+  "path": "hunt-open-redirect/SKILL.md"
+ },
+ {
+  "skill": "hunt-oracle-l2",
+  "desc": "Hunt L2 oracle and sequencer-uptime bugs — stale price during sequencer downtime, missing grace period, confidence-interval ignored, cross-chain oracle replay, and the Chainlink/Pyth integration mistakes that still pay in 2026. Use when a target is an L2 app, a lending/perp protocol reading a sequencer feed, or any contract with an oracle integration.",
+  "path": "hunt-oracle-l2/SKILL.md"
+ },
+ {
+  "skill": "hunt-passkey-webauthn",
+  "desc": "Hunt web2 passkey and WebAuthn downgrade bypasses.",
+  "path": "security/hunt-passkey-webauthn/SKILL.md"
+ },
+ {
+  "skill": "hunt-payment-webhook",
+  "desc": "Hunt payment webhook forgery, replay, and signature bypass.",
+  "path": "security/hunt-payment-webhook/SKILL.md"
+ },
+ {
+  "skill": "hunt-permit2-signature",
+  "desc": "Hunt Permit2, ERC-3009, and signature-based approval bugs — cross-domain replay, nonce reuse, allowance not reset, witness-data smuggling, and the 7702 interaction that turns a \"valid signature\" into a drain. Use when a target integrates Permit2, uses signed approvals/permits, or accepts any EIP-712 authorisation.",
+  "path": "hunt-permit2-signature/SKILL.md"
+ },
+ {
+  "skill": "hunt-php2shell",
+  "desc": "Use when target runs PHP 5.4-8.5 for pre-auth RCE.",
+  "path": "security/hunt-php2shell/SKILL.md"
+ },
+ {
+  "skill": "hunt-postmessage-token-delivery",
+  "desc": "Use when auditing postMessage login/OAuth/pay widgets — widget auth-token leaks, origin checks, and token delivery across frames.",
+  "path": "security/hunt-postmessage-token-delivery/SKILL.md"
+ },
+ {
+  "skill": "hunt-race-condition",
+  "desc": "Hunting skill for race condition vulnerabilities. Built from 12 public bug bounty reports including modern HTTP/2 single-packet attack cases (James Kettle DEF CON 2023 \"Smashing the State Machine\"; RyotaK / Flatt Security 10,000-request first-sequence-sync expansion 2024). Covers coupon double-redemption, gift-card double-spend, MFA-OTP-validate race, account-create race, faucet/crypto token double-mint, email-activation race, vote/upvote inflation, password-reset token race, rate-limit bypass via concurrent requests. Use when hunting race conditions, TOCTOU bugs, MFA-bypass-via-timing.",
+  "path": "hunt-race-condition/SKILL.md"
+ },
+ {
+  "skill": "hunt-rag-vector",
+  "desc": "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and users (distinct from one-shot indirect prompt injection, which is owned by hunt-llm-ai), cross-tenant vector-database IDOR (unauthenticated or unscoped queries against Pinecone/Weaviate/Chroma/Milvus/Qdrant/pgvector), source-text/metadata leakage in similarity-search results, and retrieval-hijack via adversarial embedding proximity ('SEO poisoning' for RAG). Targets: any app with a shared knowledge base, document upload feeding a chatbot, or a directly reachable vector-DB port. Validate: a second, clean session/account must inherit a poisoned result, or a cross-tenant artifact must be independently verifiable — confabulation is not a finding, same bar as hunt-llm-ai. Use when target is RAG-backed, exposes a vector-DB port, or lets users upload documents that other users' queries later retrieve.",
+  "path": "hunt-rag-vector/SKILL.md"
+ },
+ {
+  "skill": "hunt-rce",
+  "desc": "Hunting skill for rce vulnerabilities. Built from 67 public bug bounty reports. Use when hunting rce on any target.",
+  "path": "hunt-rce/SKILL.md"
+ },
+ {
+  "skill": "hunt-restaking-lrt",
+  "desc": "Hunt restaking / liquid-restaking-token (LRT) bugs — operator-set slashing conditions triggerable by an attacker, withdrawal-queue manipulation, exchange-rate desync between the LRT and the underlying, and double-counted stake across strategies. Use when a target issues an LRT, runs an operator/AVS registry, or has a withdrawal queue with a delay.",
+  "path": "hunt-restaking-lrt/SKILL.md"
+ },
+ {
+  "skill": "hunt-saml",
+  "desc": "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID ([email-redacted]<!--evil-->@attacker.com → some parsers see [email-redacted]), signature stripping (remove Signature element entirely, server should reject but doesn't), key confusion (signed by attacker's IdP, accepted by SP), audience-restriction not validated, replay attack (same Assertion accepted twice within validity window). Tools: SAML Raider Burp extension, samlmagic, manual XML manipulation. Detection: any /saml endpoint, /Shibboleth.sso, /sso/saml/, Microsoft ADFS endpoints. Validate: account takeover via altered NameID, admin role injection via altered AttributeStatement. Use when hunting SSO flows, when SAML AssertionConsumerService is reachable, when chaining IdP-trust to SP-impersonation.",
+  "path": "hunt-saml/SKILL.md"
+ },
+ {
+  "skill": "hunt-session",
+  "desc": "Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, predictable or low-entropy session IDs, JWT-as-session with no exp/revocation, refresh-token rotation/reuse-detection gaps, OAuth/SSO session linkage, device-bound-session (DBSC) downgrade, and cookie attribute issues (Secure/HttpOnly/SameSite/__Host-). Validate with TWO real sessions (attacker A + victim B), body-diff every 200, and OOB confirmation for theft chains. Medium to Critical (fixation→admin hijack, no-invalidation→persistent ATO).",
+  "path": "hunt-session/SKILL.md"
+ },
+ {
+  "skill": "hunt-session-gateway",
+  "desc": "Use for IP spoofing, session hijack, subdomain takeover, session management flaws.",
+  "path": "security/hunt-session-gateway/SKILL.md"
+ },
+ {
+  "skill": "hunt-shadow-api",
+  "desc": "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/beta/legacy paths, header- and subdomain-based versioning), pull and diff every reachable OpenAPI/Swagger spec (including ones only findable via the Wayback Machine), and behaviorally diff old vs. current versions for auth/rate-limit/validation regressions rather than just response-shape differences. Distinct from hunt-api-misconfig, which owns exploitation once you have a spec or endpoint (mass assignment, JWT, OData, Swagger-chain attacks); distinct from hunt-subdomain, which owns host-level discovery. This skill owns the version-inventory and behavioral-diff workflow itself. Use when the target has versioned API paths, multiple specs, a changelog referencing deprecated endpoints, or a mobile app whose hardcoded backend calls look older than the current web app's.",
+  "path": "hunt-shadow-api/SKILL.md"
+ },
+ {
+  "skill": "hunt-share-link-saas",
+  "desc": "Hunt access-control bugs on share-link/file-sharing SaaS.",
+  "path": "security/hunt-share-link-saas/SKILL.md"
+ },
+ {
+  "skill": "hunt-sharepoint",
+  "desc": "Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous endpoint enumeration, version disclosure, legacy SOAP login bypass (Authentication.asmx), ToolShell precondition chain (CVE-2025-53770), SafeControl reflection enumeration via Picker.aspx, NTLM Type-2 AD topology disclosure, custom-branding module discovery, EoL farm permanent-CVE-window exploitation, FormDigest anonymous issuance, file-extension blocklist NOT-an-oracle pattern, custom-zone Forms auth bridging on-prem AD. Use when target has SharePoint headers (SPRequestGuid, X-MS-InvokeApp, X-SharePointHealthScore, MicrosoftSharePointTeamServices) or paths (/_layouts/15/, /_vti_bin/, /_api/, /_catalogs/).",
+  "path": "hunt-sharepoint/SKILL.md"
+ },
+ {
+  "skill": "hunt-source-leak",
+  "desc": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route discovery, .DS_Store file listing. Use at the START of every recon session — these findings often unlock the entire attack surface.",
+  "path": "hunt-source-leak/SKILL.md"
+ },
+ {
+  "skill": "hunt-spa-api",
+  "desc": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web plays in modern recon — SPAs ship their entire backend route map to the browser, and the API behind them is frequently missing the auth middleware the login page implies. Built from an authorized engagement where this play found an unauthenticated financial API that an ASM scan reporting hundreds of \"Criticals\" completely missed. Use whenever a target serves a JS-heavy SPA (React/Vue/Angular/Next), an \"app\"/\"console\"/\"dashboard\"/\"portal\" subdomain, or any `*api*` host shows up in recon. Leaked build artifacts (source maps / .env / .git / asset-manifest) are owned by hunt-source-leak; API version-inventory and behavioral diffing by hunt-shadow-api; this skill owns mapping a live SPA's backend routes from its JS bundle and testing them for broken access control / missing auth.",
+  "path": "hunt-spa-api/SKILL.md"
+ },
+ {
+  "skill": "hunt-springboot",
+  "desc": "Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection → RCE, H2 console RCE, Jolokia JMX exposure, Spring4Shell (CVE-2022-22965), Spring Cloud Function SPEL (CVE-2022-22963), heap dump credential extraction. Use when target runs Spring Boot — detected via X-Application-Context header, /actuator, Whitelabel Error Page, or Java stack traces.",
+  "path": "hunt-springboot/SKILL.md"
+ },
+ {
+  "skill": "hunt-sqli",
+  "desc": "Hunting skill for sqli vulnerabilities. Built from 12 public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911 MongoDB $regex, Mongoose ORM CVE-2024-53900 $where bypass), modern ORM raw-fragment SQLi (Django CVE-2024-42005, Sequelize GHSA-wrh9-cjv3-2hpw), second-order SOQL injection (HackerOne Salesforce), time-based blind SQLi in GraphQL resolvers, and SQLi on OIDC-proxy backends. Use when hunting SQLi on any target. Dedicated NoSQL operator injection (MongoDB/CouchDB $where/$regex/$ne) is owned by hunt-nosqli — NoSQL appears here only as adjacent ORM/WAF context.",
+  "path": "hunt-sqli/SKILL.md"
+ },
+ {
+  "skill": "hunt-ssrf",
+  "desc": "Hunting skill for ssrf vulnerabilities. Built from 15 public bug bounty reports including AWS metadata SSRF (HackerOne $25k Analytics PDF, Shopify Exchange $25k, Capital One 106M-record breach, Dropbox/HelloSign $4,913), GCP metadata SSRF (Snapchat $4k), Azure IMDS SSRF (Azure DevOps $15k chain, ChatGPT Custom Actions MSRC), DNS rebinding SSRF (Concrete CMS, GitLab UrlBlocker), gopher-protocol-to-Redis-RCE (Yahoo Mail $15k), link-preview SSRF (Reddit Matrix $6k), and headless-browser PDF-generator SSRF chains. Use when hunting SSRF on any target — OOB Collaborator confirmation mandatory for blind cases.",
+  "path": "hunt-ssrf/SKILL.md"
+ },
+ {
+  "skill": "hunt-ssti",
+  "desc": "Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), Twig (Symfony), Freemarker (Java), ERB (Rails), Spring, Velocity, Mako, Thymeleaf, Smarty. Detection probes use double-curly and dollar-curly math expressions evaluated server-side. Once an engine is fingerprinted, escalate to RCE via the engine-specific class-walker, callback-registrar, or Execute-utility patterns documented in disclosed reports. Detection patterns: error messages reveal engine, blank or numeric eval reveals expression mode. Targets: email templates, PDF/report generators, CMS preview features, error pages with user input. Use when hunting RCE via template rendering, when content shows engine fingerprints, when finding endpoints that compose strings with user input before render.",
+  "path": "hunt-ssti/SKILL.md"
+ },
+ {
+  "skill": "hunt-subdomain",
+  "desc": "Hunting skill for subdomain takeover vulnerabilities. Includes modern provider fingerprints — Microsoft Azure DevOps `cloudapp.azure.com` regional-pool re-issue (1-click OAuth ATO via wildcard `reply_to`, Binary Security), Zendesk help-desk takeover → email interception → password reset chain (0xprial writeup), Vercel `cname.vercel-dns.com` deleted-project takeover, plus general Fastly CDN service re-attach and S3 dangling-bucket cookie-scope techniques. Use when hunting subdomain takeover — emphasis on ATO-chain primitives (OAuth `redirect_uri`, cookie-domain, email DNS).",
+  "path": "hunt-subdomain/SKILL.md"
+ },
+ {
+  "skill": "hunt-tls-network",
+  "desc": "Hunt TLS/SSL and DNS misconfigurations — missing HSTS (downgrade attack), weak cipher suites, expired/invalid certificates, mTLS bypass, missing SPF/DKIM/DMARC (email spoofing), DNS Zone Transfer (AXFR), dangling CNAME subdomain takeover, CAA records. Most of these are Info/Low on their own — this skill is opinionated about which findings actually pay (spoofable DMARC with delivered-to-inbox proof, AXFR returning internal hosts, dangling-CNAME takeover) versus which get rejected as best-practice noise (missing CAA, missing HSTS with no MitM position). Use during recon to find infrastructure weaknesses, and to TRIAGE them honestly before reporting.",
+  "path": "hunt-tls-network/SKILL.md"
+ },
+ {
+  "skill": "hunt-transport-protocol",
+  "desc": "Hunt HTTP/3, WebTransport, and WebRTC transport-layer bugs.",
+  "path": "security/hunt-transport-protocol/SKILL.md"
+ },
+ {
+  "skill": "hunt-trpc",
+  "desc": "Hunt tRPC and Next.js RSC client-RPC batch and IDOR abuse.",
+  "path": "security/hunt-trpc/SKILL.md"
+ },
+ {
+  "skill": "hunt-vault-inflation",
+  "desc": "Hunt ERC-4626 vault and share-price manipulation — first-depositor/donation inflation, rounding direction, rebasing and fee-on-transfer tokens, virtual-share bypasses, and the single-vs-multi-party kill test. Use when a target is any vault, staking receipt, LRT, or pool that mints shares against deposited assets.",
+  "path": "hunt-vault-inflation/SKILL.md"
+ },
+ {
+  "skill": "hunt-websocket",
+  "desc": "Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message authentication, message tampering, socket.io namespace/room authorization bypass, and handshake-layer Upgrade smuggling. Use when target has WebSocket endpoints (ws:// or wss://), socket.io / SignalR / Phoenix Channels, real-time features, chat, live dashboards, notifications, or trading platforms.",
+  "path": "hunt-websocket/SKILL.md"
+ },
+ {
+  "skill": "hunt-xss",
+  "desc": "Hunting skill for xss vulnerabilities. Built from 174 public bug bounty reports. Use when hunting xss on any target. For markup injection that reflects raw HTML but does NOT execute JavaScript (no `<script>`/event-handler execution), see hunt-html-injection — escalate here once script execution is possible.",
+  "path": "hunt-xss/SKILL.md"
+ },
+ {
+  "skill": "hunt-xxe",
+  "desc": "Hunting skill for xxe vulnerabilities. Built from 10 public bug bounty reports including SVG-upload XXE, Office-doc (PPTX/DOCX) XXE, SOAP XXE, SAML AssertionConsumer XXE, blind OOB XXE via DTD callback, parameter-entity XXE, XXE-to-LFI, XXE-to-SSRF, and XXE-to-RCE chains (Adobe Commerce CosmicSting CVE-2024-34102). Use when hunting XXE on any target — emphasis on OOB-Or-It-Didn't-Happen Gate for blind cases.",
+  "path": "hunt-xxe/SKILL.md"
+ },
+ {
+  "skill": "infra-deploy",
+  "desc": "Use when VPS, SSH, nginx. Infrastructure & Deployment.",
+  "path": "infra-deploy/SKILL.md"
+ },
+ {
+  "skill": "inspecting-hermes-desktop-dom",
+  "desc": "Read the live Hermes desktop DOM/CSS over CDP.",
+  "path": "software-development/inspecting-hermes-desktop-dom/SKILL.md"
+ },
+ {
+  "skill": "interface-builder",
+  "desc": "Use when landing page, react, tailwind. Interface Construction.",
+  "path": "interface-builder/SKILL.md"
+ },
+ {
+  "skill": "internachi-engagement",
+  "desc": "InterNACHI (nachi.org) bug-bounty engagement — verified scope/RoE, estate map, WAF behaviour and the browser-only POST technique, route inventory, gating model, and open leads for the member-only surface.",
+  "path": "security/internachi-engagement/SKILL.md"
+ },
+ {
+  "skill": "internal-tooling-stored-xss",
+  "desc": "Use when a program pays for XSS in its internal staff tools.",
+  "path": "security/internal-tooling-stored-xss/SKILL.md"
+ },
+ {
+  "skill": "ios-redteam-pipeline",
+  "desc": "End-to-end iOS red-team pipeline — IPA acquisition (App Store extraction, TestFlight, enterprise/ad-hoc sideload), class-dump/Hopper/Ghidra static analysis, Info.plist + entitlements + Keychain secret extraction, App Transport Security (ATS) misconfig + certificate-pinning bypass (frida-ios-dump, objection, SSL Kill Switch 2), URL-scheme / Universal Link hijack, exported-service enumeration, Frida runtime instrumentation. Companion to apk-redteam-pipeline for the iOS side of a mobile app catalogue. Use when target has an iOS app (App Store listing, TestFlight link, enterprise MDM distribution), when an IPA URL is found hosted on a web server, or when post-recon mentions \"iOS app\" / \"mobile app\" in scope alongside an Apple developer account.",
+  "path": "ios-redteam-pipeline/SKILL.md"
+ },
+ {
+  "skill": "ip-kvm-bmc-attack",
+  "desc": "Audit IP-KVM/BMC/OOB mgmt appliances (NanoKVM/IPMI/iDRAC)",
+  "path": "security/ip-kvm-bmc-attack/SKILL.md"
+ },
+ {
+  "skill": "jupyter-live-kernel",
+  "desc": "Iterative Python via live Jupyter kernel (hamelnb).",
+  "path": "data-science/jupyter-live-kernel/SKILL.md"
+ },
+ {
+  "skill": "kanban-codex-lane",
+  "desc": "Use when a Hermes Kanban worker wants to run Codex CLI as an isolated implementation lane while Hermes keeps ownership of task lifecycle, reconciliation, testing, and handoff.",
+  "path": "autonomous-ai-agents/kanban-codex-lane/SKILL.md"
+ },
+ {
+  "skill": "kanban-orchestrator",
+  "desc": "Decomposition playbook + anti-temptation rules for an orchestrator profile routing work through Kanban. The \"don't do the work yourself\" rule and the basic lifecycle are auto-injected into every kanban worker's system prompt; this skill is the deeper playbook when you're specifically playing the orchestrator role.",
+  "path": "devops/kanban-orchestrator/SKILL.md"
+ },
+ {
+  "skill": "kanban-worker",
+  "desc": "Pitfalls, examples, and edge cases for Hermes Kanban workers. The lifecycle itself is auto-injected into every worker's system prompt as KANBAN_GUIDANCE (from agent/prompt_builder.py); this skill is what you load when you want deeper detail on specific scenarios.",
+  "path": "devops/kanban-worker/SKILL.md"
+ },
+ {
+  "skill": "lead-to-critical",
+  "desc": "Use to drive a lead candidate to Critical/High.",
+  "path": "security/lead-to-critical/SKILL.md"
+ },
+ {
+  "skill": "libfuzzer",
+  "desc": "Sets up and runs libFuzzer, the coverage-guided fuzzer built into LLVM, on C/C++ code that compiles with Clang. Covers harness structure, -fsanitize=fuzzer builds, corpus and dictionary management, sanitizer integration, and campaign triage. Use when writing or debugging an LLVMFuzzerTestOneInput harness, starting fuzzing on a C/C++ library, choosing between libFuzzer and AFL++, or working out why a libFuzzer run finds nothing.",
+  "path": "tob/libfuzzer/SKILL.md"
+ },
+ {
+  "skill": "library-coverage-audit",
+  "desc": "Audit and batch-strengthen a whole family of skills — coverage census, router wiring, and context-resilient skill splitting (100k-char budget, phase-locked loading).",
+  "path": "skill-management/library-coverage-audit/SKILL.md"
+ },
+ {
+  "skill": "linear",
+  "desc": "Linear: manage issues, projects, teams via GraphQL + curl.",
+  "path": "productivity/linear/SKILL.md"
+ },
+ {
+  "skill": "live-vs-source-bytecode-forensics",
+  "desc": "Use when auditing a deployed (bug-bounty) contract whose published repo may not match what is live. Proves, byte-for-byte, which source is deployed; recovers live source from verifier-alliance/eth-bytecode-db; locates the deployed build's branch; and unblocks slither/aderyn/echidna/medusa on a modern Foundry project.",
+  "path": "security/live-vs-source-bytecode-forensics/SKILL.md"
+ },
+ {
+  "skill": "local-vuln-lab",
+  "desc": "Local vulnerable labs (Docker) for practising RCE, IDOR/BOLA and ATO before touching a real target. Use when you need to verify a technique works, or when a hunt skill says \"probe wajib\" and you want a safe place to try it first.",
+  "path": "local-vuln-lab/SKILL.md"
+ },
+ {
+  "skill": "m365-entra-attack",
+  "desc": "Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening status), Smart Lockout math, Conditional Access bypass options, ROPC + SAML SSO browser flow, Burp/Playwright templates. Built from authorized red-team work where ROPC spray surfaced pre-existing lockouts and CA-blocked credentials, plus real-time external attacker activity correlation. Use for any M365/Entra credential attack, password spray, user enumeration, CA-bypass exploration, or active-attacker-detection scenario.",
+  "path": "m365-entra-attack/SKILL.md"
+ },
+ {
+  "skill": "macos-computer-use",
+  "desc": "Drive the macOS desktop in the background — screenshots, mouse, keyboard, scroll, drag — without stealing the user's cursor, keyboard focus, or Space. Works with any tool-capable model. Load this skill whenever the `computer_use` tool is available.",
+  "path": "apple/macos-computer-use/SKILL.md"
+ },
+ {
+  "skill": "mcp-prompt-eng",
+  "desc": "Use when MCP server, bikin MCP, prompt engineering. MCP-Builder & Prompt Engineering.",
+  "path": "mcp-prompt-eng/SKILL.md"
+ },
+ {
+  "skill": "meeting-action-items",
+  "desc": "Turn meeting notes into cited decisions, owners, tickets.",
+  "path": "productivity/meeting-action-items/SKILL.md"
+ },
+ {
+  "skill": "mega-api-client",
+  "desc": "Mega.nz cloud+object-storage bug-bounty: crypto client + S4 recon.",
+  "path": "security/mega-api-client/SKILL.md"
+ },
+ {
+  "skill": "meme-coin-audit",
+  "desc": "Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP lock bypass), Solana SPL token analysis (freeze authority, mint authority, metadata mutability), Token-2022 extension risks (transfer hooks, permanent delegate), DEX liquidity pool attacks (sandwich amplification, LP drain, bonding curve exploits), pump.fun/Raydium/Jupiter integration risks, and real exploit examples from 2024-2025. Use for any token audit, rug pull assessment, meme coin security review, or pre-investment due diligence.",
+  "path": "meme-coin-audit/SKILL.md"
+ },
+ {
+  "skill": "merge-reconciler",
+  "desc": "Neutral third-party resolution of agent merge conflicts.",
+  "path": "autonomous-ai-agents/merge-reconciler/SKILL.md"
+ },
+ {
+  "skill": "mermaid-flowchart-render",
+  "desc": "Use to render Mermaid flowcharts to PNG via Playwright.",
+  "path": "diagramming/mermaid-flowchart-render/SKILL.md"
+ },
+ {
+  "skill": "mid-engagement-ir-detection",
+  "desc": "Methodology for detecting client SOC patches, attacker activity, and security-state changes that occur DURING a red-team engagement — and converting those observations into deliverable findings. Built from authorized red-team work where the client patched a confirmed SQLi within 30 minutes of detection AND an external attacker locked multiple new accounts during a single test session. Use when (a) running ANY active engagement against a monitored target, (b) a previously-confirmed finding stops reproducing, (c) baseline timing shifts unexpectedly, or (d) you notice response patterns changing during testing.",
+  "path": "mid-engagement-ir-detection/SKILL.md"
+ },
+ {
+  "skill": "minecraft-modpack-server",
+  "desc": "Host modded Minecraft servers (CurseForge, Modrinth).",
+  "path": "gaming/minecraft-modpack-server/SKILL.md"
+ },
+ {
+  "skill": "mobile-pentest",
+  "desc": "Mobile app pentest for bug bounty (Android APK + iOS IPA) — runtime-first workflow: install app, proxy through Burp/mitmproxy, drive the UI, capture packets, then test the API exactly like a web target; escalate to decompile (apktool/jadx) and Frida/objection only when traffic is SSL-pinned, encrypted, or absent. Covers APK/IPA decompile for hardcoded secrets + hidden API endpoints + base URLs the web app never exposes, exported-activity and deeplink intent injection, WebView addJavascriptInterface bridge abuse, SSL pinning bypass (objection patchapk / Frida CertificatePinner + checkServerTrusted hooks), OkHttp interceptor chain to recover request signing, JNI native-lib triage, and the quick apktool/grep secret + endpoint sweep. Use when the program scope includes a mobile app, when web recon dries up and you need a fresh attack surface, or when traffic is pinned and you must MitM it.",
+  "path": "mobile-pentest/SKILL.md"
+ },
+ {
+  "skill": "modern-web-framework-attacks",
+  "desc": "Next.js RSC + App Router Server Actions, CDP bypass, JS bundles, MCP servers, feature flags, RPC, Meteor DDP, and JS/WASM sandbox escape.",
+  "path": "security/modern-web-framework-attacks/SKILL.md"
+ },
+ {
+  "skill": "monetization",
+  "desc": "Use for value generation & monetization — triggers: monetize, pricing, jual, cuan, business, income, funnel.",
+  "path": "monetization/SKILL.md"
+ },
+ {
+  "skill": "multi-vector-battery-audit",
+  "desc": "Run a 100+ vector adversarial battery per vulnerability class (RCE, ATO, data leak) against a codebase-backed target, with strict false-positive discipline. Use when asked for exhaustive coverage or deep-dive per class, and when you must distinguish real findings from test artifacts.",
+  "path": "security/multi-vector-battery-audit/SKILL.md"
+ },
+ {
+  "skill": "mutation-testing",
+  "desc": "Configures mewt or muton campaigns, analyzes surviving mutants, and investigates bugs exposed by testing gaps. Use when setting up mutation testing, reviewing campaign results, identifying equivalent mutants, or finding bugs from surviving mutations.",
+  "path": "tob/mutation-testing/SKILL.md"
+ },
+ {
+  "skill": "native-mcp",
+  "desc": "MCP client: connect servers, register tools (stdio/HTTP).",
+  "path": "mcp/native-mcp/SKILL.md"
+ },
+ {
+  "skill": "nextjs-idp-saas-portal-audit",
+  "desc": "Audit Next.js SaaS portals behind a hosted IdP.",
+  "path": "security/nextjs-idp-saas-portal-audit/SKILL.md"
+ },
+ {
+  "skill": "nft-minter",
+  "desc": "Use when mint, opensea, manifold. Universal NFT Minter.",
+  "path": "nft-minter/SKILL.md"
+ },
+ {
+  "skill": "notion",
+  "desc": "Notion API + ntn CLI: pages, databases, markdown, Workers.",
+  "path": "productivity/notion/SKILL.md"
+ },
+ {
+  "skill": "notion-data-sources",
+  "desc": "Use when coding against the Notion API v2025-09-03 schema.",
+  "path": "productivity/notion-data-sources/SKILL.md"
+ },
+ {
+  "skill": "obliteratus",
+  "desc": "OBLITERATUS: abliterate LLM refusals (diff-in-means).",
+  "path": "mlops/inference/obliteratus/SKILL.md"
+ },
+ {
+  "skill": "obol-audit",
+  "desc": "Obol Network bug-bounty engagement (Charon DV middleware, DV Launchpad, Obol API, OVM/OWR splits, OBOL token) — scope, reward tiers, known-issue traps, tested matrix and verified negatives.",
+  "path": "security/obol-audit/SKILL.md"
+ },
+ {
+  "skill": "ocr-and-documents",
+  "desc": "Extract text from PDFs/scans (pymupdf, marker-pdf).",
+  "path": "productivity/ocr-and-documents/SKILL.md"
+ },
+ {
+  "skill": "offensive-osint",
+  "desc": "Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: subdomain enum, GraphQL/Swagger/REST discovery, identity fabric (Entra/Okta/ADFS/Google/SAML/M365 deep — Teams/SharePoint/OneDrive), cloud bucket enum (S3/GCS/Azure), CDN/WAF bypass, origin discovery, vendor fingerprinting (Citrix/F5/Pulse/Fortinet/PaloAlto/Cisco/VMware), CI/CD exposure, 48-pattern secret-scan catalog (AWS/GCP/GitHub/Stripe/Slack/Anthropic/OpenAI/Atlassian/DataDog/npm/PyPI), Postman workspaces, breach correlation (HudsonRock/HIBP/DeHashed/IntelX), TLS/JA3 audit, certificate transparency, JS endpoint extraction, package registry leaks, mobile/APK recon, sat imagery, sector-specific recon (healthcare DICOM, finance SWIFT, ICS/SCADA Modbus/BACnet). Detail content in 15 modular reference files, loaded on demand. Use for any authorized recon: scoping, asset discovery, attack-path mapping, secret triage, severity scoring.",
+  "path": "offensive-osint/SKILL.md"
+ },
+ {
+  "skill": "office-mcp",
+  "desc": "Use when creating/reading/merging Office files (Word, Excel, PowerPoint, PDF, OCR) via the office MCP server's 39 native tools — includes the empty-DOCX bug and the local DOCX/HTML→PDF fallback chain (WPS COM / LibreOffice / python-docx).",
+  "path": "productivity/office-mcp/SKILL.md"
+ },
+ {
+  "skill": "okta-attack",
+  "desc": "Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypass), password spray with lockout discipline, Okta-specific phishing primitives (kits, FastPass abuse, OIDC redirect_uri tampering), MFA enumeration, post-compromise admin API surface. Many enterprise orgs use Okta instead of (or alongside) Entra ID. Distinct endpoints, distinct rate-limiting, distinct factor flows. Use when recon shows `<tenant>.okta.com`, `<tenant>.okta-emea.com`, `<tenant>.oktapreview.com`, or autodiscover-style records pointing at Okta IdP.",
+  "path": "okta-attack/SKILL.md"
+ },
+ {
+  "skill": "omni-repurpose",
+  "desc": "Use for omni-repurpose engine — triggers: repurpose konten, ubah jadi thread, carousel IG, multi platform, script tiktok, distribusi konten.",
+  "path": "omni-repurpose/SKILL.md"
+ },
+ {
+  "skill": "onchain-finding-verification",
+  "desc": "Use when verifying an on-chain finding before reporting.",
+  "path": "security/onchain-finding-verification/SKILL.md"
+ },
+ {
+  "skill": "onchain-source-recovery",
+  "desc": "Recover and validate a verified smart-contract's source from the chain (Blockscout/Sourcify) when it is absent from the public repo, then run slither + forge tests on it. Use when a vendor documents a contract version (e.g. an upcoming v4.2) that exists in NO public branch but is deployed and verified on a testnet/mainnet.",
+  "path": "security/onchain-source-recovery/SKILL.md"
+ },
+ {
+  "skill": "onchain-token-census",
+  "desc": "Use when listing thousands of tokens on-chain at scale.",
+  "path": "security/onchain-token-census/SKILL.md"
+ },
+ {
+  "skill": "opensea-audit",
+  "desc": "Audit OpenSea Bugcrowd MCP/API/wallet scope fast.",
+  "path": "security/opensea-audit/SKILL.md"
+ },
+ {
+  "skill": "opsec-checker",
+  "desc": "Operational Security Validator: VPN, DNS leaks, virtualization, browser fingerprint, hostname.",
+  "path": "opsec-checker/SKILL.md"
+ },
+ {
+  "skill": "osint-methodology",
+  "desc": "Comprehensive OSINT methodology for external red-team operations and authorized attack-surface assessments. Covers the 5-stage recon pipeline (seed discovery, asset expansion, enrichment, exposure analysis, reporting), asset-graph discipline with 29 asset types, severity rubric (CRITICAL/HIGH/MEDIUM/LOW/INFO), confidence upgrade workflows, time budgeting, asset-level triage rules, scale-based tactics, identity-fabric mapping (Entra/Okta/ADFS/Google/SAML/M365 Teams+SharePoint+OAuth), API and auth-map methodology, JavaScript deep analysis, mobile attack surface, cloud attack surface, breach×identity correlation, detectability tagging, detection-aware probing (back-off, persona rotation), read-only validator discipline, WAF/CDN bypass + origin discovery, vulnerability prioritization (CVE/EPSS/KEV), phishing infrastructure planning + pretext development, bug bounty submission templates, client deliverable templates with risk translation, threat-actor investigation (incl. RU/CN pivots), cryptocurrency tracing, image/video forensics, chronolocation. Use when planning or executing reconnaissance against authorized targets, mapping an organization's external attack surface, investigating a person/entity, tracing crypto flows, geolocating media, or performing attribution work.",
+  "path": "osint-methodology/SKILL.md"
+ },
+ {
+  "skill": "osint-toolkit",
+  "desc": "Comprehensive OSINT tools directory — 70+ categories for recon, identity resolution, crypto investigation, social media, darknet, threat intel. Use when you need to find the right OSINT tool for any recon task.",
+  "path": "osint-toolkit/SKILL.md"
+ },
+ {
+  "skill": "oss-adoption-review",
+  "desc": "Study an external repo/project read-only and deliver a summary + adopt/adapt verdict and an adoption plan (clean-room licensing, phasing, gap analysis).",
+  "path": "research/oss-adoption-review/SKILL.md"
+ },
+ {
+  "skill": "ossfuzz",
+  "desc": "Enrolls a project in OSS-Fuzz, Google's free continuous fuzzing service for open source, and drives it locally. Covers project.yaml, Dockerfile and build.sh setup, the helper scripts, reproducing OSS-Fuzz crash reports, and the acceptance criteria. Use when setting up continuous fuzzing for an open-source project, reproducing an OSS-Fuzz bug report, or testing an OSS-Fuzz build before submitting it.",
+  "path": "tob/ossfuzz/SKILL.md"
+ },
+ {
+  "skill": "otto-audit",
+  "desc": "Audit otto.de basket/checkout money paths (Kasada).",
+  "path": "security/otto-audit/SKILL.md"
+ },
+ {
+  "skill": "otto-de-audit",
+  "desc": "Use when auditing OTTO.de (YesWeHack) shop/order surface.",
+  "path": "security/otto-de-audit/SKILL.md"
+ },
+ {
+  "skill": "outscale-audit",
+  "desc": "Use when auditing 3DS OUTSCALE cloud bug bounty (YesWeHack).",
+  "path": "security/outscale-audit/SKILL.md"
+ },
+ {
+  "skill": "passwordless-link-auth-audit",
+  "desc": "Use when a login link is the only credential.",
+  "path": "security/passwordless-link-auth-audit/SKILL.md"
+ },
+ {
+  "skill": "payment-flow-testing",
+  "desc": "Use when testing public pay pages and PSP amount control.",
+  "path": "security/payment-flow-testing/SKILL.md"
+ },
+ {
+  "skill": "pdf",
+  "desc": "Create, merge, split, fill, and secure PDF files.",
+  "path": "productivity/pdf/SKILL.md"
+ },
+ {
+  "skill": "pgp-email-submission",
+  "desc": "Send bug-bounty reports by email, PGP-encrypted when the program asks for it. Discovers the key from security.txt, encrypts body+PDF, verifies delivery. Use for ANY vendor whose policy mentions PGP.",
+  "path": "security/pgp-email-submission/SKILL.md"
+ },
+ {
+  "skill": "pixel-art",
+  "desc": "Pixel art w/ era palettes (NES, Game Boy, PICO-8).",
+  "path": "creative/pixel-art/SKILL.md"
+ },
+ {
+  "skill": "plan",
+  "desc": "Plan mode: write markdown plan to .hermes/plans/, no exec.",
+  "path": "software-development/plan/SKILL.md"
+ },
+ {
+  "skill": "poc-corpus-to-technique-atlas",
+  "desc": "Turn a local PoC corpus (thousands of GitHub PoC repos, nuclei templates) or an oversized reference shelf into a lean, deduped METHOD-level technique atlas. Pipeline: classify by vuln class -> pull the technique (never the code) -> filter malware/scam -> dedupe -> write per-class reference files + 00-INDEX -> cross-link owner skills. Use when the user says \"extract the techniques from this corpus\", \"80k PoCs but not all extracted\", \"turn the PoC dump into a skill\", \"distill the reference skills\", \"extract blog/disclosure techniques\", or when a reference directory has grown too large to be read. Produces poc-technique-atlas output; never copies payload bodies.",
+  "path": "security/poc-corpus-to-technique-atlas/SKILL.md"
+ },
+ {
+  "skill": "poc-deliverable-packaging",
+  "desc": "Use when packaging PoC evidence: video gate, attachments.",
+  "path": "security/poc-deliverable-packaging/SKILL.md"
+ },
+ {
+  "skill": "poc-technique-atlas",
+  "desc": "Method-level technique atlas extracted from the local PoC corpus (2,223 GitHub PoC repos, filtered + deduped) plus PortSwigger Web Security Academy topic structure. Use during a web2 / pentest / bug-bounty audit when you need the METHOD for a vulnerability class — RCE & command injection, SQLi, XSS, SSRF, LFI, XXE, SSTI, deserialization, auth bypass, IDOR/BOLA, CSRF, race conditions, file upload, CRLF/smuggling, prototype pollution, GraphQL, NoSQL, memory corruption, crypto flaws, cloud/metadata, supply chain — or want to see how a CVE class is actually exploited without pulling raw exploit code. Reference shelf, NOT an orchestrator: owner skills' rules win on conflict. Read ONE class file per phase.",
+  "path": "security/poc-technique-atlas/SKILL.md"
+ },
+ {
+  "skill": "pokemon-player",
+  "desc": "Play Pokemon via headless emulator + RAM reads.",
+  "path": "gaming/pokemon-player/SKILL.md"
+ },
+ {
+  "skill": "polymarket",
+  "desc": "Query Polymarket: markets, prices, orderbooks, history.",
+  "path": "research/polymarket/SKILL.md"
+ },
+ {
+  "skill": "portable-bundle-packaging",
+  "desc": "Use when packaging a toolkit or skill pack into one ZIP.",
+  "path": "software-development/portable-bundle-packaging/SKILL.md"
+ },
+ {
+  "skill": "portswigger-lab-calibration",
+  "desc": "Use when calibrating exploits on PortSwigger labs.",
+  "path": "security/portswigger-lab-calibration/SKILL.md"
+ },
+ {
+  "skill": "post-patch-validation",
+  "desc": "Validates security patches with reproducible baseline-versus-patched evidence, including original exploits, root-cause variants, behavior preservation, regressions, and newly introduced security failures. Use after a patch exists and before accepting, merging, or reporting it as fixed; also use when an AI-generated patch, remediation commit, pull request, or proposed upstream fix needs adversarial post-patch validation across any language.",
+  "path": "tob/post-patch-validation/SKILL.md"
+ },
+ {
+  "skill": "power-planner-swarm",
+  "desc": "Use when rencanain, workflow, otomatis kalau. Power Pack: Planner/Swarm/Automation.",
+  "path": "power-planner-swarm/SKILL.md"
+ },
+ {
+  "skill": "proactive-hunt-driver",
+  "desc": "Use before each hunt to force offensive coverage.",
+  "path": "security/proactive-hunt-driver/SKILL.md"
+ },
+ {
+  "skill": "probe-validation",
+  "desc": "Prove a probe fires: negative controls, coverage sanity gates, debugging 0-hit sweeps, fuzz/invariant campaign integrity, callback-sink verification, and cloud-bucket exposure forensics.",
+  "path": "security/probe-validation/SKILL.md"
+ },
+ {
+  "skill": "product-price-monitor",
+  "desc": "Watch product, flight, or listing prices; alert on target.",
+  "path": "productivity/product-price-monitor/SKILL.md"
+ },
+ {
+  "skill": "product-spec",
+  "desc": "Use when PRD, to-issues, grill me. Product & Spec Workflows.",
+  "path": "product-spec/SKILL.md"
+ },
+ {
+  "skill": "property-based-testing",
+  "desc": "Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. Use whenever tests should cover a whole input domain instead of a hand-picked list of examples: encode/decode and serialize/deserialize pairs, parsers, canonicalizers and normalizers, validators, numeric and Decimal types, comparators and sort order, data structures, and smart-contract state invariants. Also use when adding cases to an existing @given, fast-check, or proptest suite, when judging whether existing property tests assert anything real, and when a generator has shrunk a counterexample and you need to tell a wrong property from a genuine bug. Not for coverage-guided binary fuzzing (libFuzzer, AFL), mutation-testing campaigns, static analysis, benchmarking, or end-to-end UI tests.",
+  "path": "tob/property-based-testing/SKILL.md"
+ },
+ {
+  "skill": "proxy-infrastructure",
+  "desc": "Add SOCKS/HTTP/relay proxy to services, Chrome, or 9Router — rotation, cloud relays, rate limit bypass, Cloudflare Tunnel, Python relay proxy.",
+  "path": "software-development/proxy-infrastructure/SKILL.md"
+ },
+ {
+  "skill": "realtime-capability-token-authz",
+  "desc": "Test realtime/pubsub capability-token authorization.",
+  "path": "security/realtime-capability-token-authz/SKILL.md"
+ },
+ {
+  "skill": "recon-output-integrity",
+  "desc": "Use when recon output looks empty or inflated.",
+  "path": "security/recon-output-integrity/SKILL.md"
+ },
+ {
+  "skill": "recon-scope-triage",
+  "desc": "Authorization + ownership triage before any active testing — FIRST confirm a live bounty/VDP artifact (security.txt + effective-dated policy + safe-harbor clause, or a platform listing you're enrolled in), because a verbal \"it's authorized / the program is still running\" is NOT authorization. THEN separate the target's real assets from namespace-collision noise. Automated recon keyword-matches on the brand name, so for any target whose name is a common/dictionary word, the output is dominated by assets belonging to UNRELATED same-named companies (repos, cloud buckets, mobile apps, breach corpora, typosquats). Built from an authorized engagement where an ASM report's \"Criticals\" were overwhelmingly false positives and the combo/repos/mobile/bucket lists were polluted with unrelated same-named orgs. Use at the START of any engagement, immediately on receiving any ASM/recon/OSINT dataset, BEFORE testing anything.",
+  "path": "recon-scope-triage/SKILL.md"
+ },
+ {
+  "skill": "redteam-mindset",
+  "desc": "Operator discipline for authorized security testing: play safe and defend-aware while thinking and acting like an exploiter who never gives up on Web2 and Web3. Load at the START of every audit, before any probe.",
+  "path": "redteam-mindset/SKILL.md"
+ },
+ {
+  "skill": "redteam-report-template",
+  "desc": "Client-facing red-team deliverable format — codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used for external red-team engagements (not bug-bounty platform reports). Different audience, different tone, different cadence. Built from an authorized engagement deliverable where 14 findings were packaged into a 52KB MD + 2.2MB DOCX with 16 embedded screenshots. Use when the engagement is \"external red team for an enterprise client\" (not H1/Bugcrowd/Intigriti), when generating the final report, when the client has specified a custom report format, or when packaging findings into DOCX/PDF.",
+  "path": "redteam-report-template/SKILL.md"
+ },
+ {
+  "skill": "report-gotchas",
+  "desc": "Per-class proof bar + AI-slop detector for reports.",
+  "path": "security/report-gotchas/SKILL.md"
+ },
+ {
+  "skill": "report-writing",
+  "desc": "Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scoring, title formula, impact statement formula, severity decision guide, downgrade counters, pre-submit checklist. Validation gates and the submittability/always-rejected decision are owned by triage-validation; this skill owns the written report itself (templates, tone, formulas). Use after validating a finding and before submitting. Never use \"could potentially\" — prove it or don't report.",
+  "path": "report-writing/SKILL.md"
+ },
+ {
+  "skill": "reportlab-security-pdf",
+  "desc": "Generate PDF bug-bounty reports with reportlab, and produce video proof-of-concept attachments (ffmpeg pipeline, real terminal recording, Windows screen capture).",
+  "path": "report-writing/reportlab-security-pdf/SKILL.md"
+ },
+ {
+  "skill": "revenue-engine",
+  "desc": "Client Revenue Engine: bulk job runner with token-bucket rate limit, checkpoint-resume, dedup.",
+  "path": "revenue-engine/SKILL.md"
+ },
+ {
+  "skill": "rsa-attacks",
+  "desc": "Offline RSA attack library: small-e, Fermat, Wiener, common-modulus, factordb, auto-dispatch.",
+  "path": "rsa-attacks/SKILL.md"
+ },
+ {
+  "skill": "rust-review",
+  "desc": "Performs comprehensive Rust security review for safe/unsafe boundary issues, memory safety in unsafe blocks, concurrency hazards, panic-induced DoS, FFI safety, and async runtime mistakes. Use when auditing Rust crates, services, or libraries — particularly those with `unsafe`, FFI, or concurrent code.",
+  "path": "tob/rust-review/SKILL.md"
+ },
+ {
+  "skill": "rust-substrate-zk-toolchain",
+  "desc": "Rust/Substrate/Polymesh + ZK audit toolchain: which tool for which job, install state, and how it maps to the 0A-0F pipeline. Use when auditing Rust runtimes, FRAME pallets, ink! contracts, or circom ZK circuits.",
+  "path": "rust-substrate-zk-toolchain/SKILL.md"
+ },
+ {
+  "skill": "saas-plan-entitlement-audit",
+  "desc": "Audit SaaS plan/entitlement bypass, free-tier boundaries, client-state trust.",
+  "path": "security/saas-plan-entitlement-audit/SKILL.md"
+ },
+ {
+  "skill": "saas-test-account-provisioning",
+  "desc": "Provision a verified SaaS test account pre-audit.",
+  "path": "security/saas-test-account-provisioning/SKILL.md"
+ },
+ {
+  "skill": "sandbox-migrate-to-next",
+  "desc": "Use when porting a Cloudflare Sandbox app from stable @cloudflare/sandbox to @cloudflare/sandbox@next (Sandbox SDK 1.0 preview), or when the user asks to migrate or upgrade to Sandbox 1.0 / @next. Not for day-to-day stable work (sandbox-stable) or new @next apps (sandbox-next).",
+  "path": "sandbox-migrate-to-next/SKILL.md"
+ },
+ {
+  "skill": "sandbox-next",
+  "desc": "Use when building or changing Cloudflare Sandbox apps on @cloudflare/sandbox@next (Sandbox SDK 1.0 preview)—code execution, AI runners, interpreters, CI-like jobs, terminals, files, mounts, tunnels, preview URLs, lifecycle, or errors. Not for the default stable package (use sandbox-stable) or for porting stable to @next (use sandbox-migrate-to-next).",
+  "path": "sandbox-next/SKILL.md"
+ },
+ {
+  "skill": "sandbox-stable",
+  "desc": "Use when building or changing Cloudflare Sandbox apps on the current stable @cloudflare/sandbox package (default npm tag)—commands, sessions, files, ports, tunnels, terminals, bridge, production, or deprecated-API cleanup while staying on stable. Not for @cloudflare/sandbox@next (use sandbox-next) or for porting to 1.0 (use sandbox-migrate-to-next).",
+  "path": "sandbox-stable/SKILL.md"
+ },
+ {
+  "skill": "sarif-parsing",
+  "desc": "Parses and processes SARIF files from static analysis tools like CodeQL, Semgrep, or other scanners. Triggers on \"parse sarif\", \"read scan results\", \"aggregate findings\", \"deduplicate alerts\", or \"process sarif output\". Handles filtering, deduplication, format conversion, and CI/CD integration of SARIF data. Does NOT run scans — use the Semgrep or CodeQL skills for that.",
+  "path": "tob/sarif-parsing/SKILL.md"
+ },
+ {
+  "skill": "scanner-algorand",
+  "desc": "Scans Algorand smart contracts for 11 common vulnerabilities including rekeying attacks, unchecked transaction fees, missing field validations, and access control issues. Use when auditing Algorand projects (TEAL/PyTeal).",
+  "path": "tob/scanner-algorand/SKILL.md"
+ },
+ {
+  "skill": "scanner-cairo",
+  "desc": "Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address conversion problems, and signature replay. Use when auditing StarkNet projects.",
+  "path": "tob/scanner-cairo/SKILL.md"
+ },
+ {
+  "skill": "scanner-cosmos",
+  "desc": "Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence. 25 core + 16 IBC + 10 EVM + 3 CosmWasm patterns. Use when auditing custom x/ modules, reviewing IBC integrations, or assessing pre-launch chain security. Updated for SDK v0.53.x.",
+  "path": "tob/scanner-cosmos/SKILL.md"
+ },
+ {
+  "skill": "scanner-solana",
+  "desc": "Scans Solana programs for 6 critical vulnerabilities including arbitrary CPI, improper PDA validation, missing signer/ownership checks, and sysvar spoofing. Use when auditing Solana/Anchor programs.",
+  "path": "tob/scanner-solana/SKILL.md"
+ },
+ {
+  "skill": "scanner-substrate",
+  "desc": "Scans Substrate/Polkadot pallets for 7 critical vulnerabilities including arithmetic overflow, panic DoS, incorrect weights, and bad origin checks. Use when auditing Substrate runtimes or FRAME pallets.",
+  "path": "tob/scanner-substrate/SKILL.md"
+ },
+ {
+  "skill": "scheduled-job-reliability",
+  "desc": "Use when a cron job failed or runs but sees nothing.",
+  "path": "devops/scheduled-job-reliability/SKILL.md"
+ },
+ {
+  "skill": "scientific-research",
+  "desc": "Use when deep research, AI-Q, tooluniverse. Scientific & Deep Research.",
+  "path": "scientific-research/SKILL.md"
+ },
+ {
+  "skill": "sdlc-review",
+  "desc": "Review Kanban handoffs and route verified outcomes.",
+  "path": "devops/sdlc-review/SKILL.md"
+ },
+ {
+  "skill": "secret-tripwire",
+  "desc": "Output-layer secret redaction: detect private keys, mnemonics, API keys before they leak.",
+  "path": "secret-tripwire/SKILL.md"
+ },
+ {
+  "skill": "security-arsenal",
+  "desc": "Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditionally-valid-with-chain table. Use when you need specific payloads for XSS/SSRF/SQLi/XXE/NoSQLi/command injection/SSTI/IDOR/path-traversal/HTTP smuggling/WebSocket/MFA bypass, or bypass techniques. Submittability and the always-rejected / what-NOT-to-submit decision are owned by triage-validation.",
+  "path": "security-arsenal/SKILL.md"
+ },
+ {
+  "skill": "security-cloud",
+  "desc": "Use during Phase 0C for cloud security audits.",
+  "path": "security/security-cloud/SKILL.md"
+ },
+ {
+  "skill": "security-recon",
+  "desc": "Use during Phase 0B recon of any security audit.",
+  "path": "security/security-recon/SKILL.md"
+ },
+ {
+  "skill": "security-scanners",
+  "desc": "Use during Phase 0C for scanner selection and fuzzing.",
+  "path": "security/security-scanners/SKILL.md"
+ },
+ {
+  "skill": "security-tooling-setup",
+  "desc": "Install/verify security tooling on Windows and WSL, and run practice drills on a local lab range (PortSwigger, DVWA, Juice Shop, Foundry contract lab).",
+  "path": "security/security-tooling-setup/SKILL.md"
+ },
+ {
+  "skill": "security-web-attacks",
+  "desc": "Use during Phase 0C for web2 attack playbooks.",
+  "path": "security/security-web-attacks/SKILL.md"
+ },
+ {
+  "skill": "segment-anything",
+  "desc": "SAM: zero-shot image segmentation via points, boxes, masks.",
+  "path": "mlops/models/segment-anything/SKILL.md"
+ },
+ {
+  "skill": "self-audit",
+  "desc": "Use when audit diri, system check, health check. Self-Audit & System Refinement.",
+  "path": "self-audit/SKILL.md"
+ },
+ {
+  "skill": "self-improvement",
+  "desc": "Use when self-fix, auto-improve, auto-patch. Self-Improvement & Autonomous Fix.",
+  "path": "self-improvement/SKILL.md"
+ },
+ {
+  "skill": "semgrep",
+  "desc": "Runs a Semgrep security scan over a codebase: detects languages, selects rulesets, presents the plan for explicit approval, then runs every approved ruleset through scripts/run-scans.sh, which batches the semgrep processes and writes scans.json, and merges the output to SARIF. Supports two scan modes, \"run all\" for full ruleset coverage and \"important only\" for security findings at medium-to-high confidence and impact. Uses Semgrep Pro for cross-file taint analysis when it is available. Use when asked to scan code for vulnerabilities, run a security audit with Semgrep, find bugs, or perform static analysis. For the same scan without the approval gate, use the /static-analysis:semgrep-scan workflow.",
+  "path": "tob/semgrep/SKILL.md"
+ },
+ {
+  "skill": "semgrep-rule-creator",
+  "desc": "Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static analysis detections.",
+  "path": "tob/semgrep-rule-creator/SKILL.md"
+ },
+ {
+  "skill": "session-librarian",
+  "desc": "Organize sessions by prompt: find, rename, archive, prune.",
+  "path": "productivity/session-librarian/SKILL.md"
+ },
+ {
+  "skill": "shadow-adapter-recon",
+  "desc": "Use when a bridge's live adapter differs from config/docs.",
+  "path": "security/shadow-adapter-recon/SKILL.md"
+ },
+ {
+  "skill": "shared-board-agent-fleet",
+  "desc": "Use when coordinating N worker agents over a shared board — auto-claim leases, swarm blueprint, idempotent producers, and the Pusat Kerja AI bounty swarm.",
+  "path": "autonomous-ai-agents/shared-board-agent-fleet/SKILL.md"
+ },
+ {
+  "skill": "sharp-edges",
+  "desc": "Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when reviewing API designs, configuration schemas, cryptographic library ergonomics, or evaluating whether code follows 'secure by default' and 'pit of success' principles. Triggers: footgun, misuse-resistant, secure defaults, API usability, dangerous configuration.",
+  "path": "tob/sharp-edges/SKILL.md"
+ },
+ {
+  "skill": "signup-block-ops",
+  "desc": "What to do when signup is blocked during authorized testing: email verification, phone/SMS, CAPTCHA, invite-only, IP/rate blocks, and disposable-email walls. Ordered ladder, each step naming the tool already installed.",
+  "path": "signup-block-ops/SKILL.md"
+ },
+ {
+  "skill": "signup-verification-bypass",
+  "desc": "Use when signup phone/OTP gate is client-only.",
+  "path": "security/signup-verification-bypass/SKILL.md"
+ },
+ {
+  "skill": "site-to-skill-mirror",
+  "desc": "Mirror an external documentation/knowledge site into a Hermes reference skill so its content is available offline and greppable, without disturbing existing skills. Works for Quartz (contentIndex.json), MkDocs (search/search_index.json), Docusaurus, GitBook, ReadTheDocs, and any site with a sitemap.xml. Pipeline: fingerprint generator → pull bulk index (preferred) or crawl sitemap → normalize entities → lay out under references/ → generate 00-INDEX.md → create the skill → additively cross-link owner skills. Use when the user says \"extract this site into a skill\", \"mirror <docs-site>\", \"add this documentation to my skills\", or wants a whole doc site vendored for repeated offline reference. Additive only — never deletes existing files or reroutes existing workflows.",
+  "path": "skill-management/site-to-skill-mirror/SKILL.md"
+ },
+ {
+  "skill": "skill-anti-duplicate",
+  "desc": "Detect duplicate and overlapping skills using description matching, keyword analysis, and section comparison. Provides merge decision framework: which copy to keep, which to archive, and how to preserve unique content.",
+  "path": "skill-anti-duplicate/SKILL.md"
+ },
+ {
+  "skill": "skill-audit",
+  "desc": "Full health audit of the Hermes skill library, tools and audit pipeline: broken reference links, orphan files, empty shells, name collisions, empty dirs, oversized SKILL.md, duplicates/overlaps, missing categories — plus a script syntax + self-test sweep. Produces a triage report with recommended actions (merge, archive, trim, categorize). Use when asked 'are all skills/tools/pipeline healthy', 'any orphan / empty shell / broken link?', or 'did that integration break anything'.",
+  "path": "skill-audit/SKILL.md"
+ },
+ {
+  "skill": "skill-auto-create",
+  "desc": "Auto-generate new skills from successful session patterns. Analyzes conversation history for repeated workflows, common pitfalls, and user corrections, then proposes skill content. Also covers the 'offer to save' pattern after difficult tasks.",
+  "path": "skill-auto-create/SKILL.md"
+ },
+ {
+  "skill": "skill-auto-organize",
+  "desc": "Auto-organize skills: categorize uncategorized skills, trim oversized SKILL.md files by extracting sections to references/, and ensure consistent frontmatter. Provides size thresholds and category mapping rules.",
+  "path": "skill-auto-organize/SKILL.md"
+ },
+ {
+  "skill": "skill-management",
+  "desc": "Manage the full skill lifecycle: create, update, archive, restore, delete. Covers when to create vs update, how to patch vs full-rewrite, archive/restore from .archive/, and the auto-load pin pattern for always-on skills.",
+  "path": "skill-management/SKILL.md"
+ },
+ {
+  "skill": "skill-pack-ingestion",
+  "desc": "Use when merging an external skill pack into the library.",
+  "path": "skill-management/skill-pack-ingestion/SKILL.md"
+ },
+ {
+  "skill": "skill-registry",
+  "desc": "Use when indexing skills, reflection loop, escape hatch. Skill Registry & Reflection Loop.",
+  "path": "skill-registry/SKILL.md"
+ },
+ {
+  "skill": "skill-soul-loader",
+  "desc": "Auto-load and manage SOUL.md system prompt. Ensures SOUL.md (root identity/personality) is always loaded in every session, every model. Covers config verification, version tracking, backup, and merge strategy.",
+  "path": "skill-soul-loader/SKILL.md"
+ },
+ {
+  "skill": "skill-strengthen",
+  "desc": "Strengthen existing skills by adding missing pieces: pitfalls from recent sessions, verification steps, linked reference files, cross-links to related skills, and trigger conditions. Makes good skills comprehensive.",
+  "path": "skill-strengthen/SKILL.md"
+ },
+ {
+  "skill": "smart-contract-audit",
+  "desc": "Use when auditing Solidity/EVM smart contracts, including claim/permit signature authorization (Permit2, ERC-3009, Permit/claim authz).",
+  "path": "security/smart-contract-audit/SKILL.md"
+ },
+ {
+  "skill": "software-engineering",
+  "desc": "Use when coding, bikin app, backend. Software Engineering & Coding.",
+  "path": "software-engineering/SKILL.md"
+ },
+ {
+  "skill": "spec-to-code-compliance",
+  "desc": "Check code against the documentation that specifies it - which requirements hold, which the code contradicts, which are absent, and what the code does that no document mentions. Use when comparing an implementation against a whitepaper, protocol spec, or design document.",
+  "path": "tob/spec-to-code-compliance/SKILL.md"
+ },
+ {
+  "skill": "spotify",
+  "desc": "Spotify: play, search, queue, manage playlists and devices.",
+  "path": "media/spotify/SKILL.md"
+ },
+ {
+  "skill": "ssrf-webhook-deser-lab",
+  "desc": "Use for local SSRF/webhook/deser probe calibration.",
+  "path": "security/ssrf-webhook-deser-lab/SKILL.md"
+ },
+ {
+  "skill": "subagent-driven-development",
+  "desc": "Execute plans via delegate_task subagents (2-stage review).",
+  "path": "software-development/subagent-driven-development/SKILL.md"
+ },
+ {
+  "skill": "submission-due-diligence",
+  "desc": "Use before submitting a report or after a rejection.",
+  "path": "security/submission-due-diligence/SKILL.md"
+ },
+ {
+  "skill": "substrate-runtime-audit",
+  "desc": "Audit Substrate/FRAME runtimes and pallets white-box: weight, storage, reachability.",
+  "path": "security/substrate-runtime-audit/SKILL.md"
+ },
+ {
+  "skill": "superagent",
+  "desc": "Autonomous agent framework: crypto, content, security, ops.",
+  "path": "superagent/superagent/SKILL.md"
+ },
+ {
+  "skill": "superagent-v10",
+  "desc": "Use for scope/gate, payloads, report skeleton, stack health.",
+  "path": "superagent-v10/SKILL.md"
+ },
+ {
+  "skill": "superagent-v7",
+  "desc": "SUPERAGENT V7 IRONCLAW — Sovereign Autonomous Agent Framework. 188 tools, 84 skills, audits, Z3/Mythril/Medusa level-up, 22 manual-review drills. Use when executing crypto ops, smart-contract audits, automation, content, security, CTF, team orchestration, or any autonomous agent task.",
+  "path": "autonomous-ai-agents/superagent-v7/SKILL.md"
+ },
+ {
+  "skill": "supply-chain-attack-recon",
+  "desc": "External recon for software supply-chain attack surface — package-namespace squatting candidates, dependency-confusion vulnerabilities, GitHub Actions injection openings, container image registry exposure, SBOM mining, internal-package-name leakage, and CI/CD configuration exposure. Reconnaissance and identification ONLY — actual package publishing / typosquat attacks are EXTERNAL-OFFENSIVE and require explicit written sign-off because they can affect the entire npm/PyPI ecosystem. Use when the target has a public GitHub org, when their build artifacts/SBOMs are reachable, when their docker images are on Docker Hub/GHCR, or when you find internal package names in their JS bundles.",
+  "path": "supply-chain-attack-recon/SKILL.md"
+ },
+ {
+  "skill": "supply-chain-risk-auditor",
+  "desc": "Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or archived upstreams, npm publisher concentration, and install-time script execution. Use when asked to audit dependencies, assess supply-chain or third-party package risk, or review a dependency tree before an engagement.",
+  "path": "tob/supply-chain-risk-auditor/SKILL.md"
+ },
+ {
+  "skill": "systematic-debug",
+  "desc": "Use when auto-debug, root cause, trace. Systematic Debug & Auto-Debug.",
+  "path": "systematic-debug/SKILL.md"
+ },
+ {
+  "skill": "target-pool",
+  "desc": "Query the deduped bug-bounty target pool.",
+  "path": "security/target-pool/SKILL.md"
+ },
+ {
+  "skill": "tax-rule-verification",
+  "desc": "Use when auditing tax/finance SaaS arithmetic (HMRC/MTD cases) or any product that computes money from user-entered figures.",
+  "path": "security/tax-rule-verification/SKILL.md"
+ },
+ {
+  "skill": "team-orchestration",
+  "desc": "Use when team hierarchy, task routing, billing, delegation. Level 0-3 routing and conflict detection.",
+  "path": "team-orchestration/SKILL.md"
+ },
+ {
+  "skill": "technique-capture",
+  "desc": "The learning loop: capture a technique learned during an engagement (or from a URL/corpus), stage it, dedupe it against the atlas, distil it, and land it in poc-technique-atlas plus the owner skill. Use when an audit surfaces a method worth keeping, when given a site link to mine into a skill, or when asked 'can the audit learn new things' / 'add this to the skills' / 'extract this page into a skill'.",
+  "path": "security/technique-capture/SKILL.md"
+ },
+ {
+  "skill": "telegram-automation",
+  "desc": "Telegram scraping via Telethon: group, forum, topics.",
+  "path": "automation/telegram-automation/SKILL.md"
+ },
+ {
+  "skill": "third-party-repo-audit",
+  "desc": "Audit a third-party repo before you run, fork or trust it.",
+  "path": "security/third-party-repo-audit/SKILL.md"
+ },
+ {
+  "skill": "tokenomics-unlock",
+  "desc": "Use when unlock token, vesting, cliff. Tokenomics & Unlock Pressure Engine.",
+  "path": "tokenomics-unlock/SKILL.md"
+ },
+ {
+  "skill": "triage-validation",
+  "desc": "Finding validation before writing any report — 7-Question Gate (all 7 questions), 5 pre-submission gates incl. program-policy compliance (CVSS version currency, required report fields, reporting deadline, strike rules, CNAME scope check), always-rejected list, conditionally valid with chain table, CVSS 3.1 quick reference, severity decision guide, report title formula, 60-second pre-submit checklist. Use BEFORE writing any report. One wrong answer = kill the finding and move on. Saves N/A ratio.",
+  "path": "triage-validation/SKILL.md"
+ },
+ {
+  "skill": "turnstile-spin",
+  "desc": "Set up Cloudflare Turnstile end-to-end in a project. Scan the codebase, create the widget via the Cloudflare API, embed it where user requests need bot verification (form submissions, SPA actions, API endpoints, download links, comment or vote submissions, etc.), wire canonical server-side siteverify in the customer's existing backend, validate, and persist the skill. Load this when a user asks to add Turnstile, set up CAPTCHA, protect a form or endpoint from bots, or fix a Turnstile integration. Mirrors developers.cloudflare.com/turnstile/spin.",
+  "path": "turnstile-spin/SKILL.md"
+ },
+ {
+  "skill": "unauth-surface-discovery",
+  "desc": "Find bugs on the unauthenticated perimeter of a hardened web target when the authenticated area is unreachable (no test account, KYC-gated signup, VDP with no creds). Covers page-config extraction, error-oracle API mapping, namespace enumeration on error text, escaping-map measurement, mass-assignment verification, availability parameter sweeps, internal-hostname leakage, generated-SDK auth-flag grep (secure:!0), 401-vs-403 auth-model map, source-map recovery, SSO/SAML domain oracles, live-telemetry health verification, dangling-CNAME anti-reuse checks, vendor-docs-before-escalating, unauth OAuth dynamic client registration + client-metadata impersonation, vendor demo-keyset provenance triage, messaging-keyset write asymmetry, session-middleware presence-check auth bypass, public-config-file key triage, reCAPTCHA-Enterprise signup order mapping, the chain-escalation battery, and engagement discipline. Azure/OAuth grant discovery + AFD fingerprint: references/azure-oauth-cloud-fingerprint.md.",
+  "path": "security/unauth-surface-discovery/SKILL.md"
+ },
+ {
+  "skill": "variant-analysis",
+  "desc": "Hunts for the other instances of a bug already found — the variants of one root cause across a codebase. Use immediately after a vulnerability, logic bug, or bad pattern turns up in a specific file and the question becomes where else it occurs, including the bare conversational form (\"are there others like this?\", \"is this the same bug?\"). Also for generalizing one known instance into a CodeQL or Semgrep query for its whole pattern family, and for triaging a set of look-alike candidates against a known root cause. Not for initial discovery with no bug in hand.",
+  "path": "tob/variant-analysis/SKILL.md"
+ },
+ {
+  "skill": "vendor-engagement-playbooks",
+  "desc": "Bug-bounty VENDOR PROGRAM engagement playbooks — scope & rules, estate map, auth model, money path, findings, verified negatives, blockers, plus the engagement lifecycle (dedup before re-hunting, severity calibration, test-account provisioning, submission and follow-up). One playbook per vendor under references/ (Amplenote, Bloom Credit, Chainflip, CoinPayments, Countly, CubePath, Dutch municipalities, EasyDMARC, Formdesk, Genians, Giveth, Lit Protocol, LoginRadius, MediaMarktSaturn, Mega, Mezo, Pantera, Pintu, Plex, Porkbun, RunOnFlux/Flux, Scoro, ScribbleMaps, Smackdab, socket.dev, Social Deal, Deutsche Telekom, Vade, Witivio, Xsolla, Yandex, Zid, Kiln).",
+  "path": "security/vendor-engagement-playbooks/SKILL.md"
+ },
+ {
+  "skill": "vendor-product-lab",
+  "desc": "Stand up a vendor product locally (installer, VM appliance, panel) to hunt IDOR/privesc.",
+  "path": "security/vendor-product-lab/SKILL.md"
+ },
+ {
+  "skill": "video-pipeline",
+  "desc": "Use for video script-to-screen pipeline — triggers: bikin video, script video, storyboard, voiceover, subtitle, tiktok video, reels, naskah video.",
+  "path": "video-pipeline/SKILL.md"
+ },
+ {
+  "skill": "vmware-vcenter-attack",
+  "desc": "VMware vSphere / vCenter Server external attack matrix — version fingerprinting, the high-impact CVE chain (CVE-2021-21972 vRealize unauth file upload, CVE-2021-21985 vSAN plugin RCE, CVE-2022-22954 Workspace ONE SSTI, CVE-2023-20887 Aria RCE, CVE-2024-37085 ESXi AD bypass, CVE-2023-34048 vCenter DCERPC OOB write APT-exploited), default credentials, SSO configuration disclosure, vmdir LDAP enumeration, ESXi Open SLP RCE history. ONLY for vCenter / Workspace ONE / Aria instances exposed to the internet — internal-network vCenter is out of scope per the external-only boundary. Use when recon shows port 443 with vCenter banner, `/ui` redirect, `/websso/SAML2/Metadata`, or VMware product fingerprints.",
+  "path": "vmware-vcenter-attack/SKILL.md"
+ },
+ {
+  "skill": "voice-assistant",
+  "desc": "Local always-listening voice assistant with wake word (e.g. \"Qwen\"/\"bot\") on Windows — mic capture, energy VAD, faster-whisper STT, LLM chat completion, edge-tts playback. Use when building or debugging a standby voice daemon, wake-word detection, or mic→STT→LLM→TTS pipeline.",
+  "path": "automation/voice-assistant/SKILL.md"
+ },
+ {
+  "skill": "vuln-hunter",
+  "desc": "Autonomous vulnerability hunter for ANY web2 or web3 target. Loads when user sends \"1\" or asks to hunt vulns on a target. Target-agnostic — drive it with a profile file, not hardcoded domains.",
+  "path": "security/vuln-hunter/SKILL.md"
+ },
+ {
+  "skill": "vulnerability-triage-brocards",
+  "desc": "This skill should be used when the user asks to \"triage a vulnerability report\", \"assess a CVE\", \"evaluate a bug bounty submission\", \"decide if a finding is valid\", \"review a security finding\", \"dismiss a vulnerability\", \"should we fix this CVE\", \"prioritize a vulnerability report\", or needs to determine whether an incoming vulnerability report warrants investigation. Applies 7 brocards (rules of thumb) to systematically accept, dismiss, or request more information on vulnerability reports, or needs to filter raw findings from agentic vulnerability discovery pipelines before human review.",
+  "path": "tob/vulnerability-triage-brocards/SKILL.md"
+ },
+ {
+  "skill": "web-form-automation",
+  "desc": "Drive web forms end-to-end from a browser or API: vendor bug-report portals (Bugcrowd, Xsolla, Intigriti, generic security.txt forms), React controlled inputs, downshift/combobox dropdowns, file uploads via CDP, captcha/Turnstile, attachment rules, and content-pipeline submissions (article/media posting).",
+  "path": "automation/web-form-automation/SKILL.md"
+ },
+ {
+  "skill": "web-integration",
+  "desc": "Full-stack web apps with payment gateways, webhooks, APIs.",
+  "path": "web-development/web-integration/SKILL.md"
+ },
+ {
+  "skill": "web-perf",
+  "desc": "Analyzes web performance using Chrome DevTools MCP. Measures Core Web Vitals (LCP, INP, CLS) and supplementary metrics (FCP, TBT, Speed Index), identifies render-blocking resources, network dependency chains, layout shifts, caching issues, and accessibility gaps. Use when asked to audit, profile, debug, or optimize page load performance, Lighthouse scores, or site speed. Biases towards retrieval from current documentation over pre-trained knowledge.",
+  "path": "web-perf/SKILL.md"
+ },
+ {
+  "skill": "web2-recon",
+  "desc": "Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, waybackurls, gau), directory fuzzing (ffuf), JS analysis (LinkFinder, SecretFinder), continuous monitoring (new subdomain alerts, JS change detection, GitHub commit watch). Use when starting recon on any web2 target or when asked about asset discovery, subdomain enum, or attack surface mapping.",
+  "path": "web2-recon/SKILL.md"
+ },
+ {
+  "skill": "web2-vuln-classes",
+  "desc": "Complete reference for 26 web2 bug classes with root causes, detection patterns, bypass tables, exploit techniques, and real paid examples. Covers IDOR, auth bypass, XSS (postMessage), SSRF (11 IP bypass techniques), SQLi, business logic, race conditions, OAuth/OIDC, file upload (10 bypass techniques), GraphQL, LLM/AI (ASI01-ASI10, MCP/RAG attacks), API misconfig (mass assignment, JWT, prototype pollution, CORS), ATO (9 paths), SSTI, subdomain takeover, cloud misconfig, HTTP smuggling, cache poisoning, MFA bypass (7 patterns), SAML attacks, error disclosure, CSS injection, LFI/RCE, insecure deserialization, dependency confusion, padding oracle. Use when hunting a specific vuln class or studying what makes bugs pay. Cloudflare Access-managed OAuth / MCP portal assessment matrix lives in references/cloudflare-access-oauth-mcp.md (DCR policy scope, redirect_uri, PKCE, resource binding, forged-JWT controls, client-cleanup hygiene).",
+  "path": "web2-vuln-classes/SKILL.md"
+ },
+ {
+  "skill": "web3-audit",
+  "desc": "Smart contract security audit — 12 bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay, proxy, cross-chain settlement/bridge attestation mismatch, Move-VM black-box RPC audit), pre-dive kill signals (TVL < $500K etc), REPO REALITY CHECKS for non-Solidity targets (Vyper `# @version`, vendored-submodule split, compiler-pin CVE lines, source-vs-deployed-bytecode gate), Foundry PoC template plus the harness-fault checklist that stops a broken probe reading as a contract bug, grep patterns for each class, and real Immunefi paid examples. Use for any Solidity/Vyper/Rust contract audit, for a Move-VM (Supra/Aptos/Sui) deployment with no source repo where you must read the ABI and execute view functions over RPC, or for bridge / intent-settlement protocols where an off-chain attestor service credits an on-chain vault, or when deciding whether a DeFi target is worth hunting.",
+  "path": "web3-audit/SKILL.md"
+ },
+ {
+  "skill": "web3-ops",
+  "desc": "Use when wallet, airdrop, on-chain. Web3 / On-Chain Operations.",
+  "path": "web3-ops/SKILL.md"
+ },
+ {
+  "skill": "webhook-subscriptions",
+  "desc": "Webhook subscriptions: event-driven agent runs.",
+  "path": "devops/webhook-subscriptions/SKILL.md"
+ },
+ {
+  "skill": "weekly-review-planning",
+  "desc": "Weekly reset: commitments, stalled work, next-week plan.",
+  "path": "productivity/weekly-review-planning/SKILL.md"
+ },
+ {
+  "skill": "whatsapp-messaging",
+  "desc": "Send WhatsApp messages to contacts and groups via Hermes Baileys bridge.",
+  "path": "automation/whatsapp-messaging/SKILL.md"
+ },
+ {
+  "skill": "windows-flashing-console-diagnosis",
+  "desc": "Use when a Windows box shows cmd/console windows flashing (appearing & vanishing, disturbing the desktop) and you must find the exact trigger and stop it without breaking the automation. Covers the visible-window watcher, the WshShell.Exec / Python subprocess visible-console traps, and hidden-launch fixes.",
+  "path": "devops/windows-flashing-console-diagnosis/SKILL.md"
+ },
+ {
+  "skill": "windows-host-diagnostics",
+  "desc": "Diagnose a Windows host: disk/memory, vanished processes, spawner triage, MSYS quirks, long-running service supervision/watchdogs, and local live dashboards.",
+  "path": "devops/windows-host-diagnostics/SKILL.md"
+ },
+ {
+  "skill": "workers-best-practices",
+  "desc": "Reviews and authors Cloudflare Workers code against production best practices. Load when writing new Workers, reviewing Worker code, configuring wrangler.jsonc, or checking for common Workers anti-patterns (streaming, floating promises, global state, secrets, bindings, observability). Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+  "path": "workers-best-practices/SKILL.md"
+ },
+ {
+  "skill": "wrangler",
+  "desc": "Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflows, Pipelines, and Secrets Store. Load before running wrangler commands to ensure correct syntax and best practices. Biases towards retrieval from Cloudflare docs over pre-trained knowledge.",
+  "path": "wrangler/SKILL.md"
+ },
+ {
+  "skill": "writing-plans",
+  "desc": "Write implementation plans: bite-sized tasks, paths, code.",
+  "path": "software-development/writing-plans/SKILL.md"
+ },
+ {
+  "skill": "xlsx",
+  "desc": "Create, read, edit Excel .xlsx spreadsheets and CSVs.",
+  "path": "productivity/xlsx/SKILL.md"
+ },
+ {
+  "skill": "yandex-audit",
+  "desc": "Use when hunting Yandex Bug Bounty. Scope, rewards, AI/ML.",
+  "path": "security/yandex-audit/SKILL.md"
+ },
+ {
+  "skill": "yarbo-audit",
+  "desc": "Yarbo (yarbo.com) bug-bounty engagement — cloud API map, RSA password scheme, registration flaw, endpoint authz matrix, next leads.",
+  "path": "security/yarbo-audit/SKILL.md"
+ },
+ {
+  "skill": "yuanbao",
+  "desc": "Yuanbao (元宝) groups: @mention users, query info/members.",
+  "path": "yuanbao/SKILL.md"
+ },
+ {
+  "skill": "zenya-audit",
+  "desc": "Zenya (formerly Infoland) bug-bounty/CVD engagement — scope, rules, API map, auth model, test tenant access, submission flow, and tracked (hardened vs auth-gated) attack surface. Load before/during any Zenya audit.",
+  "path": "security/zenya-audit/SKILL.md"
+ },
+ {
+  "skill": "zeroize-audit",
+  "desc": "Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level analysis, and control-flow verification. Use for auditing C/C++/Rust code handling secrets, keys, passwords, or other sensitive data.",
+  "path": "tob/zeroize-audit/SKILL.md"
+ },
+ {
+  "skill": "zip-bot",
+  "desc": "Telegram compression bot for large files. Compress to ZIP/7z/tar.gz and send to agent (owner only). Uses Local Bot API for 2GB limit.",
+  "path": "zip-bot/SKILL.md"
+ }
+]

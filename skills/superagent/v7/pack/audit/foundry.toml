@@ -1,0 +1,4 @@
+[profile.default]
+src = "src"
+lib = "lib"
+rpc_endpoints = { base = "https://base.gateway.tenderly.co" }

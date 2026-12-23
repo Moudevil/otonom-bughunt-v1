@@ -20,6 +20,8 @@ sama.
 | Modul audit per-domain (spine) | **skill `web2-*`/`web3-*`/`protocol-*`/`mobile-*`/`crypto-*`/`flagship-toolchain`** (Bijibyte) | tipis, terikat spine; detail teknik diambil dari IKONA/SuperElit |
 | **Pustaka teknik (breadth) + payload** | **`skills/ikona/`** (IKONA — playbook `hunt-*`, referensi HACKSKILLS, payload bank, wordlists) | lihat `skills/ikona/INDEX.md`; dimuat on-demand per kelas target |
 | Deep-audit / web3 / formal (depth) | **superelit-v3** (pipeline VHS P0–P6 + 37 bibles) | dipakai saat IKONA tak cukup dalam (code/contract/formal) |
+| Doctrine/router + 158 skill + web3 Foundry labs + alt-toolkit | **`skills/superagent/`** (SUPERAGENT IRONCLAW V10 + engine + v7 corpus) | library + referensi; lihat `skills/superagent/INDEX.md`. **Mesinnya TIDAK dijalankan** (satu engine = Bijibyte) |
+| Tooling tambahan (recon/auth) | **`tools/`** (mis. `tools/turnstile/` — solver Cloudflare Turnstile) | dipanggil saat butuh; in-scope & non-destruktif |
 | Validasi/verifikasi | **bb-verifier** (Bijibyte) | `references/validation-methodology.md` (Ray) + `superelit-v3/.../p4-validation.md` + `IKONA_BUGHUNTER/triage-validation`+`evidence-hygiene` |
 | Laporan | **bb-reporter** (Bijibyte) | `references/reporting-methodology.md` (Ray) + `superelit-v3/.../p6-report-retest.md` + `IKONA_BUGHUNTER/report-writing`+`bugcrowd-reporting` |
 
@@ -64,3 +66,11 @@ Semua hipotesis apa pun sumbernya tetap lewat gerbang bukti (`bb-verifier`/P4).
   untuk *modul spine* = skill domain Bijibyte.
 - `IKONA_GENERATED` (.py turunan) & `IKONA_STRIX` (format framework lain)
   disimpan sebagai aset/referensi (bukan skill Hermes yang ter-index).
+- **SUPERAGENT**: V10 (standalone pack terbaru) = inti kanonik di
+  `skills/superagent/v10/`; dari SHARE diambil HANYA yang unik (`engine/`,
+  `v7/` corpus, `toolkit/`) — delta `superagent-v10` di SHARE dilewati (tak
+  dobel). Vendored `forge-std` (dicopy 4x) dibuang (reinstall via `forge
+  install`). **Satu engine saja**: mesin/autopilot/scope-gate/report-builder
+  SUPERAGENT TIDAK dijalankan paralel; yang operasional tetap
+  autonomous-runner + bb-orchestrator + bb_state.py + bb-verifier + bb-reporter.
+  Skill & playbook SUPERAGENT dipakai sebagai pengetahuan on-demand.

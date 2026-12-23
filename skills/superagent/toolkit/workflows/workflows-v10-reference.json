@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "workflows": {
+    "ship-product": {
+      "title": "Idea → shipped product",
+      "description": "Turn a raw idea into a spec, code, and a deployment.",
+      "steps": [
+        {
+          "skill": "product-spec",
+          "do": "Turn the idea into a PRD + user stories"
+        },
+        {
+          "skill": "deep-strategy",
+          "do": "Design the architecture"
+        },
+        {
+          "skill": "software-engineering",
+          "do": "Build backend + tests"
+        },
+        {
+          "skill": "interface-builder",
+          "do": "Build the UI"
+        },
+        {
+          "skill": "infra-deploy",
+          "do": "Deploy to a VPS with nginx"
+        },
+        {
+          "skill": "compliance-cicd",
+          "do": "Wire CI/CD for future pushes"
+        }
+      ]
+    },
+    "content-machine": {
+      "title": "One idea → omni-channel content",
+      "description": "Research a topic and produce + distribute content everywhere.",
+      "steps": [
+        {
+          "skill": "content-analytics",
+          "do": "Research trend + competitor gaps"
+        },
+        {
+          "skill": "content-strategy",
+          "do": "Plan pillars + calendar"
+        },
+        {
+          "skill": "content-creation",
+          "do": "Write the core piece"
+        },
+        {
+          "skill": "hook-ab-lab",
+          "do": "Generate + rank hook variants"
+        },
+        {
+          "skill": "omni-repurpose",
+          "do": "Repurpose to thread/carousel/scripts"
+        },
+        {
+          "skill": "video-pipeline",
+          "do": "Script a short video version"
+        }
+      ]
+    },
+    "bug-bounty": {
+      "title": "Authorized bug-bounty engagement",
+      "description": "Full security engagement from scope to report (gated).",
+      "steps": [
+        {
+          "skill": "recon-scope-triage",
+          "do": "Confirm scope + the 5 gates"
+        },
+        {
+          "skill": "web2-recon",
+          "do": "Enumerate the attack surface"
+        },
+        {
+          "skill": "hunt-source-leak",
+          "do": "Mine endpoints + secrets"
+        },
+        {
+          "skill": "hunt-idor",
+          "do": "Hunt the top class (IDOR/BOLA)"
+        },
+        {
+          "skill": "graphql-audit",
+          "do": "Test the API layer"
+        },
+        {
+          "skill": "exploit-chain-graph",
+          "do": "Chain findings for impact"
+        },
+        {
+          "skill": "poc-technique-atlas",
+          "do": "Build a safe PoC"
+        },
+        {
+          "skill": "triage-validation",
+          "do": "Run the 7-question gate"
+        },
+        {
+          "skill": "report-writing",
+          "do": "Write + (manually) submit"
+        }
+      ]
+    },
+    "airdrop-farm": {
+      "title": "Discover → farm → exit an airdrop",
+      "description": "End-to-end airdrop operation with safety checks.",
+      "steps": [
+        {
+          "skill": "alpha-radar",
+          "do": "Find pre-TGE projects worth farming"
+        },
+        {
+          "skill": "anti-scam-sentinel",
+          "do": "Verify the site/contract is legit"
+        },
+        {
+          "skill": "web3-ops",
+          "do": "Run the farming actions on-chain"
+        },
+        {
+          "skill": "farm-roi",
+          "do": "Track ROI: gas vs expected reward"
+        },
+        {
+          "skill": "tokenomics-unlock",
+          "do": "Plan the exit around unlocks"
+        },
+        {
+          "skill": "airdrop-intel",
+          "do": "Score eligibility + time the sell"
+        }
+      ]
+    },
+    "launch-money": {
+      "title": "Service → first revenue",
+      "description": "Package a service and drive it to paying clients.",
+      "steps": [
+        {
+          "skill": "monetization",
+          "do": "Price + package the offer"
+        },
+        {
+          "skill": "copywriting-mastery",
+          "do": "Write the sales copy"
+        },
+        {
+          "skill": "interface-builder",
+          "do": "Build a landing page"
+        },
+        {
+          "skill": "client-revenue",
+          "do": "Harvest + reach leads at scale"
+        },
+        {
+          "skill": "auto-monetization",
+          "do": "Set up P&L + revenue tracking"
+        }
+      ]
+    }
+  },
+  "_note": "Reference copy of the V10 pack workflows. Skill names were remapped to this install's equivalents so the file validates; the runner loads workflows-hermes.json, not this one."
+}

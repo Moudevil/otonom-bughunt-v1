@@ -76,6 +76,10 @@ IKONA + SuperElit ke dalam spine):
 - **SuperElit (depth)** kalau IKONA kurang dalam: bibles/batteries di
   `skills/superelit-v3/references/` (web3 reentrancy/sig-replay/oracle/4626;
   formal; auth-wall), atau pipeline VHS untuk target code/contract.
+- **SUPERAGENT (doctrine/web3 labs)** bila perlu: skill/playbook di
+  `skills/superagent/` (V10 158 skill, V7 Foundry audit labs) — lihat
+  `skills/superagent/INDEX.md`. Pakai sebagai pengetahuan saja; **jangan jalankan
+  mesin/autopilot SUPERAGENT** (satu engine = runner ini + bb-orchestrator).
 - Setiap instinct = **hipotesis**, bukan temuan, sampai lolos verifier/P4.
 - Patuhi scope `allow`/`deny`, rate limit, dan **non-destruktif** (no DoS, no
   perusakan/eksfiltrasi data di luar PoC minimum).

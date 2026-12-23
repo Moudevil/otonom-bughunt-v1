@@ -25,13 +25,21 @@ echo ">> [2/3] Installing state engine bb_state.py into $TOOLS_DST ..."
 cp "$HERE/tools/bb_state.py" "$TOOLS_DST/bb_state.py"
 chmod +x "$TOOLS_DST/bb_state.py"
 
-echo ">> [3/3] Making SuperElit scripts executable ..."
-find "$SKILLS_DST/superelit-v3" -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} + 2>/dev/null || true
+echo ">> [3/4] Making SuperElit + SUPERAGENT scripts executable ..."
+find "$SKILLS_DST/superelit-v3" "$SKILLS_DST/superagent" -type f \( -name '*.sh' -o -name '*.py' \) -exec chmod +x {} + 2>/dev/null || true
+
+echo ">> [4/4] Installing tools (turnstile solver) into $TOOLS_DST/turnstile ..."
+if [ -d "$HERE/tools/turnstile" ]; then
+  mkdir -p "$TOOLS_DST/turnstile"
+  cp -R "$HERE/tools/turnstile/." "$TOOLS_DST/turnstile/"
+  chmod +x "$TOOLS_DST/turnstile/"*.sh "$TOOLS_DST/turnstile/challenge" 2>/dev/null || true
+fi
 
 # ---- verify ----
 TOP_SKILLS="$(find "$SKILLS_DST" -maxdepth 2 -name SKILL.md | wc -l | tr -d ' ')"
 IKONA_SKILLS="$(find "$SKILLS_DST/ikona" -name SKILL.md 2>/dev/null | wc -l | tr -d ' ')"
-echo ">> Installed. $TOP_SKILLS top-level SKILL.md + $IKONA_SKILLS in the IKONA library (loaded on demand)."
+SA_FILES="$(find "$SKILLS_DST/superagent" -type f 2>/dev/null | wc -l | tr -d ' ')"
+echo ">> Installed. $TOP_SKILLS top-level SKILL.md + $IKONA_SKILLS IKONA library skills + SUPERAGENT library ($SA_FILES files), all loaded on demand."
 if command -v python3 >/dev/null 2>&1; then
   python3 -m py_compile "$TOOLS_DST/bb_state.py" && echo "   bb_state.py compiles OK"
   python3 "$TOOLS_DST/bb_state.py" --help >/dev/null 2>&1 && echo "   bb_state.py --help OK"
